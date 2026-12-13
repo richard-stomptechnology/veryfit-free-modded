@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_safe_guardian_message_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableHeaderTranslationContent="false" app:srlEnableLoadMore="true" app:srlEnableScrollContentWhenRefreshed="false" app:srlPrimaryColor="@color/translate">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refreshHeader" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlDrawableMarginRight="0.0dp" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextHeadVisibility="false" app:srlTextPulling="@string/key_757" app:srlTextRelease="@string/key_905" />
+        <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rvMessageList" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <include android:id="@id/layoutEmpty" android:visibility="gone" layout="@layout/loading_layout_empty" />
+        </RelativeLayout>
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

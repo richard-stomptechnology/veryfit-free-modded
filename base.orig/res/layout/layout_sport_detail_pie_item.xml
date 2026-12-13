@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_hr_range" android:tag="layout/layout_sport_detail_pie_item_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:layout_width="0.0px" android:layout_height="match_parent" android:layout_weight="1.0">
+        <com.ido.life.module.sport.view.SportPieChart android:id="@id/pc_sport" android:layout_width="@dimen/sw_dp_100" android:layout_height="@dimen/sw_dp_100" android:layout_marginStart="@dimen/sw_dp_24" app:CenterRadius="40" app:CenterText="@string/key_782" app:CenterTextSize="12" app:OuterRadius="50" app:isOpenCheckStatus="false" app:isShowCenterCircle="true" app:isShowPercentage="false" app:outCircleFrameColor="@color/color_F2F3F6" app:pcIconSize="@dimen/sw_dp_18" app:pcIconSrc="@mipmap/icon_body_power_tip" app:pcShowIcon="true" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0px" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginEnd="@dimen/sw_dp_16">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0px" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size12sp" android:textColor="#ff5460" android:gravity="left|center" android:id="@id/tvTitleOne" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/key_263" android:drawablePadding="@dimen/sw_dp_4" android:layout_weight="1.0" android:drawableStart="@drawable/shape_oval_red_8" style="@style/text_small_gray" />
+            <LinearLayout android:gravity="right|center" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_weight="1.0">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_max_exercise_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_5" style="@style/text_small_gray" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5149" android:layout_marginStart="4.0dp" style="@style/text_small_gray" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0px" android:layout_marginTop="@dimen/sw_dp_8" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_sport_orange" android:gravity="left|center" android:id="@id/tvTitleTwo" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/key_750" android:drawablePadding="@dimen/sw_dp_4" android:layout_weight="1.0" android:drawableStart="@drawable/shape_oval_orange_8" style="@style/text_small_gray" />
+            <LinearLayout android:gravity="right|center" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_weight="1.0">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_no_endurance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_5" style="@style/text_small_gray" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5149" android:layout_marginStart="4.0dp" style="@style/text_small_gray" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0px" android:layout_marginTop="@dimen/sw_dp_8" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_sport_yellow" android:gravity="left|center" android:id="@id/tvTitleThree" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/key_853" android:drawablePadding="@dimen/sw_dp_4" android:layout_weight="1.0" android:drawableStart="@drawable/shape_oval_yellow_8" style="@style/text_small_gray" />
+            <LinearLayout android:gravity="right|center" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_weight="1.0">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_aerobic_endurance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_5" style="@style/text_small_gray" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5149" android:layout_marginStart="4.0dp" style="@style/text_small_gray" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0px" android:layout_marginTop="@dimen/sw_dp_8" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_sport_green" android:gravity="left|center" android:id="@id/tvTitleFour" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/key_523" android:drawablePadding="@dimen/sw_dp_4" android:layout_weight="1.0" android:drawableStart="@drawable/shape_oval_green_8" style="@style/text_small_gray" />
+            <LinearLayout android:gravity="right|center" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_weight="1.0">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_burning_heart_rate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_5" style="@style/text_small_gray" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5149" android:layout_marginStart="4.0dp" style="@style/text_small_gray" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="0.0px" android:layout_marginTop="@dimen/sw_dp_8" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_sport_cyan" android:gravity="left|center" android:id="@id/tvTitleFive" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/key_527" android:drawablePadding="@dimen/sw_dp_4" android:layout_weight="1.0" android:drawableStart="@drawable/shape_oval_cyan_8" style="@style/text_small_gray" />
+            <LinearLayout android:gravity="right|center" android:layout_width="1.0px" android:layout_height="match_parent" android:layout_weight="1.0">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_warm_up_heart" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_5" style="@style/text_small_gray" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5149" android:layout_marginStart="4.0dp" style="@style/text_small_gray" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

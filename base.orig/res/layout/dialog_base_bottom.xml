@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:id="@id/llLayout" android:tag="layout/dialog_base_bottom_0" android:background="@drawable/shape_rectangle_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_picker_title" layout="@layout/layout_picker_title" />
+    <FrameLayout android:id="@id/lay_content" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <include android:id="@id/app_widget_pick_title_bar" layout="@layout/app_widget_pick_title_bar" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

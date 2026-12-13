@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerConstraintLayout android:tag="layout/fragment_try_look_0" android:layout_width="@dimen/sw_dp_285" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_191"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:padding="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113866" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_113867" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_start_training" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_20">
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:id="@id/tv_update_vip" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/image_close" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_20" android:src="@mipmap/dialog_close_icon" android:layout_marginEnd="@dimen/sw_dp_20" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.ido.common.view.layout.ThemeDialogBgCornerConstraintLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/activity_preview_take_0" android:background="@color/black" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_menu" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/layout_parent">
+        <com.ido.life.module.camera.widget.LightSwitchView android:id="@id/view_light" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_32" android:layout_marginStart="@dimen/sw_dp_16" />
+        <com.ido.life.module.camera.widget.AspectRatioView android:id="@id/view_aspect" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_32" android:layout_marginStart="@dimen/sw_dp_20" />
+    </LinearLayout>
+    <com.ido.life.module.camera.widget.CameraPreview android:id="@id/camera_preview" android:layout_width="wrap_content" android:layout_height="0.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toBottomOf="@id/ll_menu" />
+    <ImageView android:id="@id/thumbnail_view" android:background="#ff21201f" android:layout_width="35.0dp" android:layout_height="35.0dp" android:layout_margin="8.0dp" android:scaleType="centerCrop" android:contentDescription="@null" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toLeftOf="@id/capture_image_button" app:layout_constraintTop_toTopOf="@id/capture_image_button" />
+    <ImageButton android:id="@id/capture_image_button" android:background="@drawable/layerlist_take_photo" android:layout_width="@dimen/sw_dp_70" android:layout_height="@dimen/sw_dp_70" android:layout_marginBottom="@dimen/sw_dp_25" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" />
+    <ImageView android:id="@id/iv_switch_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:src="@mipmap/ic_switch_camera" android:scaleType="centerCrop" android:contentDescription="@null" app:layout_constraintLeft_toRightOf="@id/capture_image_button" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/capture_image_button" />
+</androidx.constraintlayout.widget.ConstraintLayout>

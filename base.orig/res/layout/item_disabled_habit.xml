@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_disabled_habits" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_80" android:layout_marginBottom="@dimen/sw_dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/habit_icon" android:layout_width="@dimen/sw_dp_42" android:layout_height="@dimen/sw_dp_42" android:contentDescription="习惯图标" android:layout_marginStart="@dimen/sw_dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:id="@id/habit_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8" app:layout_constraintBottom_toBottomOf="@id/habit_icon" app:layout_constraintStart_toEndOf="@id/habit_icon" app:layout_constraintTop_toTopOf="@id/habit_icon" />
+    <ImageView android:id="@id/arrow_right" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/arrow_right" android:contentDescription="点击进入详情" android:layout_marginEnd="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

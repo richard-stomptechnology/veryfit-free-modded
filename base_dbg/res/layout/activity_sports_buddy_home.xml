@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_parent" android:tag="layout/activity_sports_buddy_home_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_buddy_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:orientation="horizontal" android:id="@id/lay_header" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/image_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <RelativeLayout android:id="@id/rl_title" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_50" android:layout_marginTop="@dimen/sw_dp_40" app:layout_constraintTop_toTopOf="parent">
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_back" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+                <ImageView android:id="@id/imageBack" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:src="@mipmap/icon_back_style_one" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_help" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_8" android:layout_toStartOf="@id/ll_setting">
+                <ImageView android:id="@id/imageHelp" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:src="@mipmap/icon_info_style_one" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_setting" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_16" android:layout_alignParentEnd="true">
+                <ImageView android:id="@id/imageSet" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:src="@mipmap/icon_setting_style_one" />
+            </LinearLayout>
+        </RelativeLayout>
+        <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/rv_buddy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintTop_toBottomOf="@id/rl_title" />
+        <ImageView android:id="@id/image_buddy" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_451" android:layout_marginTop="@dimen/sw_dp_173" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_product_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_50" app:layout_constraintBottom_toBottomOf="parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_scene" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_24">
+                <ImageView android:id="@id/image_buddy_map" android:background="@drawable/bg_circle_33000000" android:padding="@dimen/sw_dp_12" android:layout_width="@dimen/sw_dp_54" android:layout_height="@dimen/sw_dp_54" android:src="@mipmap/icon_buddy_map" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:id="@id/image_new_map" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_new_style_one" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_dress" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_24">
+                <ImageView android:id="@id/image_dress_up" android:background="@drawable/bg_circle_33000000" android:padding="@dimen/sw_dp_12" android:layout_width="@dimen/sw_dp_54" android:layout_height="@dimen/sw_dp_54" android:src="@mipmap/icon_dress_up" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:id="@id/image_new_dress_up" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_new_style_one" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_action" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_24">
+                <ImageView android:id="@id/image_movement" android:background="@drawable/bg_circle_33000000" android:padding="@dimen/sw_dp_12" android:layout_width="@dimen/sw_dp_54" android:layout_height="@dimen/sw_dp_54" android:src="@mipmap/icon_movement" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:id="@id/image_new_movement" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_new_style_one" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_action_preview" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/image_action_preview" android:background="@drawable/bg_circle_33000000" android:padding="@dimen/sw_dp_12" android:layout_width="@dimen/sw_dp_54" android:layout_height="@dimen/sw_dp_54" android:src="@mipmap/icon_action_preview" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <ImageView android:id="@id/image_new_action_preview" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_new_style_one" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+        <LinearLayout android:gravity="bottom" android:id="@id/ll_bottom_shop" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent">
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_bottom_shop" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="0.0dp" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_shop_save_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" app:layout_constraintTop_toTopOf="parent">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/sw_dp_5">
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:id="@id/tv_scene_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9664" />
+                        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:ellipsize="end" android:id="@id/tv_meeting_action" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9667" android:maxLines="2" />
+                    </LinearLayout>
+                    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size13sp" android:gravity="center" android:id="@id/tv_save" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_32" android:minWidth="@dimen/sw_dp_88" android:text="@string/key_93" android:paddingStart="@dimen/sw_dp_5" android:paddingEnd="@dimen/sw_dp_5" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_buddy_shop" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_79" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ViewStub android:id="@id/vs_guide_three" android:visibility="gone" android:layout="@layout/layout_buddy_home_guide_three" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/vs_guide_two" android:visibility="gone" android:layout="@layout/layout_buddy_home_guide_two" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/vs_guide_one" android:visibility="gone" android:layout="@layout/layout_buddy_home_guide_one" android:layout_width="match_parent" android:layout_height="match_parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

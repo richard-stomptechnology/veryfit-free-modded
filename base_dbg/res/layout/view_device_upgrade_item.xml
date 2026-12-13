@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_120" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_30">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_icon" android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_36" android:src="@mipmap/icon_firmware" android:scaleType="fitXY" />
+            <TextView android:textSize="@dimen/size17sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_1406" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_12" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size13sp" android:textColor="@color/selector_device_upgrade_text_color" android:id="@id/tv_upgrade" android:background="@drawable/selector_device_upgrade_btn_bg" android:paddingTop="@dimen/sw_dp_5" android:paddingBottom="@dimen/sw_dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_593" android:paddingStart="@dimen/sw_dp_13" android:paddingEnd="@dimen/sw_dp_13" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:ellipsize="end" android:id="@id/tv_current_version" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_6" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_FF4343" android:id="@id/tv_new_version" android:background="@drawable/shape_rectangle_bg_gray_10_corner" android:paddingTop="@dimen/sw_dp_3" android:paddingBottom="@dimen/sw_dp_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:drawablePadding="@dimen/sw_dp_6" android:drawableStart="@drawable/shape_oval_red_4" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_8" android:backgroundTint="@color/color_FDF8F9" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:id="@id/view_divider" android:background="@color/color_E9E9EA" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_below="@id/layout_content" android:layout_marginStart="@dimen/sw_dp_20" />
+</RelativeLayout>

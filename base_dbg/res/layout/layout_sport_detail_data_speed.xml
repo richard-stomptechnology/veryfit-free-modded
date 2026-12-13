@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_sport_detail_speed_item" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:paddingBottom="@dimen/sw_dp_13" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_16">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="17.0sp" android:id="@id/tv_sport_pace_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_453" style="@style/text_normal_black" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_15" android:layout_marginTop="@dimen/sw_dp_10">
+            <com.ido.common.widget.textview.MediumTextView android:textSize="24.0sp" android:textStyle="bold" android:textColor="@color/com_color_black" android:id="@id/tv_sport_avg_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="29.56" style="@style/text_normal_black" />
+            <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_sport_speed_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5131" android:layout_marginStart="@dimen/sw_dp_6" style="@style/text_small_gray" />
+        </LinearLayout>
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_22" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginBottom="@dimen/sw_dp_7" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_11">
+            <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_sport_item_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2667" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_24" android:layout_toEndOf="@id/tv_sport_item_speed_km" style="@style/text_small_gray" />
+            <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_sport_item_speed_km" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5128" android:layout_centerVertical="true" style="@style/text_small_gray" />
+            <ImageView android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/arrow_right" android:layout_alignParentRight="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_sport_km_speed" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

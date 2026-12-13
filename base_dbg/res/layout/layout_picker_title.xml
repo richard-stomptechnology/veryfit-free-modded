@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layTitle" android:tag="layout/layout_picker_title_0" android:paddingLeft="@dimen/sw_dp_20" android:paddingRight="@dimen/sw_dp_20" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/tvSubtitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" />
+</LinearLayout>

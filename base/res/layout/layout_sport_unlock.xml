@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/size10sp" android:gravity="center" android:id="@id/tv_long_press_finish" android:background="@mipmap/sport_run_endtip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_886" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_120">
+        <ImageButton android:id="@id/iv_lock_off" android:background="@mipmap/ic_sport_lock_on" android:layout_width="@dimen/sw_dp_55" android:layout_height="@dimen/sw_dp_55" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_32" />
+        <ImageButton android:id="@id/ib_pause" android:background="@mipmap/ic_sport_pause" android:layout_width="@dimen/sw_dp_90" android:layout_height="@dimen/sw_dp_90" android:layout_centerInParent="true" />
+        <com.ido.life.module.sport.view.UnlockView android:id="@id/unlock_end_view" android:visibility="gone" android:layout_width="@dimen/sw_dp_90" android:layout_height="@dimen/sw_dp_90" android:layout_centerInParent="true" app:unlock_view_ring_color="@color/color_sport_end_red" app:unlock_view_ring_width="4.0dp" app:unlock_view_unlock_image="@mipmap/ic_sport_end" />
+        <ImageButton android:id="@id/ib_start" android:background="@mipmap/ic_sport_play" android:visibility="gone" android:layout_width="@dimen/sw_dp_90" android:layout_height="@dimen/sw_dp_90" android:layout_centerInParent="true" />
+        <ImageView android:id="@id/iv_sport_sound" android:background="@mipmap/ic_sport_sound_on" android:layout_width="@dimen/sw_dp_55" android:layout_height="@dimen/sw_dp_55" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_32" />
+        <com.ido.life.customview.viewgroup.SlideToggleView android:id="@id/slideToggleView" android:background="@drawable/shape_rectangle_line_gray_bg_50_white_42_top_corner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="66.0dp" android:layout_centerInParent="true" android:layout_marginStart="@dimen/sw_dp_60" android:layout_marginEnd="@dimen/sw_dp_60" app:stv_blockBottomMargin="0.0dp" app:stv_blockLeftMargin="@dimen/sw_dp_3" app:stv_blockRightMargin="0.0dp" app:stv_blockTopMargin="0.0dp" app:stv_remain="0.0dp" app:stv_slideBlock="@mipmap/ic_sport_lock_off" app:stv_text="@string/key_244" />
+    </RelativeLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_delete_data_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.life.customview.viewgroup.OptionView android:id="@id/delete_cloud_data" android:background="@drawable/selector_item_top_corner_bg" android:visibility="visible" android:layout_marginTop="@dimen/sw_dp_12" android:onClick="onClick" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_115361" style="@style/style_setting_item" />
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line1" style="@style/user_center_divider_theme" />
+    <com.ido.life.customview.viewgroup.OptionView android:id="@id/cancel_account" android:background="@drawable/selector_item_bottom_corner_bg" android:visibility="visible" android:onClick="onClick" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_115362" style="@style/style_setting_item" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

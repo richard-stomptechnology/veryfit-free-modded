@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:tag="layout/activity_night_light_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:background="@drawable/bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_parent" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_night_light_switch" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_818" style="@style/style_function_item" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_start_time" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:item_background="@drawable/selector_item_bg" app:title="@string/key_310" app:title_color="@color/color_666666" app:title_size="@dimen/size14sp" app:value_size="@dimen/size12sp" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_end_time" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_bottom_divider="false" app:has_left_icon="false" app:item_background="@drawable/selector_item_bg" app:title="@string/key_282" app:title_color="@color/color_666666" app:title_size="@dimen/size14sp" app:value_size="@dimen/size12sp" />
+    </LinearLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

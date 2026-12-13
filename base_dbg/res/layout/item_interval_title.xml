@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_divider" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_16" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:id="@id/text1" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="热身" android:paddingStart="@dimen/sw_dp_16" />
+</LinearLayout>

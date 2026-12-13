@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_all_wallpaper_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_magic_indicator" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="0.0dp" android:layout_height="@dimen/common_navigator_height" android:layout_weight="1.0" />
+                <ImageView android:id="@id/image_arrow_down" android:visibility="visible" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/btn_menu_icon" android:layout_marginEnd="@dimen/sw_dp_12" />
+            </LinearLayout>
+            <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </LinearLayout>
+        <include android:layout_gravity="center" android:id="@id/lay_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_base_no_data" />
+        <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+    </RelativeLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

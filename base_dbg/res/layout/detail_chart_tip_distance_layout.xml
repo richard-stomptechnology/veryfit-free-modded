@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:tag="layout/detail_chart_tip_distance_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_content" android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.life.module.view.ThemeHealthDetailTipLinearLayout android:orientation="vertical" android:id="@id/lay_tip_top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_title_avg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/lay_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" app:layout_constraintLeft_toLeftOf="@id/tv_title_avg" app:layout_constraintTop_toBottomOf="@id/tv_title_avg">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size20sp" android:textColor="@color/color_131825" android:id="@id/tv_avg_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/chart_detail_number_ajust" android:layout_marginStart="@dimen/sw_dp_2" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" app:layout_constraintLeft_toLeftOf="@id/tv_title_avg" app:layout_constraintTop_toBottomOf="@id/lay_value" />
+        </com.ido.life.module.view.ThemeHealthDetailTipLinearLayout>
+        <include layout="@layout/common_chart_bottom" />
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center|bottom" android:orientation="vertical" android:id="@id/ll" android:tag="layout/dialog_input_choose_universal_0" android:background="@drawable/shape_rectangle_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_790" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginBottom="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:id="@id/tvOk" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="0.0dp" android:layout_marginBottom="@dimen/sw_dp_42" android:text="@string/key_516" style="@style/comm_btn_style" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

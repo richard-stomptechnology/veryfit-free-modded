@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginBottom="@dimen/sw_dp_15" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size17sp" android:textColor="@color/color_131415" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_703" />
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/shape_rectangle_bg_gray_12_corner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_108" android:layout_marginTop="@dimen/sw_dp_20">
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:paddingStart="@dimen/sw_dp_20">
+            <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size18sp" android:textColor="@color/color_131415" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_120" android:maxLines="2" />
+            <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_209" android:maxLines="2" />
+        </LinearLayout>
+        <ImageView android:background="@mipmap/ic_recommend_bg" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

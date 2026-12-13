@@ -1,0 +1,25 @@
+I: Using Apktool 3.0.1 on com.watch.life.apk with 8 threads
+I: Smaling smali_classes11 folder into classes11.dex...
+I: smali has not changed.
+I: smali_classes10 has not changed.
+I: smali_classes17 has not changed.
+I: smali_classes15 has not changed.
+I: smali_classes12 has not changed.
+I: smali_classes13 has not changed.
+I: smali_classes14 has not changed.
+I: Smaling smali_classes2 folder into classes2.dex...
+I: smali_classes16 has not changed.
+I: smali_classes3 has not changed.
+I: Smaling smali_classes4 folder into classes4.dex...
+I: smali_classes5 has not changed.
+I: smali_classes7 has not changed.
+I: smali_classes8 has not changed.
+I: smali_classes6 has not changed.
+I: Building resources with aapt2...
+I: smali_classes9 has not changed.
+Exception in thread "main" brut.androlib.exceptions.AndrolibException: Could not create framework directory: /home/richard/.local/share/apktool/framework
+	at brut.androlib.res.Framework.getDirectory(SourceFile:156)
+	at brut.androlib.res.Framework.getApkFile(SourceFile:170)
+	at brut.androlib.res.AaptInvoker.invoke(SourceFile:198)
+	at brut.androlib.ApkBuilder.buildResources(SourceFile:357)
+	at brut.apktool.Main.main(SourceFile:92)

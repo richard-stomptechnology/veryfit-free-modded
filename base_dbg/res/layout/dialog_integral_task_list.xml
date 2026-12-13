@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/lay_dialog_container" android:tag="layout/dialog_integral_task_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.module.user.integral.center.IntegralTaskSheetLayout android:layout_gravity="bottom" android:orientation="vertical" android:id="@id/lay_sheet_root" android:background="@drawable/bg_integral_task_sheet" android:paddingBottom="@dimen/sw_dp_24" android:focusable="true" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:clipToOutline="true">
+        <View android:layout_gravity="center_horizontal" android:id="@id/view_sheet_handle" android:background="@drawable/bg_integral_sheet_handle" android:layout_width="@dimen/sw_dp_46" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_8" />
+        <RelativeLayout android:id="@id/lay_sheet_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_48" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <TextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_sheet_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_115831" android:layout_centerVertical="true" android:paddingStart="@dimen/sw_dp_32" android:paddingEnd="@dimen/sw_dp_32" />
+            <ImageView android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/interal_icon_close" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/lay_sign_module" android:background="@drawable/bg_integral_sign_module" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <TextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center_vertical" android:id="@id/tv_sign_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_115851" android:drawablePadding="@dimen/sw_dp_6" app:drawableStartCompat="@mipmap/interal_calender" />
+            <HorizontalScrollView android:id="@id/hsv_sign_days" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:overScrollMode="never">
+                <LinearLayout android:orientation="horizontal" android:id="@id/ll_sign_days" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </HorizontalScrollView>
+        </LinearLayout>
+        <ScrollView android:id="@id/scroll_content" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+                <TextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_task_section" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_9611" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_tasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+                <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:id="@id/tv_task_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginBottom="@dimen/sw_dp_24" android:text="@string/key_115872" />
+                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:id="@id/tv_more_tasks" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_115871" />
+            </LinearLayout>
+        </ScrollView>
+    </com.ido.life.module.user.integral.center.IntegralTaskSheetLayout>
+</FrameLayout>

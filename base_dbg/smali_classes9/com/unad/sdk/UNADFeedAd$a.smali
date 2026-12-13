@@ -1,0 +1,229 @@
+.class Lcom/unad/sdk/UNADFeedAd$a;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/unad/sdk/core/adn/base/AdnNativeCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/unad/sdk/UNADFeedAd;->b(Ljava/lang/String;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic a:Lcom/unad/sdk/UNADFeedAd;
+
+
+# direct methods
+.method public static synthetic $r8$lambda$oqnLiys75k8aPWQBp2XK5SX0VOg(Lcom/unad/sdk/UNADFeedAd$a;Lcom/unad/sdk/UNADFeedAdView;)V
+    .locals 0
+
+    invoke-direct {p0, p1}, Lcom/unad/sdk/UNADFeedAd$a;->a(Lcom/unad/sdk/UNADFeedAdView;)V
+
+    return-void
+.end method
+
+.method constructor <init>(Lcom/unad/sdk/UNADFeedAd;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method private synthetic a(Lcom/unad/sdk/UNADFeedAdView;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-static {v0}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgetd(Lcom/unad/sdk/UNADFeedAd;)Lcom/unad/sdk/UNADFeedAd$AdViewListener;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_0
+
+    .line 2
+    invoke-interface {v0, p1}, Lcom/unad/sdk/UNADFeedAd$AdViewListener;->onAdClose(Lcom/unad/sdk/UNADFeedAdView;)V
+
+    :cond_0
+    return-void
+.end method
+
+.method private a(Lsg/bigo/ads/api/NativeAd;Lcom/unad/sdk/UNADFeedAdView;)V
+    .locals 1
+
+    .line 3
+    new-instance v0, Lcom/unad/sdk/UNADFeedAd$a$a;
+
+    invoke-direct {v0, p0, p2}, Lcom/unad/sdk/UNADFeedAd$a$a;-><init>(Lcom/unad/sdk/UNADFeedAd$a;Lcom/unad/sdk/UNADFeedAdView;)V
+
+    invoke-interface {p1, v0}, Lsg/bigo/ads/api/NativeAd;->setAdInteractionListener(Lsg/bigo/ads/api/AdInteractionListener;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onAdFailed(Lcom/unad/sdk/dto/AdError;)V
+    .locals 3
+
+    .line 2
+    iget-object v0, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-virtual {p1}, Lcom/unad/sdk/dto/AdError;->getCode()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-virtual {p1}, Lcom/unad/sdk/dto/AdError;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v2, "bigo"
+
+    invoke-static {v0, v1, p1, v2}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$ma(Lcom/unad/sdk/UNADFeedAd;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onAdFailed(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lcom/unad/sdk/dto/AdError;
+
+    invoke-virtual {p0, p1}, Lcom/unad/sdk/UNADFeedAd$a;->onAdFailed(Lcom/unad/sdk/dto/AdError;)V
+
+    return-void
+.end method
+
+.method public bridge synthetic onAdLoaded(Ljava/lang/Object;)V
+    .locals 0
+
+    .line 1
+    check-cast p1, Lsg/bigo/ads/api/NativeAd;
+
+    invoke-virtual {p0, p1}, Lcom/unad/sdk/UNADFeedAd$a;->onAdLoaded(Lsg/bigo/ads/api/NativeAd;)V
+
+    return-void
+.end method
+
+.method public onAdLoaded(Lsg/bigo/ads/api/NativeAd;)V
+    .locals 11
+
+    const-string v0, "bigo"
+
+    .line 2
+    :try_start_0
+    iget-object v1, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-static {v1}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgetb(Lcom/unad/sdk/UNADFeedAd;)Landroid/app/Activity;
+
+    move-result-object v2
+
+    invoke-static {v1}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgeta(Lcom/unad/sdk/UNADFeedAd;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const-string v4, "6"
+
+    invoke-virtual {v1, v2, v3, v0, v4}, Lcom/unad/sdk/c;->loadSuccessLogs(Landroid/content/Context;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    .line 3
+    new-instance v1, Lcom/unad/sdk/UNADFeedAdView;
+
+    iget-object v2, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-static {v2}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgetb(Lcom/unad/sdk/UNADFeedAd;)Landroid/app/Activity;
+
+    move-result-object v6
+
+    invoke-static {v2}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgetc(Lcom/unad/sdk/UNADFeedAd;)Lcom/unad/sdk/dto/AdList;
+
+    move-result-object v2
+
+    invoke-virtual {v2}, Lcom/unad/sdk/dto/AdList;->getStyle()Ljava/lang/String;
+
+    move-result-object v8
+
+    iget-object v2, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-static {v2}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgetl(Lcom/unad/sdk/UNADFeedAd;)Z
+
+    move-result v9
+
+    new-instance v10, Lcom/unad/sdk/UNADFeedAd$a$$ExternalSyntheticLambda0;
+
+    invoke-direct {v10, p0}, Lcom/unad/sdk/UNADFeedAd$a$$ExternalSyntheticLambda0;-><init>(Lcom/unad/sdk/UNADFeedAd$a;)V
+
+    move-object v5, v1
+
+    move-object v7, p1
+
+    invoke-direct/range {v5 .. v10}, Lcom/unad/sdk/UNADFeedAdView;-><init>(Landroid/content/Context;Lsg/bigo/ads/api/NativeAd;Ljava/lang/String;ZLcom/unad/sdk/UNADFeedAdView$a;)V
+
+    .line 8
+    iget-object v2, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    invoke-static {v2}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$fgetd(Lcom/unad/sdk/UNADFeedAd;)Lcom/unad/sdk/UNADFeedAd$AdViewListener;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_0
+
+    .line 9
+    invoke-interface {v2, v1}, Lcom/unad/sdk/UNADFeedAd$AdViewListener;->onAdLoaded(Lcom/unad/sdk/UNADFeedAdView;)V
+
+    .line 12
+    :cond_0
+    invoke-direct {p0, p1, v1}, Lcom/unad/sdk/UNADFeedAd$a;->a(Lsg/bigo/ads/api/NativeAd;Lcom/unad/sdk/UNADFeedAdView;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p1
+
+    .line 14
+    iget-object v1, p0, Lcom/unad/sdk/UNADFeedAd$a;->a:Lcom/unad/sdk/UNADFeedAd;
+
+    new-instance v2, Ljava/lang/StringBuilder;
+
+    invoke-direct {v2}, Ljava/lang/StringBuilder;-><init>()V
+
+    invoke-virtual {p1}, Ljava/lang/Object;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-virtual {v2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    const-string v0, "-1"
+
+    const-string v2, "unadsdk"
+
+    invoke-static {v1, v0, p1, v2}, Lcom/unad/sdk/UNADFeedAd;->-$$Nest$ma(Lcom/unad/sdk/UNADFeedAd;Ljava/lang/String;Ljava/lang/String;Ljava/lang/String;)V
+
+    :goto_0
+    return-void
+.end method

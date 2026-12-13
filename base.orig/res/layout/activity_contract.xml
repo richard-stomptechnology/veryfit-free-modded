@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.view.ThemeBgColorLoadingLayout android:id="@id/loadLayout" android:tag="layout/activity_contract_0" android:layout_width="match_parent" android:layout_height="match_parent" app:defaultLayout="loading"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:id="@id/tv_contract" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:id="@id/tv_emergency_contract_tips" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_9468" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/recycler_contract" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" />
+                    <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_120" />
+                </LinearLayout>
+            </androidx.core.widget.NestedScrollView>
+            <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:enabled="true" android:id="@id/tv_add" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_45" android:text="@string/key_1110" android:layout_alignParentBottom="true" style="@style/comm_btn_style_pro" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_no_contract" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_100">
+                <ImageView android:layout_gravity="center_horizontal" android:id="@id/image_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_no_contact_person" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_2966" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size13sp" android:layout_gravity="center_horizontal" android:id="@id/tv_no_contract_limit_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" style="@style/text_normal_black" />
+            </LinearLayout>
+        </RelativeLayout>
+    </LinearLayout>
+</com.ido.life.module.view.ThemeBgColorLoadingLayout>

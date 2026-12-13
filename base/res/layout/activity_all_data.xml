@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_all_data_0" android:background="@color/color_F2F3F6" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <FrameLayout android:id="@id/frame_layout" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

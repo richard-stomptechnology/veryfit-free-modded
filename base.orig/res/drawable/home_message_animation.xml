@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00000" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00001" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00002" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00003" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00004" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00005" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00006" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00007" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00008" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00009" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00010" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00011" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00012" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00013" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00014" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00015" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00016" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00017" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00018" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00019" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00020" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00021" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00022" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00023" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00024" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00025" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00026" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00027" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00028" />
+    <item android:duration="50" android:drawable="@drawable/message_icon_gif_00029" />
+</animation-list>

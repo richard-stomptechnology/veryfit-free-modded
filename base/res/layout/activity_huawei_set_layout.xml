@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_huawei_set_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20">
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/tv1" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_9709" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_switch" android:background="@drawable/bg_white_16_corner" android:layout_marginTop="@dimen/sw_dp_14" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv1" app:title="@string/key_9708" style="@style/style_function_item_with_icon" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv2" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_9711" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/item_switch" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

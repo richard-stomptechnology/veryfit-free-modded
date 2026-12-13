@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_init_checking" android:paddingTop="@dimen/sw_dp_38" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progress_bar_init_checking" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:indeterminateDrawable="@drawable/device_upgrade_checking_progressbar" style="@android:style/Widget.Holo.Light.ProgressBar" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_checking_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4820" android:layout_marginStart="@dimen/sw_dp_8" />
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_msg_edit_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <EditText android:textSize="@dimen/size15sp" android:textColor="@color/black" android:textColorHint="@color/color_A9ABAC" android:gravity="start" android:id="@id/et_msg" android:background="@color/color_F5F6F9" android:padding="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_165" android:hint="@string/key_490" android:textCursorDrawable="@drawable/shape_comm_cursor" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_msg_edit_tip" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_313" style="@style/tip_text_style" />
+</LinearLayout>

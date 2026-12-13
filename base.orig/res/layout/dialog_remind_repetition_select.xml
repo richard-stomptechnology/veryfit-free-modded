@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:tag="layout/dialog_remind_repetition_select_0" android:background="@drawable/shape_rectangle_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_picker_title" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_1" android:text="@string/key_365" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_2" android:text="@string/key_369" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_3" android:text="@string/key_363" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_4" android:text="@string/key_366" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_5" android:text="@string/key_367" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_6" android:text="@string/key_368" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_week_7" android:text="@string/key_364" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" />
+    <include layout="@layout/app_widget_pick_title_bar" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

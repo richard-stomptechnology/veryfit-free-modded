@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_sport_detail" android:background="@drawable/shape_rectangle_line_gray_bg_white_10_top_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_62" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15">
+        <com.ido.common.widget.textview.RegularTextView android:textSize="15.0sp" android:textColor="@color/com_color_black" android:id="@id/tv_sport_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_9" style="@style/text_normal_black" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:id="@id/tv_time_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="2020/03/18 12:40" android:layout_below="@id/tv_sport_name" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="48.0sp" android:textColor="@color/color_292C2F" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_10" android:layout_alignParentBottom="true" android:layout_marginEnd="@dimen/sw_dp_2" android:layout_toStartOf="@id/tv_distance_unit" />
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_distance_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_16" android:text="公里" android:layout_toLeftOf="@id/iv_locus_explain" android:layout_alignParentBottom="true" />
+        <ImageView android:id="@id/iv_locus_explain" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:layout_marginBottom="@dimen/sw_dp_16" android:src="@mipmap/ic_sport_history_locus_explain" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

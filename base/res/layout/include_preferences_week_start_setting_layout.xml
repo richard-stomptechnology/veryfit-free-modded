@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:id="@id/layout_week_start"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:tag="layout/include_preferences_week_start_setting_layout_0" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_6778" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" style="@style/preferences_type_title_style" />
+    <RadioGroup android:orientation="vertical" android:id="@id/rg_week_start" android:tag="layout/include_preferences_week_start_setting_layout_1" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" style="@style/preferences_item_layout_style">
+        <com.ido.life.customview.MediumRadioButton android:id="@id/rb_sunday" android:text="@string/key_5067" style="@style/preferences_RadioButton_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/rb_saturday" android:text="@string/key_934" style="@style/preferences_RadioButton_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/rb_monday" android:text="@string/key_5061" style="@style/preferences_RadioButton_style" />
+    </RadioGroup>
+</merge>

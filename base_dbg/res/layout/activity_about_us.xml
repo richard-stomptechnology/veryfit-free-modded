@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_about_us_0" android:background="@color/color_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/iv_logo_about" android:layout_width="@dimen/sw_dp_72" android:layout_height="@dimen/sw_dp_72" android:layout_marginTop="@dimen/sw_dp_54" android:src="@mipmap/ic_launcher" android:scaleType="fitXY" android:layout_centerHorizontal="true" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size20sp" android:textStyle="bold" android:id="@id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/me_about_app_name" android:layout_below="@id/iv_logo_about" android:layout_centerHorizontal="true" style="@style/text_normal_black" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_393D42" android:id="@id/tv_version" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_below="@id/tv_app_name" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32">
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_privacy_policy" app:optionStartImageVisible="false" app:optionStartText="@string/key_836" style="@style/user_center_item_top_corner_style" />
+        <com.ido.common.view.textview.ThemeColorLineView style="@style/user_center_divider_theme" />
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_user_agreement" app:optionStartImageVisible="false" app:optionStartText="@string/key_846" style="@style/user_center_item_bottom_corner_style" />
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_disagree_policy" android:background="@drawable/selector_function_item_corner_bg" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginRight="@dimen/sw_dp_16" app:optionArrowVisible="false" app:optionStartImageVisible="false" app:optionStartText="@string/key_1165" app:optionStartTextBold="false" app:optionStartTextColor="@color/color_4F6EB9" style="@style/user_center_item_style" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

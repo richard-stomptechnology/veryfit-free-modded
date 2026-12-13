@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/distance_chart" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/icon_health_body_age" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_00BAA0" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+</LinearLayout>

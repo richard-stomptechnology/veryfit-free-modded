@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/sw_dp_3"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="@dimen/sw_dp_12" app:cardElevation="@dimen/sw_dp_8" app:cardPreventCornerOverlap="true" app:cardUseCompatPadding="true" app:contentPaddingLeft="@dimen/sw_dp_17" app:contentPaddingRight="@dimen/sw_dp_17">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tv_add_device" android:paddingTop="@dimen/sw_dp_14" android:paddingBottom="@dimen/sw_dp_14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_688" android:ems="5" android:paddingStart="@dimen/sw_dp_4" />
+            <include layout="@layout/widget_divider" />
+            <TextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tv_scan" android:paddingTop="@dimen/sw_dp_14" android:paddingBottom="@dimen/sw_dp_14" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_541" android:ems="5" android:paddingStart="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

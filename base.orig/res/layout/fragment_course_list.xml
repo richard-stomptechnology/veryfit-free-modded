@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/fragment_course_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="true">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlDrawableMarginRight="0.0dp" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextHeadVisibility="false" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_course" android:padding="12.0dp" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <include android:id="@id/ll_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_50" layout="@layout/loading_layout_empty_to_top" />
+</androidx.constraintlayout.widget.ConstraintLayout>

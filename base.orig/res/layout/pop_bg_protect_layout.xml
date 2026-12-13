@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="@dimen/sw_dp_3"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lay_device_state" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10">
+        <RelativeLayout android:id="@id/rl_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_3" android:paddingEnd="@dimen/sw_dp_3" app:layout_constraintTop_toTopOf="parent">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:id="@id/tv_title" android:paddingTop="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1392" android:lineSpacingExtra="@dimen/sw_dp_2" android:paddingStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_94" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size14sp" android:textColor="@color/white" android:id="@id/tv_set" android:background="@drawable/shape_rectangle_bg_orange_8_corner" android:paddingTop="@dimen/sw_dp_7" android:paddingBottom="@dimen/sw_dp_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1178" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingStart="@dimen/sw_dp_17" android:paddingEnd="@dimen/sw_dp_17" android:layout_marginEnd="@dimen/sw_dp_10" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_12" android:layout_below="@id/tv_title">
+                <CheckBox android:id="@id/cb_remind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/selector_fd_record" android:layout_marginStart="@dimen/sw_dp_10" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="15.0sp" android:textColor="@color/color_4d4f57" android:gravity="start" android:id="@id/tv_remind" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_1393" android:singleLine="false" android:layout_weight="1.0" style="@style/text_small_black" />
+            </LinearLayout>
+        </RelativeLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:layout_gravity="right" android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/home_tip_close" />
+</FrameLayout>

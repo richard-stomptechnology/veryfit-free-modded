@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/ll_sync_data_new" android:tag="layout/history_data_load_state_new_layout_0" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_gravity="center" android:id="@id/img_sync_state_loading_new" android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_35" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_131825" android:id="@id/tv_history_sync_state" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_6" android:text="@string/key_10311" android:layout_weight="1.0" />
+    </LinearLayout>
+    <TextView android:textColor="#ffff8918" android:id="@id/tv_home_data_snc" android:tag="layout/history_data_load_state_new_layout_1" android:background="@drawable/home_snc_data_tv_bg" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_10310" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_20" />
+</merge>

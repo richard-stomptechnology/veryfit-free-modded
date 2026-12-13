@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_route_detail_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_title" android:tag="binding_1" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:id="@id/layout_network_error" layout="@layout/layout_common_network_error" />
+            <include android:id="@id/layout_sport_retry" layout="@layout/layout_sport_retry" />
+        </LinearLayout>
+        <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/ll_sport_content" android:tag="binding_2" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:id="@id/title_bar" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/widget_title_sport_bar_new" />
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                <FrameLayout android:id="@id/rl_map_root" android:tag="binding_3" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <include android:id="@id/layout_map" layout="@layout/layout_map" />
+                    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+                        <androidx.cardview.widget.CardView android:id="@id/cv_map_function" android:layout_width="@dimen/sw_dp_40" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_200" android:layout_marginEnd="@dimen/sw_dp_11" app:cardCornerRadius="@dimen/sw_dp_14" app:cardElevation="@dimen/sw_dp_5" app:contentPaddingBottom="@dimen/sw_dp_12" app:contentPaddingTop="@dimen/sw_dp_12" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+                            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                                <com.ido.life.module.view.imageview.ThemeMainColorFilterImageView android:id="@id/image_map_style" android:layout_width="@dimen/sw_dp_28" android:layout_height="@dimen/sw_dp_28" android:src="@mipmap/icon_map_style" />
+                            </LinearLayout>
+                        </androidx.cardview.widget.CardView>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </FrameLayout>
+                <com.ido.life.customview.CustomScrollView android:id="@id/scrollView_map" android:scrollbars="none" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <RelativeLayout android:id="@id/rv_map_out_root" android:layout_width="match_parent" android:layout_height="match_parent">
+                            <LinearLayout android:orientation="vertical" android:id="@id/ll_bottom_out" android:tag="binding_4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_410" android:layout_marginBottom="@dimen/sw_dp_100">
+                                <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:id="@id/topDetailLayout" android:tag="binding_5" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginRight="@dimen/sw_dp_16">
+                                    <include android:id="@id/lay_share_top" android:visibility="gone" layout="@layout/sport_share_top_info" />
+                                    <include android:id="@id/ll_sport_detail_indoor" layout="@layout/layout_route_detail_indoor" />
+                                    <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/recycler_base_data" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" app:spanCount="2" />
+                                    <include android:id="@id/ll_evaluate_data" layout="@layout/layout_sport_evaluate_item" />
+                                </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+                                <LinearLayout android:orientation="vertical" android:id="@id/run_plan_history" android:background="@drawable/shape_rectangle_white_16_corner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                                    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_world_time" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:is_title_bold="true" app:left_icon_size="@dimen/sw_dp_21" app:title="@string/key_4581" style="@style/style_function_item_with_icon" />
+                                </LinearLayout>
+                                <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_interval" android:background="@drawable/selector_function_item_corner_bg" android:visibility="gone" android:layout_marginTop="@dimen/sw_dp_20" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_113592" style="@style/style_setting_item" />
+                                <FrameLayout android:id="@id/fl_train" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                                <FrameLayout android:id="@id/fl_rate" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                                <include android:id="@id/layout_sport_detail_recovery_rate" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/layout_sport_detail_recovery_rate" />
+                                <include android:id="@id/ll_sport_detail_peace_item" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/layout_sport_detail_data_peace_new" />
+                                <include android:id="@id/ll_sport_detail_speed_item" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/layout_sport_detail_data_speed_new" />
+                                <include android:id="@id/layout_sport_detail_data_peace_real_time" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/layout_sport_detail_data_peace_real_time" />
+                                <include android:id="@id/layout_sport_detail_real_time_speed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/layout_sport_detail_real_time_speed" />
+                                <include android:id="@id/layout_sport_detail_data_step_new" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/layout_sport_detail_data_step_new" />
+                                <FrameLayout android:id="@id/fl_altitude" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                                <include android:id="@id/detailSegmentedAnalysis" android:visibility="gone" layout="@layout/layout_sport_detail_segmented_analysis" />
+                                <View android:id="@id/idv" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_weight="1.0" />
+                            </LinearLayout>
+                        </RelativeLayout>
+                    </LinearLayout>
+                </com.ido.life.customview.CustomScrollView>
+                <com.ido.common.view.button.ThemeColorDialogBtnMainTextView android:layout_gravity="center|bottom" android:id="@id/btn_save_imported_route" android:visibility="gone" android:layout_marginBottom="@dimen/sw_dp_33" android:text="@string/key_93" android:layout_alignParentBottom="true" style="@style/comm_btn_style" />
+                <androidx.constraintlayout.widget.ConstraintLayout android:layout_gravity="center|bottom" android:id="@id/btn_send_to_device_and_start_to_run" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_33" android:layout_alignParentBottom="true" android:layout_marginHorizontal="@dimen/sw_dp_30">
+                    <com.ido.life.customview.viewgroup.LoadingTextView android:id="@id/send_to_device" android:background="@drawable/shape_current_dial_bottom_btn_bg" android:visibility="gone" android:layout_width="0.0dp" android:layout_marginStart="@dimen/sw_dp_0" android:layout_marginEnd="@dimen/sw_dp_20" app:label_text="@string/key_114118" app:layout_constraintEnd_toStartOf="@id/start_to_run" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:text_color="@color/white" style="@style/comm_btn_style" />
+                    <com.ido.common.widget.textview.RegularTextView android:id="@id/start_to_run" android:background="@drawable/selector_bg_fe0e2d_bt" android:layout_width="0.0dp" android:text="@string/key_1179" android:layout_marginStart="@dimen/sw_dp_0" android:layout_marginEnd="@dimen/sw_dp_0" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toEndOf="@id/send_to_device" app:layout_constraintTop_toTopOf="parent" style="@style/comm_btn_style" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </RelativeLayout>
+            <RelativeLayout android:id="@id/rv_map_loading" android:tag="binding_6" android:background="@drawable/shape_linear_gray_white_red_242" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_242">
+                <include android:id="@id/dialog_sport_map_waiting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_centerHorizontal="true" layout="@layout/dialog_sport_map_waiting" />
+            </RelativeLayout>
+        </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+        <RelativeLayout android:id="@id/rv_out_sport_title" android:paddingTop="@dimen/sw_dp_35" android:paddingBottom="@dimen/sw_dp_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/iv_out_back" android:layout_width="@dimen/sw_dp_38" android:layout_height="@dimen/sw_dp_38" android:src="@mipmap/ic_arrow_left_map" android:layout_alignParentLeft="true" android:layout_marginStart="@dimen/sw_dp_16" />
+        </RelativeLayout>
+    </FrameLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

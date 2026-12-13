@@ -1,0 +1,603 @@
+.class public final Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+.super Lcom/ido/life/database/action/base/BaseDataHelper;
+.source "DeviceSettingHelper.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/ido/life/database/action/base/BaseDataHelper<",
+        "Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;",
+        "Lcom/ido/life/database/table/devicesetting/DeviceSetting;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000>\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0003\n\u0002\u0010\u0002\n\u0000\n\u0002\u0010\u000e\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0011\n\u0002\u0008\t\n\u0002\u0018\u0002\n\u0002\u0018\u0002\n\u0002\u0008\u0004\n\u0002\u0010\t\n\u0000\u0008\u00c6\u0002\u0018\u00002\u000e\u0012\u0004\u0012\u00020\u0002\u0012\u0004\u0012\u00020\u00030\u0001B\t\u0008\u0002\u00a2\u0006\u0004\u0008\u0004\u0010\u0005J\u0012\u0010\u0006\u001a\u00020\u00072\u0008\u0010\u0008\u001a\u0004\u0018\u00010\tH\u0007J+\u0010\u0006\u001a\u0004\u0018\u00010\n2\u0008\u0010\u0008\u001a\u0004\u0018\u00010\t2\u0010\u0008\u0002\u0010\u000b\u001a\n\u0012\u0004\u0012\u00020\t\u0018\u00010\u000cH\u0007\u00a2\u0006\u0002\u0010\rJ\u0012\u0010\u000e\u001a\u00020\u00072\u0008\u0010\u000f\u001a\u0004\u0018\u00010\tH\u0007J\u0012\u0010\u0010\u001a\u00020\u00072\u0008\u0010\u0011\u001a\u0004\u0018\u00010\u0003H\u0007J\u0014\u0010\u0012\u001a\u0004\u0018\u00010\u00032\u0008\u0010\u000f\u001a\u0004\u0018\u00010\tH\u0007J\u0008\u0010\u0013\u001a\u00020\tH\u0016J3\u0010\u0014\u001a\u0004\u0018\u00010\u00022\'\u0008\u0002\u0010\u0015\u001a!\u0012\u0015\u0012\u0013\u0018\u00010\u0002\u00a2\u0006\u000c\u0008\u0017\u0012\u0008\u0008\u0018\u0012\u0004\u0008\u0008(\u0019\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u0016H\u0007J9\u0010\u001a\u001a\u0004\u0018\u00010\u00022\u0006\u0010\u001b\u001a\u00020\u001c2%\u0010\u0015\u001a!\u0012\u0015\u0012\u0013\u0018\u00010\u0002\u00a2\u0006\u000c\u0008\u0017\u0012\u0008\u0008\u0018\u0012\u0004\u0008\u0008(\u0019\u0012\u0004\u0012\u00020\u0007\u0018\u00010\u0016H\u0014\u00a8\u0006\u001d"
+    }
+    d2 = {
+        "Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;",
+        "Lcom/ido/life/database/action/base/BaseDataHelper;",
+        "Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;",
+        "Lcom/ido/life/database/table/devicesetting/DeviceSetting;",
+        "<init>",
+        "()V",
+        "execSQL",
+        "",
+        "sql",
+        "",
+        "Landroid/database/Cursor;",
+        "args",
+        "",
+        "(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;",
+        "deviceDeviceSetting",
+        "deviceMac",
+        "save",
+        "deviceSetting",
+        "queryDeviceSetting",
+        "getTbName",
+        "getDao",
+        "callBack",
+        "Lkotlin/Function1;",
+        "Lkotlin/ParameterName;",
+        "name",
+        "dao",
+        "getDaoInternal",
+        "userId",
+        "",
+        "app_foreignLive"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# static fields
+.field public static final INSTANCE:Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+
+
+# direct methods
+.method public static synthetic $r8$lambda$bpLPAmvt-GKSionDq-K2jNCSzyQ(Lkotlin/jvm/functions/Function1;Ljava/lang/Long;Lcom/ido/life/database/table/activityTime/DaoSession;)Lkotlin/Unit;
+    .locals 0
+
+    invoke-static {p0, p1, p2}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDaoInternal$lambda$0(Lkotlin/jvm/functions/Function1;Ljava/lang/Long;Lcom/ido/life/database/table/activityTime/DaoSession;)Lkotlin/Unit;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method static constructor <clinit>()V
+    .locals 1
+
+    new-instance v0, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+
+    invoke-direct {v0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;-><init>()V
+
+    sput-object v0, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->INSTANCE:Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+
+    return-void
+.end method
+
+.method private constructor <init>()V
+    .locals 0
+
+    .line 8
+    invoke-direct {p0}, Lcom/ido/life/database/action/base/BaseDataHelper;-><init>()V
+
+    return-void
+.end method
+
+.method public static final deviceDeviceSetting(Ljava/lang/String;)V
+    .locals 4
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .line 27
+    move-object v0, p0
+
+    check-cast v0, Ljava/lang/CharSequence;
+
+    if-eqz v0, :cond_2
+
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x0
+
+    const/4 v1, 0x1
+
+    .line 28
+    invoke-static {v0, v1, v0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v2}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->queryBuilder()Lorg/greenrobot/greendao/query/QueryBuilder;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    .line 29
+    sget-object v3, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao$Properties;->DeviceMac:Lorg/greenrobot/greendao/Property;
+
+    invoke-virtual {v3, p0}, Lorg/greenrobot/greendao/Property;->eq(Ljava/lang/Object;)Lorg/greenrobot/greendao/query/WhereCondition;
+
+    move-result-object p0
+
+    const/4 v3, 0x0
+
+    new-array v3, v3, [Lorg/greenrobot/greendao/query/WhereCondition;
+
+    invoke-virtual {v2, p0, v3}, Lorg/greenrobot/greendao/query/QueryBuilder;->where(Lorg/greenrobot/greendao/query/WhereCondition;[Lorg/greenrobot/greendao/query/WhereCondition;)Lorg/greenrobot/greendao/query/QueryBuilder;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    .line 30
+    invoke-virtual {p0}, Lorg/greenrobot/greendao/query/QueryBuilder;->buildDelete()Lorg/greenrobot/greendao/query/DeleteQuery;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_1
+
+    invoke-virtual {p0}, Lorg/greenrobot/greendao/query/DeleteQuery;->executeDeleteWithoutDetachingEntities()V
+
+    .line 31
+    :cond_1
+    invoke-static {v0, v1, v0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_2
+
+    invoke-virtual {p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->detachAll()V
+
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public static final execSQL(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+    .locals 2
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .line 18
+    move-object v0, p0
+
+    check-cast v0, Ljava/lang/CharSequence;
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 19
+    invoke-static {v1, v0, v1}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->getDatabase()Lorg/greenrobot/greendao/database/Database;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0, p0, p1}, Lorg/greenrobot/greendao/database/Database;->rawQuery(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object v1
+
+    :cond_1
+    :goto_0
+    return-object v1
+.end method
+
+.method public static final execSQL(Ljava/lang/String;)V
+    .locals 2
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .line 12
+    move-object v0, p0
+
+    check-cast v0, Ljava/lang/CharSequence;
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0}, Ljava/lang/CharSequence;->length()I
+
+    move-result v0
+
+    if-nez v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v0, 0x1
+
+    const/4 v1, 0x0
+
+    .line 13
+    invoke-static {v1, v0, v1}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->getDatabase()Lorg/greenrobot/greendao/database/Database;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-interface {v0, p0}, Lorg/greenrobot/greendao/database/Database;->execSQL(Ljava/lang/String;)V
+
+    :cond_1
+    :goto_0
+    return-void
+.end method
+
+.method public static synthetic execSQL$default(Ljava/lang/String;[Ljava/lang/String;ILjava/lang/Object;)Landroid/database/Cursor;
+    .locals 0
+
+    and-int/lit8 p2, p2, 0x2
+
+    if-eqz p2, :cond_0
+
+    const/4 p1, 0x0
+
+    .line 17
+    :cond_0
+    invoke-static {p0, p1}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->execSQL(Ljava/lang/String;[Ljava/lang/String;)Landroid/database/Cursor;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static final getDao(Lkotlin/jvm/functions/Function1;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+    .locals 3
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;"
+        }
+    .end annotation
+
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .line 73
+    sget-object v0, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->INSTANCE:Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+
+    sget-object v1, Lcom/ido/life/database/DaoManager;->INSTANCE:Lcom/ido/life/database/DaoManager;
+
+    invoke-virtual {v1}, Lcom/ido/life/database/DaoManager;->getGlobalDbUserId()J
+
+    move-result-wide v1
+
+    invoke-virtual {v0, v1, v2, p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDaoInternal(JLkotlin/jvm/functions/Function1;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static synthetic getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+    .locals 0
+
+    and-int/lit8 p1, p1, 0x1
+
+    if-eqz p1, :cond_0
+
+    const/4 p0, 0x0
+
+    .line 70
+    :cond_0
+    invoke-static {p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao(Lkotlin/jvm/functions/Function1;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method private static final getDaoInternal$lambda$0(Lkotlin/jvm/functions/Function1;Ljava/lang/Long;Lcom/ido/life/database/table/activityTime/DaoSession;)Lkotlin/Unit;
+    .locals 0
+
+    if-eqz p0, :cond_1
+
+    if-eqz p2, :cond_0
+
+    .line 83
+    invoke-virtual {p2}, Lcom/ido/life/database/table/activityTime/DaoSession;->getDeviceSettingDao()Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object p1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    invoke-interface {p0, p1}, Lkotlin/jvm/functions/Function1;->invoke(Ljava/lang/Object;)Ljava/lang/Object;
+
+    .line 84
+    :cond_1
+    sget-object p0, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p0
+.end method
+
+.method public static final queryDeviceSetting(Ljava/lang/String;)Lcom/ido/life/database/table/devicesetting/DeviceSetting;
+    .locals 6
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    .line 57
+    move-object v0, p0
+
+    check-cast v0, Ljava/lang/CharSequence;
+
+    invoke-static {v0}, Landroid/text/TextUtils;->isEmpty(Ljava/lang/CharSequence;)Z
+
+    move-result v0
+
+    const/4 v1, 0x0
+
+    if-eqz v0, :cond_0
+
+    return-object v1
+
+    :cond_0
+    const/4 v0, 0x1
+
+    .line 58
+    invoke-static {v1, v0, v1}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    invoke-virtual {v2}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->queryBuilder()Lorg/greenrobot/greendao/query/QueryBuilder;
+
+    move-result-object v2
+
+    if-eqz v2, :cond_1
+
+    .line 59
+    sget-object v3, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao$Properties;->DeviceMac:Lorg/greenrobot/greendao/Property;
+
+    invoke-virtual {v3, p0}, Lorg/greenrobot/greendao/Property;->eq(Ljava/lang/Object;)Lorg/greenrobot/greendao/query/WhereCondition;
+
+    move-result-object p0
+
+    const/4 v3, 0x0
+
+    new-array v3, v3, [Lorg/greenrobot/greendao/query/WhereCondition;
+
+    invoke-virtual {v2, p0, v3}, Lorg/greenrobot/greendao/query/QueryBuilder;->where(Lorg/greenrobot/greendao/query/WhereCondition;[Lorg/greenrobot/greendao/query/WhereCondition;)Lorg/greenrobot/greendao/query/QueryBuilder;
+
+    move-result-object p0
+
+    goto :goto_0
+
+    :cond_1
+    move-object p0, v1
+
+    :goto_0
+    const-wide/16 v2, 0x0
+
+    if-eqz p0, :cond_2
+
+    .line 60
+    invoke-virtual {p0}, Lorg/greenrobot/greendao/query/QueryBuilder;->count()J
+
+    move-result-wide v4
+
+    goto :goto_1
+
+    :cond_2
+    move-wide v4, v2
+
+    :goto_1
+    cmp-long v2, v4, v2
+
+    if-nez v2, :cond_3
+
+    return-object v1
+
+    :cond_3
+    if-eqz p0, :cond_4
+
+    .line 62
+    invoke-virtual {p0, v0}, Lorg/greenrobot/greendao/query/QueryBuilder;->limit(I)Lorg/greenrobot/greendao/query/QueryBuilder;
+
+    move-result-object p0
+
+    if-eqz p0, :cond_4
+
+    invoke-virtual {p0}, Lorg/greenrobot/greendao/query/QueryBuilder;->unique()Ljava/lang/Object;
+
+    move-result-object p0
+
+    move-object v1, p0
+
+    check-cast v1, Lcom/ido/life/database/table/devicesetting/DeviceSetting;
+
+    :cond_4
+    return-object v1
+.end method
+
+.method public static final save(Lcom/ido/life/database/table/devicesetting/DeviceSetting;)V
+    .locals 3
+    .annotation runtime Lkotlin/jvm/JvmStatic;
+    .end annotation
+
+    if-nez p0, :cond_0
+
+    return-void
+
+    .line 40
+    :cond_0
+    invoke-virtual {p0}, Lcom/ido/life/database/table/devicesetting/DeviceSetting;->getDeviceMac()Ljava/lang/String;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->queryDeviceSetting(Ljava/lang/String;)Lcom/ido/life/database/table/devicesetting/DeviceSetting;
+
+    move-result-object v0
+
+    const/4 v1, 0x1
+
+    const/4 v2, 0x0
+
+    if-eqz v0, :cond_2
+
+    .line 42
+    invoke-virtual {v0}, Lcom/ido/life/database/table/devicesetting/DeviceSetting;->getId()Ljava/lang/Long;
+
+    move-result-object v0
+
+    invoke-virtual {p0, v0}, Lcom/ido/life/database/table/devicesetting/DeviceSetting;->setId(Ljava/lang/Long;)V
+
+    .line 43
+    invoke-static {v2, v1, v2}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_1
+
+    invoke-virtual {v0, p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->update(Ljava/lang/Object;)V
+
+    .line 44
+    :cond_1
+    sget-object v0, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->INSTANCE:Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+
+    invoke-virtual {v0, p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->notifyUpdate(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    .line 46
+    :cond_2
+    invoke-virtual {p0, v2}, Lcom/ido/life/database/table/devicesetting/DeviceSetting;->setId(Ljava/lang/Long;)V
+
+    .line 47
+    invoke-static {v2, v1, v2}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDao$default(Lkotlin/jvm/functions/Function1;ILjava/lang/Object;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_3
+
+    invoke-virtual {v0, p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;->insert(Ljava/lang/Object;)J
+
+    .line 48
+    :cond_3
+    sget-object v0, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->INSTANCE:Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;
+
+    invoke-virtual {v0, p0}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->notifyAdd(Ljava/lang/Object;)V
+
+    :goto_0
+    return-void
+.end method
+
+
+# virtual methods
+.method protected getDaoInternal(JLkotlin/jvm/functions/Function1;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(J",
+            "Lkotlin/jvm/functions/Function1<",
+            "-",
+            "Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;"
+        }
+    .end annotation
+
+    .line 81
+    invoke-static {p1, p2}, Ljava/lang/Long;->valueOf(J)Ljava/lang/Long;
+
+    move-result-object p1
+
+    .line 80
+    new-instance p2, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper$$ExternalSyntheticLambda0;
+
+    invoke-direct {p2, p3}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper$$ExternalSyntheticLambda0;-><init>(Lkotlin/jvm/functions/Function1;)V
+
+    invoke-virtual {p0, p1, p2}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDaoSession(Ljava/lang/Long;Lkotlin/jvm/functions/Function2;)Lcom/ido/life/database/table/activityTime/DaoSession;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_0
+
+    .line 84
+    invoke-virtual {p1}, Lcom/ido/life/database/table/activityTime/DaoSession;->getDeviceSettingDao()Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object p1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p1, 0x0
+
+    :goto_0
+    return-object p1
+.end method
+
+.method public bridge synthetic getDaoInternal(JLkotlin/jvm/functions/Function1;)Lorg/greenrobot/greendao/AbstractDao;
+    .locals 0
+
+    .line 8
+    invoke-virtual {p0, p1, p2, p3}, Lcom/ido/life/database/table/devicesetting/DeviceSettingHelper;->getDaoInternal(JLkotlin/jvm/functions/Function1;)Lcom/ido/life/database/table/devicesetting/DeviceSettingDao;
+
+    move-result-object p1
+
+    check-cast p1, Lorg/greenrobot/greendao/AbstractDao;
+
+    return-object p1
+.end method
+
+.method public getTbName()Ljava/lang/String;
+    .locals 1
+
+    .line 66
+    const-string v0, "DEVICE_SETTING"
+
+    return-object v0
+.end method

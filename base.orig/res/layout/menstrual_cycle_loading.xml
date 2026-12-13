@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_loading" android:tag="layout/menstrual_cycle_loading_0" android:background="@drawable/shape_rectangle_white_16_corner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_loading" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/menstrual_loading" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1390" android:layout_marginStart="@dimen/sw_dp_10" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:gravity="center_vertical" android:id="@id/tv_filter_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="筛选项" android:singleLine="true" android:paddingVertical="@dimen/sw_dp_12" />
+    <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="1.0dp" />
+</LinearLayout>

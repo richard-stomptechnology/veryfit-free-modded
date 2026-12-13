@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_step_remind_set_layout_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_20">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_switch" android:background="@drawable/bg_white_16_corner" android:layout_marginTop="@dimen/sw_dp_8" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_10302" style="@style/style_function_item.v2" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_10303" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_12" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

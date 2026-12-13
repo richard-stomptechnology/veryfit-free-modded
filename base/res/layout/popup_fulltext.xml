@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:orientation="vertical" android:padding="24.0dp" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="#333" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/key_2797" />
+    <ScrollView android:padding="4.0dp" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="300.0dp" android:fillViewport="true">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="#444" android:id="@id/dialog_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingMultiplier="1.2" />
+    </ScrollView>
+    <com.ido.common.view.button.ThemeColorDialogBtnTimeTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/dialog_close" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="16.0dp" android:text="@string/key_224" />
+</com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>

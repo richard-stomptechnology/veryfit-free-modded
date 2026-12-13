@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_sport_predict" android:padding="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:id="@id/tv_sport_predict" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size20sp" android:id="@id/tv_sport_predict_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <ProgressBar android:id="@id/sport_predict_progress" android:layout_width="match_parent" android:layout_height="10.0dp" android:layout_marginTop="@dimen/sw_dp_10" android:progress="50" android:progressDrawable="@drawable/bg_progressbar" style="?android:progressBarStyleHorizontal" />
+</LinearLayout>

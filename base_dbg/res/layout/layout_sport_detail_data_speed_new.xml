@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_sport_detail_speed_item" android:tag="layout/layout_sport_detail_data_speed_new_0" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:id="@id/tv_sport_pace_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2667" style="@style/text_normal_black" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_sport_speed_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5131" android:layout_marginStart="@dimen/sw_dp_6" style="@style/text_small_gray" />
+        </LinearLayout>
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_22" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_5" android:layout_marginEnd="@dimen/sw_dp_11">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_sport_item_speed" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2667" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_24" android:layout_toEndOf="@id/tv_sport_item_speed_km" style="@style/text_small_gray" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_sport_item_speed_km" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5128" android:layout_centerVertical="true" style="@style/text_small_gray" />
+        </RelativeLayout>
+        <com.ido.life.customview.viewgroup.SportKmSpace android:id="@id/sport_km_speed" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</LinearLayout>

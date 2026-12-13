@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:id="@id/rlLayout" android:tag="layout/dialog_waiting_top_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progress_bar" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:indeterminateDrawable="@drawable/shape_top_progress" android:layout_centerVertical="true" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/waiting_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_10" android:layout_toEndOf="@id/progress_bar" />
+</RelativeLayout>

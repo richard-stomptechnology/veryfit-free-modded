@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:tag="layout/activity_register_0" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/mainLayout" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <include layout="@layout/layout_common_title" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_32" android:layout_marginRight="@dimen/sw_dp_32">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:layout_gravity="start" android:id="@id/rtv_register_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1748" style="@style/comm_title_style" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:text="@string/key_1749" style="@style/comm_title_tip_style" />
+            <com.ido.life.module.user.view.ViewMeCountryArea android:id="@id/country_area_view" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_50" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_rgister_account_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_1753" android:layout_marginStart="@dimen/sw_dp_8" style="@style/comm_lable_style" />
+            <com.ido.life.module.user.view.ViewMePhone android:id="@id/phone_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textColor="@color/color_131825" android:id="@id/tv_login_account_password" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <com.ido.life.module.user.view.ViewMePassword android:id="@id/password_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" />
+            <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32">
+                <CheckBox android:textSize="@dimen/size12sp" android:id="@id/cb_agreement" android:background="@drawable/selector_checkbox_button_privicy" android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" android:button="@null" android:text="" android:layout_centerVertical="true" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/com_color_black_69" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_private_agreement" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="false" android:layout_marginStart="@dimen/sw_dp_5" android:layout_toEndOf="@id/cb_agreement" />
+            </RelativeLayout>
+            <RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16">
+                <CheckBox android:textSize="@dimen/size12sp" android:id="@id/cb_agreement2" android:background="@drawable/selector_checkbox_button_privicy" android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" android:checked="false" android:button="@null" android:text="" android:layout_centerVertical="true" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/com_color_black_69" android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/tv_user_experience" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_115823" android:singleLine="false" android:layout_marginStart="@dimen/sw_dp_5" android:layout_toEndOf="@id/cb_agreement2" />
+            </RelativeLayout>
+        </LinearLayout>
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:enabled="false" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_right_bottom" android:paddingLeft="@dimen/sw_dp_5" android:paddingRight="@dimen/sw_dp_5" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_759" android:layout_centerHorizontal="true" style="@style/comm_btn_style" />
+        <View android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/laterTv" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_47" android:layout_marginBottom="@dimen/sw_dp_60" android:text="@string/key_1477" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+</ScrollView>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/ll_parent" android:tag="layout/activity_sport_data_select_layout_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_115318" android:layout_marginStart="@dimen/sw_dp_15" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:text="@string/key_115319" android:layout_marginStart="@dimen/sw_dp_15" />
+    <androidx.appcompat.widget.LinearLayoutCompat android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_item3" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:src="@mipmap/ic_sport_screen2" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:text="3-item" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_115320" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_item4" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:src="@mipmap/ic_sport_screen1" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:text="4-item" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_115321" />
+        </LinearLayout>
+    </androidx.appcompat.widget.LinearLayoutCompat>
+    <Space android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <androidx.appcompat.widget.AppCompatButton android:textColor="@color/white" android:id="@id/btn_confirm" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_10" android:text="@string/key_114952" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:id="@id/rlWsDataEmpty" android:tag="layout/no_weight_scale_data_layout_0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_no_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/image_empty_task" android:layout_centerInParent="true" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tvTips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_9798" android:layout_below="@id/iv_no_data" android:layout_centerInParent="true" />
+</RelativeLayout>

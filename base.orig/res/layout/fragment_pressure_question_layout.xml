@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/fragment_pressure_question_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size22sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_question" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout android:id="@id/ll_answer_never" style="@style/style_pressure_question_lay">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_never_pre" android:text="A" style="@style/style_pressure_question_anser_option" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_never" android:text="@string/anser_never" style="@style/style_pressure_question_answer_item_new" />
+    </com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout android:id="@id/ll_answer_sometime" android:layout_marginTop="@dimen/sw_dp_14" style="@style/style_pressure_question_lay">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_sometime_pre" android:text="B" style="@style/style_pressure_question_anser_option" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_sometime" android:text="@string/anser_sometime" style="@style/style_pressure_question_answer_item_new" />
+    </com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout android:id="@id/ll_answer_often" android:layout_marginTop="@dimen/sw_dp_14" style="@style/style_pressure_question_lay">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_often_pre" android:text="C" style="@style/style_pressure_question_anser_option" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_often" android:text="@string/anser_often" style="@style/style_pressure_question_answer_item_new" />
+    </com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout android:id="@id/ll_answer_always" android:layout_marginTop="@dimen/sw_dp_14" style="@style/style_pressure_question_lay">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_always_pre" android:text="D" style="@style/style_pressure_question_anser_option" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_answer_always" android:text="@string/anser_always" style="@style/style_pressure_question_answer_item_new" />
+    </com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

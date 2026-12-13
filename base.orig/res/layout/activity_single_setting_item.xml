@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_single_setting_item_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <ViewStub android:id="@id/vs_google_psm" android:layout="@layout/layout_google_psm" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_xiaomi_self_start" android:layout="@layout/layout_xiaomi_self_start" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_xiaomi_psm" android:layout="@layout/layout_xiaomi_psm" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_huawei_psm" android:layout="@layout/layout_huawei_psm" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_huawei_clear_protect" android:layout="@layout/layout_huawei_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_oppo_psm" android:layout="@layout/layout_oppo_psm" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_oppo_clear_protect" android:layout="@layout/layout_oppo_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_vivo_self_start" android:layout="@layout/layout_vivo_self_start" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_vivo_associative_start" android:layout="@layout/layout_vivo_associative_start" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_vivo_power_protect" android:layout="@layout/layout_vivo_power_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_vivo_clear_protect" android:layout="@layout/layout_oppo_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_one_plus_self_start" android:layout="@layout/layout_one_plus_self_start" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_one_plus_background_behavior" android:layout="@layout/layout_one_plus_background_behavior" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_one_plus_clear_protect" android:layout="@layout/layout_oppo_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_samsung_self_start" android:layout="@layout/layout_samsung_self_start" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_samsung_background_behavior" android:layout="@layout/layout_samsung_background_behavior" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_samsung_clear_protect" android:layout="@layout/layout_samsung_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_realme_psm" android:layout="@layout/layout_oppo_psm" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_realme_clear_protect" android:layout="@layout/layout_oppo_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_meizu_background_behavior" android:layout="@layout/layout_meizu_background_behavior" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_meizu_clear_protect" android:layout="@layout/layout_meizu_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_honor_psm" android:layout="@layout/layout_huawei_psm" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_honor_clear_protect" android:layout="@layout/layout_huawei_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_lenovo_background_behavior" android:layout="@layout/layout_lenovo_background_behavior" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_lenovo_self_start" android:layout="@layout/layout_lenovo_self_start" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_poco_background_behavior" android:layout="@layout/layout_poco_background_behavior" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <ViewStub android:id="@id/vs_poco_clear_protect" android:layout="@layout/layout_poco_clear_protect" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </RelativeLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_9160" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_to_set" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginBottom="@dimen/sw_dp_30" android:text="@string/key_1178" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

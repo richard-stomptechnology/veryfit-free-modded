@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/ll_failure_training" android:tag="layout/foot_my_training_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_failure_training" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_29" android:layout_marginBottom="@dimen/sw_dp_29" android:text="@string/key_9852" />
+</LinearLayout>

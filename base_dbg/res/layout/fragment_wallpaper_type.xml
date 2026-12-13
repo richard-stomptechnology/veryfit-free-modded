@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:tag="layout/fragment_wallpaper_type_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="true">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="@string/key_756" app:srlTextRefreshing="@string/key_1485" app:srlTextRelease="@string/key_629" />
+        <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_member_banner_parent" android:background="@mipmap/member_banner_style_one" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_76" android:layout_marginBottom="@dimen/sw_dp_16" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_60" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <TextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:ellipsize="end" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_9876" android:maxLines="2" />
+                    <TextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:textColor="@color/color_FFEED6" android:gravity="center" android:id="@id/tv_go" android:background="@drawable/bg_0b0b0b_corners_10dp" android:layout_width="@dimen/sw_dp_38" android:layout_height="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_6" android:text="GO" />
+                </LinearLayout>
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:id="@id/refresh_footer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+    <include android:layout_gravity="center" android:id="@id/lay_normal_no_data" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_base_no_data" />
+    <include android:layout_gravity="center" android:id="@id/layout_vip_no_data" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_vip_coupon_use_no_data" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

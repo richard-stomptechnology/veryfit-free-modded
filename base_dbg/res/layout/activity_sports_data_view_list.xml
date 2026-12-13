@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.LoadingLayout android:id="@id/llContainer" android:tag="layout/activity_sports_data_view_list_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_16" android:paddingTop="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.common.view.IdoCompatTextView android:textSize="13.0sp" android:textColor="#ff82868f" android:gravity="left" android:id="@id/tv_title_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginRight="@dimen/sw_dp_16" android:text="@string/key_2844" />
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+                <include layout="@layout/list_spacer" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+</com.ido.life.customview.LoadingLayout>

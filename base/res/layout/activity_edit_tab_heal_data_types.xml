@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/activity_edit_heal_data_types" android:tag="layout/activity_edit_tab_heal_data_types_0" android:background="@color/color_F2F3F6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_9233" android:paddingStart="@dimen/sw_dp_16" style="@style/text_normal_black" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_sport_show" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_9234" style="@style/text_normal_black" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_9" android:layout_marginEnd="@dimen/sw_dp_9" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_sport_hide" android:paddingLeft="@dimen/sw_dp_16" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_9232" style="@style/text_normal_black" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view2" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_9" android:layout_marginEnd="@dimen/sw_dp_9" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

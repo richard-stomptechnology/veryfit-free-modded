@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:top="@dimen/sw_dp_6" android:bottom="@dimen/sw_dp_1">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_12" />
+            <solid android:color="@color/translate" />
+        </shape>
+    </item>
+    <item android:left="@dimen/sw_dp_4" android:top="@dimen/sw_dp_5" android:right="@dimen/sw_dp_4" android:bottom="@dimen/sw_dp_2">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_12" />
+            <solid android:color="#03000000" />
+        </shape>
+    </item>
+    <item android:left="@dimen/sw_dp_4" android:top="@dimen/sw_dp_4" android:right="@dimen/sw_dp_4" android:bottom="@dimen/sw_dp_3">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_12" />
+            <solid android:color="#05000000" />
+        </shape>
+    </item>
+    <item android:left="@dimen/sw_dp_5" android:top="@dimen/sw_dp_3" android:right="@dimen/sw_dp_5" android:bottom="@dimen/sw_dp_4">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_12" />
+            <solid android:color="#08000000" />
+        </shape>
+    </item>
+    <item android:left="@dimen/sw_dp_5" android:top="@dimen/sw_dp_2" android:right="@dimen/sw_dp_5" android:bottom="@dimen/sw_dp_5">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_12" />
+            <solid android:color="#0a000000" />
+        </shape>
+    </item>
+    <item android:left="@dimen/sw_dp_5" android:top="@dimen/sw_dp_1" android:right="@dimen/sw_dp_5" android:bottom="@dimen/sw_dp_6">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_12" />
+            <stroke android:width="@dimen/sw_dp_1" android:color="@color/color_EEEEEE" />
+            <solid android:color="@color/white" />
+        </shape>
+    </item>
+</layer-list>

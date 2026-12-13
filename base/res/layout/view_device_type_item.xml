@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:tag="layout/view_device_type_item_0" android:paddingTop="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_type_icon" android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_80" android:src="@mipmap/icon_type_watch" android:scaleType="fitXY" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size18sp" android:textColor="@color/color_35373E" android:id="@id/tv_type_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="手表" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_23" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_right" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/arrow_right" android:scaleType="fitXY" />
+</LinearLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_map_style_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_113494" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_map_change" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_24" />
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/lineOne" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:id="@id/tvTrackStyle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_113495" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_trajectory_style" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_24" />
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/lineTwo" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_21" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+</LinearLayout>

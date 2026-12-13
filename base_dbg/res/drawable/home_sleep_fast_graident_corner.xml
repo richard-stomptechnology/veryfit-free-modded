@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <gradient android:startColor="@color/color_fast_sleep" android:endColor="@color/com_color_white" android:angle="270.0" android:type="linear" android:gradientRadius="@dimen/sw_dp_4" />
+    <corners android:topRightRadius="@dimen/sw_dp_1" />
+</shape>

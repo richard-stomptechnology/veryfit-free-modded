@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenTopColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/expanded" android:background="@drawable/bg_white_16_top_corner" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <com.ido.life.module.view.imageview.ThemeColorMainImageView android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" android:src="@mipmap/rate_notice_group_up" />
+</com.ido.common.view.layout.ThemeBgSixeenTopColorLinearLayout>

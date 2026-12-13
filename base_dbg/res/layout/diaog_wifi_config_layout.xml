@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_48" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_11083" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_11084" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:layout_width="@dimen/sw_dp_90" android:layout_height="@dimen/sw_dp_90" android:src="@mipmap/body_scale_bind_icon" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_24">
+            <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/wifi_level_1" />
+            <com.ido.life.customview.DotView android:id="@id/dot_view" android:layout_width="@dimen/sw_dp_49" android:layout_height="@dimen/sw_dp_36" app:checked_color="@color/color_2277E7" app:checked_index="1" app:default_color="@color/color_EAEBED" app:dot_count="3" app:dot_margin="@dimen/sw_dp_12" app:draw_interval="400" app:show_small_dot="true" app:small_dot_color="@color/color_EAEBED" app:small_dot_count="2" app:small_dot_margin="@dimen/sw_dp_2" />
+        </LinearLayout>
+        <ImageView android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_139" android:src="@mipmap/wifi_config_end" />
+    </LinearLayout>
+    <com.ido.common.view.button.ThemeColorDialogBtnTimeTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:gravity="center" android:id="@id/btn_cancel" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_507" android:backgroundTint="@color/color_F1F2F6" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

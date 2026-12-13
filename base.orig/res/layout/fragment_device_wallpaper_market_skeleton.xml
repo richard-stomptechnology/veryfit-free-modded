@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_152" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <View android:background="@drawable/bg_color_eaeaf2_3dp" android:layout_width="@dimen/sw_dp_6" android:layout_height="@dimen/sw_dp_6" />
+        <View android:background="@drawable/bg_color_eaeaf2_3dp" android:layout_width="@dimen/sw_dp_6" android:layout_height="@dimen/sw_dp_6" android:layout_marginStart="@dimen/sw_dp_4" />
+        <View android:background="@drawable/bg_color_eaeaf2_3dp" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_6" android:layout_marginStart="@dimen/sw_dp_4" />
+        <View android:background="@drawable/bg_color_eaeaf2_3dp" android:layout_width="@dimen/sw_dp_6" android:layout_height="@dimen/sw_dp_6" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="horizontal" android:id="@id/img_knowledge" android:paddingTop="@dimen/sw_dp_19" android:paddingBottom="@dimen/sw_dp_23" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_90" android:layout_marginTop="@dimen/sw_dp_12" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <ImageView android:background="@drawable/bg_f4f4f8_corners_8dp" android:layout_width="@dimen/sw_dp_42" android:layout_height="@dimen/sw_dp_48" />
+        <View android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:background="@drawable/bg_f4f4f8_corners_8dp" android:layout_width="@dimen/sw_dp_42" android:layout_height="@dimen/sw_dp_48" />
+        <View android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:background="@drawable/bg_f4f4f8_corners_8dp" android:layout_width="@dimen/sw_dp_42" android:layout_height="@dimen/sw_dp_48" />
+        <View android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:background="@drawable/bg_f4f4f8_corners_8dp" android:layout_width="@dimen/sw_dp_42" android:layout_height="@dimen/sw_dp_48" />
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+    <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_29" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_style_one" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+    </LinearLayout>
+    <View android:background="#1aa6a6a6" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8" />
+    <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_29" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_style_two" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="@dimen/sw_dp_106" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+            <View android:background="@drawable/bg_device_market_item_empty" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124" />
+            <com.ido.common.view.ThemeColorSkeletonTextView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_10" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8" />
+</LinearLayout>

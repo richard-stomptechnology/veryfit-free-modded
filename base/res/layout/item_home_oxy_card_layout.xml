@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/lay_item" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:id="@id/card_out" style="@style/style_home_card">
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/home_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/lay_out" style="@style/style_home_card_lay">
+                <LinearLayout style="@style/home_card_title_layout_style">
+                    <com.ido.common.view.IdoCompatTextView android:gravity="center_vertical" android:id="@id/tv_title" android:text="@string/key_862" style="@style/home_card_title_style" />
+                    <com.ido.life.customview.HomeIconAnimView android:id="@id/anim_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <com.ido.common.view.IdoCompatTextView android:id="@id/tv_date" android:layout_marginLeft="@dimen/sw_dp_12" android:layout_marginTop="@dimen/sw_dp_2" style="@style/home_card_date_style" />
+                <LinearLayout android:orientation="vertical" android:id="@id/lay_content" android:background="@drawable/mian_sleep_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <ImageView android:layout_gravity="right|bottom" android:id="@id/img_empty" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/main_oxy" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+                    <com.ido.life.customview.OxyProgressView android:id="@id/progress_oxy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8" app:oxy_indeterminate_color="@color/color_18DFE9" app:oxy_indeterminate_height="@dimen/sw_dp_8" app:oxy_indeterminate_width="@dimen/sw_dp_9" app:oxy_label_color="@color/color_D1D2D9" app:oxy_label_size="@dimen/size10sp" app:oxy_progress_distance="@dimen/sw_dp_4" app:oxy_progress_height="@dimen/sw_dp_8" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/lay_bottom" android:paddingLeft="@dimen/sw_dp_12" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.widget.textview.MediumTextView android:id="@id/tv_oxy" style="@style/style_home_card_item_value" />
+                    <com.ido.common.view.IdoCompatTextView android:id="@id/tv_oxy_unit" android:text="%" style="@style/style_home_card_item_unit" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.ido.life.customview.cardview.CustomCardView>
+</LinearLayout>

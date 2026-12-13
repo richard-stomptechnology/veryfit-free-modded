@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/widget_custom_time_picker_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.watch.life.wheelview.view.WheelView android:id="@id/wheel_data" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:wheelview_lineSpacingMultiplier="2.2" app:wheelview_textSize="@dimen/size20sp" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/com_color_black_text" android:id="@id/unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="时" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_74" />
+</RelativeLayout>

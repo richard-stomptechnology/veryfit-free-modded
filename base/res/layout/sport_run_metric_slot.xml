@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.sport.view.RunBottomView android:layout_width="wrap_content" android:layout_height="wrap_content" app:run_bottom_view_data="--" app:run_bottom_view_dataTextSize="@dimen/size22sp" app:run_bottom_view_data_color="@color/com_color_white" app:run_bottom_view_isCurrentLine="false" app:run_bottom_view_unit="" app:run_bottom_view_unitTextSize="@dimen/size14sp" app:run_bottom_view_unit_color="@color/com_color_white_54"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

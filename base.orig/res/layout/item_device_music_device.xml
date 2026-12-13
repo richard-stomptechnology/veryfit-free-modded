@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/check_music" android:background="@drawable/selector_check_box_normal" android:clickable="false" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:button="@null" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_index" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0px" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_14">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textStyle="bold" android:id="@id/tv_music_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="无缘" style="@style/text_normal_black" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_music_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:text="陶喆" style="@style/text_small_gray" />
+        </LinearLayout>
+        <ImageView android:gravity="center_vertical" android:layout_gravity="center_vertical" android:id="@id/iv_music_edit" android:paddingTop="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/point_more" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_20" />
+    </LinearLayout>
+    <androidx.legacy.widget.Space android:id="@id/space" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_108" />
+</LinearLayout>

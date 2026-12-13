@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/main" android:tag="layout/activity_habit_training_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:orientation="vertical" android:id="@id/scroll_view" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintTop_toBottomOf="@id/layout_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginHorizontal="16.0dp">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/enabled_habits_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/key_113591" app:layout_constraintBottom_toTopOf="@id/disabled_habits_list" app:layout_constraintTop_toBottomOf="@id/enable_habits_list" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/enable_habits_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toTopOf="@id/disabled_habits_title" app:layout_constraintTop_toBottomOf="@id/toolbar" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="16.0sp" android:textStyle="bold" android:id="@id/disabled_habits_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" android:text="@string/key_113590" app:layout_constraintBottom_toTopOf="@id/disabled_habits_list" app:layout_constraintTop_toBottomOf="@id/enable_habits_list" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/disabled_habits_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/enable_habits_list" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

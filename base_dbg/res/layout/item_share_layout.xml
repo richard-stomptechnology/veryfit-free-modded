@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/lay_item_share" android:paddingLeft="@dimen/sw_dp_19" android:paddingRight="@dimen/sw_dp_19" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.life.customview.HealthReportCircleImageView android:id="@id/img_app_icon" android:layout_width="@dimen/sw_dp_38" android:layout_height="@dimen/sw_dp_38" />
+    <TextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:ellipsize="end" android:id="@id/tv_app_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:singleLine="true" />
+</LinearLayout>

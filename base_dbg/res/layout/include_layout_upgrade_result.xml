@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_upgrade_result" android:tag="layout/include_layout_upgrade_result_0" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="#9c9da0" android:gravity="center" android:id="@id/tv_fireware_success_waiting_time_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_2389" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="#9c9da0" android:gravity="center" android:id="@id/tv_fireware_success_waiting_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_2390" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_26" android:layout_marginEnd="@dimen/sw_dp_26">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_close" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.common.view.button.ThemeColorDialogBtnTimeTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="end" android:gravity="center" android:id="@id/tv_close" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:padding="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:ems="8" android:layout_marginEnd="@dimen/sw_dp_10" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_retry" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:enabled="false" android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/device_upgrade_retry" android:ellipsize="end" android:gravity="center" android:id="@id/tv_retry" android:background="@drawable/device_upgrade_retry_bg" android:padding="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_926" android:maxLines="1" android:ems="8" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

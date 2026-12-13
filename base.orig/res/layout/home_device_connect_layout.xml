@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_device_status" android:paddingTop="@dimen/sw_dp_13" android:paddingBottom="@dimen/sw_dp_13" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_device_status_content" android:background="@drawable/shape_rectangle_bg_light_orange_6_corner" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_10" android:backgroundTint="@color/color_09ED3816">
+            <FrameLayout android:id="@id/lay_device_syncing" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18">
+                <com.ido.life.customview.HomeSyncProgressView android:layout_gravity="center" android:id="@id/home_device_sync_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:home_progress_background_color="#0aed3816" app:home_progress_center_color="@android:color/transparent" app:home_progress_color="@color/color_ED3816" app:home_progress_max="100" app:home_progress_width="@dimen/sw_dp_2" />
+                <ImageView android:layout_gravity="center" android:id="@id/img_home_device" android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:textColor="@color/color_ED3816" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="@dimen/sw_dp_4" />
+            <ImageView android:id="@id/img_home_device_arrow_right" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:src="@mipmap/home_add_device_arrow_right" android:layout_marginStart="@dimen/sw_dp_2" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/img_more_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/device_more" />
+    </LinearLayout>
+</LinearLayout>

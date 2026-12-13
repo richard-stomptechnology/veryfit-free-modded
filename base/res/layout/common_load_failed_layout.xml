@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/lay_load_failed" android:tag="layout/common_load_failed_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1367" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_retry" android:background="@drawable/shape_rectangle_bg_red_10_corner" android:paddingTop="@dimen/sw_dp_4" android:paddingBottom="@dimen/sw_dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_926" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

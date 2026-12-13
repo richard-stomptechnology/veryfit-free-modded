@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/load_failed" android:tag="layout/menstrual_cycle_load_failed_0" android:layout_width="match_parent" android:layout_height="match_parent" android:alpha="0.6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_load_failed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1367" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_131825" android:id="@id/tv_retry" android:background="@drawable/shape_rectangle_bg_gray_6_corner" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_926" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" android:backgroundTint="@color/color_F1F2F6" />
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

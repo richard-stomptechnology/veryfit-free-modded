@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_music_list_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_music_list" android:layout_width="match_parent" android:layout_height="match_parent" />
+</LinearLayout>

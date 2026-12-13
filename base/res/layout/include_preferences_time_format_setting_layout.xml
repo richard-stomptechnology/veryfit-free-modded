@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:id="@id/layout_time_format"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:tag="layout/include_preferences_time_format_setting_layout_0" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_607" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" style="@style/preferences_type_title_style" />
+    <RadioGroup android:orientation="vertical" android:id="@id/rg_time_format" android:tag="layout/include_preferences_time_format_setting_layout_1" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" style="@style/preferences_item_layout_style">
+        <com.ido.life.customview.MediumRadioButton android:id="@id/rb_follow_system" android:text="@string/key_211" android:textAllCaps="false" style="@style/preferences_RadioButton_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/rb_time_format_12" android:text="@string/key_29" android:textAllCaps="false" style="@style/preferences_RadioButton_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/rb_time_format_24" android:text="@string/key_38" android:textAllCaps="false" style="@style/preferences_RadioButton_style" />
+    </RadioGroup>
+</merge>

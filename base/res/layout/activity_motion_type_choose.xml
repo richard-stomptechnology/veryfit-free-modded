@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorConstraintLayout android:tag="layout/activity_motion_type_choose_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.LoadingLayout android:orientation="vertical" android:id="@id/llContainer" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" app:defaultLayout="loading" app:llHeaderResId="@layout/layout_motion_type_choose_header">
+        <LinearLayout android:orientation="vertical" android:id="@id/llContent" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+        </LinearLayout>
+    </com.ido.life.customview.LoadingLayout>
+</com.ido.common.view.layout.ThemeBgColorConstraintLayout>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:tag="layout/activity_shortcut_edit_0" android:background="@color/black" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_parent">
+            <LinearLayout android:orientation="vertical" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:paddingBottom="@dimen/sw_dp_5" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_25" />
+                <include android:id="@id/list_spacer" layout="@layout/list_spacer" />
+            </LinearLayout>
+        </LinearLayout>
+        <include android:id="@id/layout_load_failed" layout="@layout/layout_load_failed" />
+        <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+    </RelativeLayout>
+    <FrameLayout android:layout_gravity="center|bottom" android:background="@drawable/bg_shortcut_app_add_btn_layout" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/size16sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/tvAdd" android:background="@drawable/bg_shorcut_app_eidt" android:visibility="gone" android:layout_width="@dimen/sw_dp_200" android:layout_height="@dimen/sw_dp_50" android:layout_marginTop="@dimen/sw_dp_38" android:layout_marginBottom="@dimen/sw_dp_46" android:text="@string/key_1110" />
+    </FrameLayout>
+</FrameLayout>

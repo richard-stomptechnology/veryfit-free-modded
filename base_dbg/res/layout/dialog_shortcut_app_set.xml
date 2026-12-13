@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_shortcut_app_set_0" android:background="@drawable/bg_shortcut_app_dialog" android:padding="@dimen/sw_dp_25" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="16.0sp" android:textColor="@color/color_F0F0F2" android:id="@id/tvAppName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="活动三环" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivShortcutAppClose" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_9" android:src="@mipmap/icon_shortcut_app_close_dark" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <androidx.viewpager.widget.ViewPager android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_34" android:layout_marginBottom="@dimen/sw_dp_55" />
+    <RadioGroup android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RadioButton android:id="@id/rbPoint1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/bg_shortcut_point_selector" />
+        <RadioButton android:id="@id/rbPoint2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_15" android:button="@drawable/bg_shortcut_point_selector" />
+    </RadioGroup>
+    <TextView android:textSize="@dimen/size16sp" android:textColor="@drawable/shortcut_app_add_btn_text_color" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/tvAdd" android:background="@drawable/bg_shorcut_app_eidt" android:visibility="visible" android:layout_width="@dimen/sw_dp_200" android:layout_height="@dimen/sw_dp_50" android:layout_marginTop="@dimen/sw_dp_25" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_1110" />
+</LinearLayout>

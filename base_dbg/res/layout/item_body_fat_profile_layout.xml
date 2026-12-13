@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:orientation="vertical" android:id="@id/lay_content" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:ellipsize="end" android:id="@id/tv_type_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="2" android:layout_weight="1.0" />
+            <ImageView android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:src="@mipmap/arrow_right" />
+        </LinearLayout>
+        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size24sp" android:textStyle="bold" android:ellipsize="end" android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_2" android:layout_marginStart="@dimen/sw_dp_2" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_state" android:background="@drawable/bg_white_9_corner" android:paddingTop="@dimen/sw_dp_2" android:paddingBottom="@dimen/sw_dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:paddingStart="@dimen/sw_dp_6" android:paddingEnd="@dimen/sw_dp_6" />
+    </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+</LinearLayout>

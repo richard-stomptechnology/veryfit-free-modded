@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_545657" android:ellipsize="end" android:id="@id/mtv_msg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+    <View android:background="@color/color_E9E9EA" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" />
+</RelativeLayout>

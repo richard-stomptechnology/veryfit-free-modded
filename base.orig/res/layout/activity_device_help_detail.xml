@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_device_help_detail_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_50" layout="@layout/layout_common_title" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/guide_viewpager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/dots" android:paddingBottom="@dimen/sw_dp_30" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.CuteIndicator android:id="@id/indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" app:IndicatorDiaDimension="@dimen/sw_dp_6" app:IndicatorIsAnimation="true" app:IndicatorIsShadow="true" app:IndicatorSelectedWidthDimension="@dimen/sw_dp_20" app:IndicatorShadowRadiusDimension="@dimen/sw_dp_4" app:IndicatorSpaceDimension="@dimen/sw_dp_5" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

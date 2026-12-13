@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_setting_item_layout_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.textview.ThemeColorFourTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_group_title_one" android:paddingLeft="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_12" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_1502" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20">
+        <LinearLayout android:id="@id/lay_setting_one" android:onClick="onClick" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" style="@style/style_user_setting_item">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_setting_one" style="@style/style_setting_item_tv" />
+            <ImageView android:id="@id/img_setting_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/setting_selector" />
+        </LinearLayout>
+        <View android:id="@id/divider_group_one" android:background="@color/color_F2F2F6" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_10" />
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/space_one" style="@style/style_user_setting_item_divider" />
+        <LinearLayout android:id="@id/lay_setting_two" android:onClick="onClick" android:paddingEnd="@dimen/sw_dp_16" style="@style/style_user_setting_item">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_setting_two" android:paddingStart="@dimen/sw_dp_16" style="@style/style_setting_item_tv" />
+            <ImageView android:id="@id/img_setting_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/setting_selector" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/space_two" style="@style/style_user_setting_item_divider" />
+        <LinearLayout android:id="@id/lay_setting_three" android:onClick="onClick" android:paddingEnd="@dimen/sw_dp_16" style="@style/style_user_setting_item">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_setting_three" android:paddingStart="@dimen/sw_dp_16" style="@style/style_setting_item_tv" />
+            <ImageView android:id="@id/img_setting_three" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/setting_selector" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/space_three" style="@style/style_user_setting_item_divider" />
+    </LinearLayout>
+    <View android:id="@id/divider_group_two" android:background="@color/color_F2F2F6" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_10" />
+    <com.ido.common.view.textview.ThemeColorFourTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_group_title_two" android:paddingLeft="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_12" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_1503" />
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_temp_setting" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:id="@id/lay_temp_setting_c" android:onClick="onClick" android:paddingEnd="@dimen/sw_dp_16" style="@style/style_user_setting_item">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_temp_setting_c" android:paddingStart="@dimen/sw_dp_16" style="@style/style_setting_item_tv" />
+            <ImageView android:id="@id/img_temp_setting_c" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/setting_selector" />
+        </LinearLayout>
+        <View android:layout_width="match_parent" style="@style/style_user_setting_item_divider" />
+        <LinearLayout android:id="@id/lay_temp_setting_f" android:onClick="onClick" android:paddingEnd="@dimen/sw_dp_16" style="@style/style_user_setting_item">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_temp_setting_f" style="@style/style_setting_item_tv" />
+            <ImageView android:id="@id/img_temp_setting_f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/setting_selector" android:paddingStart="@dimen/sw_dp_16" />
+        </LinearLayout>
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

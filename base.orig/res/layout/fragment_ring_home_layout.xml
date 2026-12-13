@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/fragment_ring_home_layout_0" android:background="@color/translate" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:id="@id/ns_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_connect" android:tag="binding_1" android:paddingTop="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="match_parent">
+            <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_127" />
+            <com.ido.life.module.device.mabernnerview.view.MZBannerView android:id="@id/banner_view" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_209" app:canLoop="false" app:indicatorAlign="center" app:indicatorPaddingTop="@dimen/sw_dp_11" app:middle_page_cover="true" app:open_mz_mode="true" />
+            <include android:id="@id/item_device_info_new" layout="@layout/item_device_info_new" />
+            <com.ido.life.module.user.membercenter.view.WrapDeviceContentHeightViewPager2 android:id="@id/view_pager_details" android:background="@color/translate" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_42" android:layout_marginBottom="@dimen/sw_dp_12" />
+            <LinearLayout android:orientation="vertical" android:id="@id/lay_dev_connect_exception" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_4" android:layout_marginEnd="@dimen/sw_dp_4" />
+            <com.ido.life.module.view.CustomLinearLayout android:orientation="vertical" android:id="@id/device_ll_bg" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_18">
+                <com.ido.life.customview.Banner android:layout_gravity="center" android:id="@id/item_top_banner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" />
+                <com.ido.common.view.button.ThemeColorBtnMainButton android:textStyle="bold" android:layout_gravity="center" android:id="@id/btn_device_measure" android:layout_width="@dimen/sw_dp_188" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:minHeight="@dimen/sw_dp_48" android:text="@string/key_11059" android:paddingHorizontal="@dimen/sw_dp_5" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textStyle="bold" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_563" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_gesture_control" android:visibility="visible" android:layout_marginTop="@dimen/sw_dp_12" app:drawable_left="@mipmap/icon_device_gesture_control" app:has_bottom_divider="false" app:has_left_icon="true" app:has_right_icon="true" app:is_title_bold="true" app:title="@string/key_113611" app:title_right_icon_visible="true" style="@style/style_function_item_device" />
+                <FrameLayout android:id="@id/healthCheckFragment" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_24" android:layout_weight="1.0" />
+                <View android:id="@id/space" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_12" />
+            </com.ido.life.module.view.CustomLinearLayout>
+            <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/test_select_mall_ll" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_18">
+                <TextView android:textColor="@color/white" android:gravity="center" android:id="@id/tv_select_mall" android:background="@drawable/bg_black_12_conner" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_30" android:text="中国站 ▾" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <include android:id="@id/item_brand_mall" layout="@layout/item_brand_mall" />
+            <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_50" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</RelativeLayout>

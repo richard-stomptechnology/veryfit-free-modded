@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size16sp" android:textColor="@color/com_color_black" android:gravity="center" android:id="@id/tv" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:ems="8"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

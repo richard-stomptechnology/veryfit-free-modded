@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_preferences_setting_0" android:background="@color/color_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/tv_confirm" android:layout_below="@id/layout_parent">
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_737780" android:id="@id/tv_tip" android:paddingTop="@dimen/sw_dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_1770" android:paddingStart="@dimen/sw_dp_32" android:paddingEnd="@dimen/sw_dp_32" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_454D5A" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_6830" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" />
+        <androidx.core.widget.NestedScrollView android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_20">
+                <include android:id="@id/layout_unit" layout="@layout/include_preferences_unit_setting_layout" />
+                <include android:id="@id/layout_week_start" layout="@layout/include_preferences_week_start_setting_layout" />
+                <include android:id="@id/layout_time_format" layout="@layout/include_preferences_time_format_setting_layout" />
+                <include android:id="@id/layout_date_format" layout="@layout/include_preferences_date_format_setting_layout" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_588" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_confirm" android:background="@drawable/selector_bg_black_12_conner" android:paddingLeft="@dimen/sw_dp_81" android:paddingRight="@dimen/sw_dp_81" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_46" android:text="@string/key_759" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" android:layout_marginVertical="@dimen/sw_dp_24" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

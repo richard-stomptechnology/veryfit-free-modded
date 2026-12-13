@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_alignParentBottom="true" />
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_20">
+        <com.ido.life.customview.FlowTagLayout android:id="@id/flow_tag_history" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+</RelativeLayout>

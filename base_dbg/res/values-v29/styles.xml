@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="AppTheme" parent="@style/Theme.AppCompat.Light">
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowAnimationStyle">@style/MMAnimation.Activity</item>
+        <item name="android:background">@null</item>
+        <item name="android:windowActionBarOverlay">@null</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+        <item name="colorAccent">@color/white</item>
+        <item name="colorPrimary">@color/white</item>
+        <item name="colorPrimaryDark">@color/white</item>
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+    <style name="MonetizationAdsInternal.AdActivity" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:forceDarkAllowed">false</item>
+    </style>
+    <style name="Theme.UnityAds.FullScreen.TransparentNav" parent="@android:style/Theme.NoTitleBar.Fullscreen">
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:enforceNavigationBarContrast">false</item>
+    </style>
+</resources>

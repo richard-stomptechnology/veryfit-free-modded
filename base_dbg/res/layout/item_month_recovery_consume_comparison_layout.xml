@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/lay_month_recovery_consume" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:padding="@dimen/sw_dp_16" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/body_power_detail_title_new" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tv_month_current_result_ll" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_month_recovery_result" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_12" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" style="@style/distance_detail_desc" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@id/month_recovery_current_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="55" style="@style/body_power_month_tv" />
+            <TextView android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%/" style="@style/body_power_month_tv_newunit" />
+            <TextView android:id="@id/month_active_current_tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5122" style="@style/body_power_month_tv_unit" />
+        </LinearLayout>
+        <com.ido.life.customview.RadiusProgressTextBar android:layout_gravity="center" android:id="@id/month_recovery_current_process" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/body_electricity_bottom_tv_con" app:radius_indicator_label_enable="false" app:radius_indicator_label_enable_text_color="@color/white" app:radius_progress_height="@dimen/sw_dp_16" app:radius_progress_radius="@dimen/sw_dp_16" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@id/month_recovery_last_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="55" style="@style/body_power_month_tv" />
+            <TextView android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%/" style="@style/body_power_month_tv_newunit" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5122" style="@style/body_power_month_tv_unit" />
+        </LinearLayout>
+        <com.ido.life.customview.RadiusProgressTextBar android:layout_gravity="center" android:id="@id/month_recovery_last_process" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/body_electricity_bottom_tv_con" app:radius_indicator_label_enable="false" app:radius_indicator_label_enable_text_color="@color/black" app:radius_progress_height="@dimen/sw_dp_16" app:radius_progress_radius="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <TextView android:background="@color/color_line_user_gray" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginTop="@dimen/sw_dp_20" />
+    <LinearLayout android:orientation="vertical" android:id="@id/tv_month_last_result_ll" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:id="@id/tv_month_consume_result" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_12" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/title" style="@style/distance_detail_desc" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@id/month_consume_current_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="55" style="@style/body_power_month_tv" />
+            <TextView android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%/" style="@style/body_power_month_tv_newunit" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5122" style="@style/body_power_month_tv_unit" />
+        </LinearLayout>
+        <com.ido.life.customview.RadiusProgressTextBar android:layout_gravity="center" android:id="@id/month_consume_current_process" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/body_electricity_bottom_tv_con" app:radius_indicator_label_enable="false" app:radius_indicator_label_enable_text_color="@color/white" app:radius_progress_height="@dimen/sw_dp_16" app:radius_progress_radius="@dimen/sw_dp_16" />
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <TextView android:id="@id/month_consume_last_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="55" style="@style/body_power_month_tv" />
+            <TextView android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="%/" style="@style/body_power_month_tv_newunit" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5122" style="@style/body_power_month_tv_unit" />
+        </LinearLayout>
+        <com.ido.life.customview.RadiusProgressTextBar android:layout_gravity="center" android:id="@id/month_consume_last_process" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/body_electricity_bottom_tv_con" app:radius_indicator_label_enable="false" app:radius_indicator_label_enable_text_color="@color/black" app:radius_progress_height="@dimen/sw_dp_16" app:radius_progress_radius="@dimen/sw_dp_16" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_two" android:tag="layout/layout_alexa_search_reminder_0" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_4599" style="@style/alexa_title" />
+    <ImageView android:tag="layout/layout_alexa_search_reminder_1" android:src="@mipmap/alexa_help_guide_two" style="@style/alexa_image" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_search_reminder_2" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4600" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:tag="layout/layout_alexa_search_reminder_3" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4592" style="@style/alexa_content" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_reminder_4" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4888" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_reminder_5" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4889" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_reminder_6" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4890" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_4F6EB9" android:layout_gravity="center_horizontal" android:id="@id/rtv_two" android:tag="layout/layout_alexa_search_reminder_7" android:background="@drawable/bg_f1f2f6_corners_8dp" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_4598" android:paddingStart="@dimen/sw_dp_14" android:paddingEnd="@dimen/sw_dp_14" />
+    <com.ido.common.view.textview.ThemeColorLineView android:tag="layout/layout_alexa_search_reminder_8" style="@style/alexa_device_line" />
+</merge>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.life.module.view.ThemeHealthDetailTipLinearLayout android:orientation="vertical" android:id="@id/lay_tip_top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <androidx.constraintlayout.widget.ConstraintLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size20sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_type_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="-5%" app:layout_constraintStart_toStartOf="@id/tv_value" app:layout_constraintTop_toBottomOf="@id/tv_value" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" />
+        </com.ido.life.module.view.ThemeHealthDetailTipLinearLayout>
+        <include layout="@layout/common_chart_bottom" />
+    </LinearLayout>
+</FrameLayout>

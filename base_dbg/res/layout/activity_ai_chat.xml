@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout android:id="@id/drawer_layout" android:tag="layout/activity_ai_chat_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/lay_main_content" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include android:id="@id/layout_common_title" layout="@layout/layout_common_title" />
+        <FrameLayout android:tag="binding_2" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+            <include android:id="@id/layout_empty" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_ai_chat_empty" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_messages" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:visibility="gone" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+        </FrameLayout>
+        <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="horizontal" android:id="@id/lay_input_container" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_input_box" android:background="@drawable/shape_ai_chat_input_bg" android:layout_width="0.0dp" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_44" android:layout_weight="1.0" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_8">
+                <EditText android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:textColorHint="@color/color_A9ABAC" android:id="@id/et_input" android:background="@null" android:layout_width="0.0dp" android:layout_height="wrap_content" android:hint="@string/key_114413" android:maxLines="5" android:layout_weight="1.0" android:inputType="textMultiLine" android:textCursorDrawable="@drawable/shape_ai_chat_cursor" />
+                <ImageView android:id="@id/iv_send" android:padding="@dimen/sw_dp_4" android:focusable="true" android:clickable="true" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:src="@mipmap/ic_ai_chat_send_disable" android:layout_marginStart="@dimen/sw_dp_8" />
+            </LinearLayout>
+        </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <include android:layout_gravity="end" android:id="@id/layout_drawer" android:layout_width="@dimen/sw_dp_280" android:layout_height="match_parent" layout="@layout/layout_ai_chat_drawer" />
+</androidx.drawerlayout.widget.DrawerLayout>

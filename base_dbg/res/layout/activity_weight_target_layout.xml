@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_weight_target_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_6904" android:layout_marginStart="@dimen/sw_dp_32" />
+    <com.ido.common.view.layout.ThemeDialogBgCornerRelativeLayout android:background="@drawable/bg_color_ccffffff_corners_16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_init_weight" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_11061" android:layout_weight="1.0" style="@style/comm_lable_style" />
+            <com.ido.common.view.textview.ThemeColorClickTextView android:textSize="@dimen/size14sp" android:gravity="center_vertical" android:id="@id/tv_init_weight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/weight_divider" android:layout_below="@id/lay_init_weight" style="@style/user_center_divider_theme" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_init_weight_date" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/weight_divider">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_11062" android:layout_weight="1.0" style="@style/comm_lable_style" />
+            <com.ido.common.view.textview.ThemeColorClickTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_4F6EB9" android:gravity="center_vertical" android:id="@id/tv_init_weight_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </com.ido.common.view.layout.ThemeDialogBgCornerRelativeLayout>
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_382" android:layout_marginStart="@dimen/sw_dp_32" />
+    <com.ido.common.view.layout.ThemeDialogBgCornerRelativeLayout android:background="@drawable/bg_color_ccffffff_corners_16dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_weight_target" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_10215" android:layout_weight="1.0" style="@style/comm_lable_style" />
+            <com.ido.common.view.textview.ThemeColorClickTextView android:textSize="@dimen/size14sp" android:gravity="center_vertical" android:id="@id/tv_weight_target" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/weight_target_divider" android:layout_below="@id/lay_weight_target" style="@style/user_center_divider_theme" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_weight_target_date" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/weight_target_divider">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_11064" android:layout_weight="1.0" style="@style/comm_lable_style" />
+            <com.ido.common.view.textview.ThemeColorClickTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_4F6EB9" android:gravity="center_vertical" android:id="@id/tv_weight_target_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </com.ido.common.view.layout.ThemeDialogBgCornerRelativeLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

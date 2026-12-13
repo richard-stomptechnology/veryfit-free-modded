@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_my_theme" android:tag="layout/activity_my_theme_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="true">
+            <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlDrawableMarginRight="0.0dp" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextHeadVisibility="false" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:visibility="gone" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" />
+        </com.ido.smartrefresh.layout.SmartRefreshLayout>
+        <include android:layout_gravity="center" android:id="@id/lay_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_base_no_data" />
+    </RelativeLayout>
+</LinearLayout>

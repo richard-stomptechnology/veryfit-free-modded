@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:tag="layout/fragment_sync_data_layout_0" android:background="@drawable/bg_white_16_corner" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:id="@id/ll_sync_data" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_sync_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:text="@string/key_1259" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:ellipsize="end" android:id="@id/tv_last_sync_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3" android:maxLines="1" android:singleLine="true" android:layout_marginStart="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <RelativeLayout android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_15">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:layout_gravity="center_vertical" android:id="@id/manual_sync" android:layout_marginRight="@dimen/sw_dp_6" android:text="@string/key_1278" android:onClick="onClick" style="@style/SetManualSync" />
+            <include android:id="@id/layout_sync_data" android:visibility="gone" layout="@layout/layout_sync_data" />
+        </RelativeLayout>
+    </LinearLayout>
+    <View android:id="@id/sync_devider_line" style="@style/user_center_divider" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_history_sync" android:paddingLeft="@dimen/sw_dp_16" android:paddingTop="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <FrameLayout android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22">
+            <ImageView android:id="@id/img_history_sync_state" android:layout_width="match_parent" android:layout_height="match_parent" />
+            <ImageView android:layout_gravity="center" android:id="@id/img_history_syncing" android:visibility="gone" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:src="@mipmap/member_syncing_progress" />
+        </FrameLayout>
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_333333" android:id="@id/tv_history_sync_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_8" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

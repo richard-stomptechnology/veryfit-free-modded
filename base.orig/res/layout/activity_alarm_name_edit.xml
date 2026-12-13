@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_alarm_name_edit_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <EditText android:textSize="@dimen/size15sp" android:textColor="@color/color_282C2F" android:textColorHint="@color/color_A9ABAC" android:id="@id/et_alarm_name" android:background="@color/translate" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="@string/key_489" android:singleLine="true" android:imeOptions="actionUnspecified|normal" android:textCursorDrawable="@drawable/shape_rectangle_bg_black" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_15" />
+    <include layout="@layout/layout_divider" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_alarm_tip" android:layout_marginTop="@dimen/sw_dp_10" style="@style/tip_text_style" />
+</LinearLayout>

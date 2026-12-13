@@ -1,0 +1,5288 @@
+{
+  "L0": {
+    "course1": {
+      "walkTotalDuration": 1800,
+      "runTotalDuration": 0,
+      "totalDuration": 1800,
+      "intensity": 1,
+      "estimatedDistance": 2833,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 0,
+        "walkDuration": 1200,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 2,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 2,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 2,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course2": {
+      "walkTotalDuration": 1800,
+      "runTotalDuration": 0,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 2944,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 0,
+        "walkDuration": 1200,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 240
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 2,
+            "duration": 240
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 2,
+            "duration": 240
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 2,
+            "duration": 240
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course3": {
+      "walkTotalDuration": 1800,
+      "runTotalDuration": 0,
+      "totalDuration": 1800,
+      "intensity": 1,
+      "estimatedDistance": 2889,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 0,
+        "walkDuration": 1200,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 420
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 2,
+            "duration": 420
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course4": {
+      "walkTotalDuration": 1800,
+      "runTotalDuration": 0,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 2944,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 0,
+        "walkDuration": 1200,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 2,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course5": {
+      "walkTotalDuration": 1800,
+      "runTotalDuration": 0,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3000,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 0,
+        "walkDuration": 1200,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 540
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 2,
+            "duration": 540
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course6": {
+      "walkTotalDuration": 1800,
+      "runTotalDuration": 0,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3056,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 0,
+        "walkDuration": 1200,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 1200
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    }
+  },
+  "L1": {
+    "course1": {
+      "walkTotalDuration": 1200,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 600,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course2": {
+      "walkTotalDuration": 960,
+      "runTotalDuration": 840,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3339,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 840,
+        "walkDuration": 420,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course3": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 600,
+        "walkDuration": 660,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course4": {
+      "walkTotalDuration": 1200,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 600,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course5": {
+      "walkTotalDuration": 960,
+      "runTotalDuration": 840,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3339,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 840,
+        "walkDuration": 420,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course6": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 600,
+        "walkDuration": 660,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course7": {
+      "walkTotalDuration": 1200,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 600,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course8": {
+      "walkTotalDuration": 960,
+      "runTotalDuration": 840,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3339,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 840,
+        "walkDuration": 420,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course9": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 600,
+        "walkDuration": 660,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course10": {
+      "walkTotalDuration": 1200,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1200,
+        "runDuration": 600,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course11": {
+      "walkTotalDuration": 960,
+      "runTotalDuration": 840,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3339,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 840,
+        "walkDuration": 420,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course12": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 600,
+      "totalDuration": 1800,
+      "intensity": 2,
+      "estimatedDistance": 3139,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1260,
+        "runDuration": 600,
+        "walkDuration": 660,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 30
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    }
+  },
+  "L2": {
+    "course1": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course2": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 1260,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4383,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1080,
+        "walkDuration": 720,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course3": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course4": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course5": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 1260,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4383,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1080,
+        "walkDuration": 720,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course6": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course7": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course8": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 1260,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4383,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1080,
+        "walkDuration": 720,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course9": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course10": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 120
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course11": {
+      "walkTotalDuration": 1140,
+      "runTotalDuration": 1260,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4383,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1080,
+        "walkDuration": 720,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          },
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course12": {
+      "walkTotalDuration": 1020,
+      "runTotalDuration": 1380,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4483,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 360,
+        "runDuration": 180,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 180
+          },
+          {
+            "type": 1,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1800,
+        "runDuration": 1200,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          },
+          {
+            "type": 3,
+            "duration": 60
+          },
+          {
+            "type": 1,
+            "duration": 30
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    }
+  },
+  "L3": {
+    "course1": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1620,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4767,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course2": {
+      "walkTotalDuration": 480,
+      "runTotalDuration": 1920,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4989,
+      "warmUpMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 120
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2160,
+        "runDuration": 1920,
+        "walkDuration": 240,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      }
+    },
+    "course3": {
+      "walkTotalDuration": 900,
+      "runTotalDuration": 1800,
+      "totalDuration": 2700,
+      "intensity": 2,
+      "estimatedDistance": 5389,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2100,
+        "runDuration": 1800,
+        "walkDuration": 300,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1200
+          },
+          {
+            "type": 1,
+            "duration": 300
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course4": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1620,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4767,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course5": {
+      "walkTotalDuration": 480,
+      "runTotalDuration": 1920,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4989,
+      "warmUpMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 120
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2160,
+        "runDuration": 1920,
+        "walkDuration": 240,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      }
+    },
+    "course6": {
+      "walkTotalDuration": 900,
+      "runTotalDuration": 1800,
+      "totalDuration": 2700,
+      "intensity": 2,
+      "estimatedDistance": 5389,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2100,
+        "runDuration": 1800,
+        "walkDuration": 300,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1200
+          },
+          {
+            "type": 1,
+            "duration": 300
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course7": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1620,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4767,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course8": {
+      "walkTotalDuration": 480,
+      "runTotalDuration": 1920,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4989,
+      "warmUpMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 120
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2160,
+        "runDuration": 1920,
+        "walkDuration": 240,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      }
+    },
+    "course9": {
+      "walkTotalDuration": 900,
+      "runTotalDuration": 1800,
+      "totalDuration": 2700,
+      "intensity": 2,
+      "estimatedDistance": 5389,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2100,
+        "runDuration": 1800,
+        "walkDuration": 300,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1200
+          },
+          {
+            "type": 1,
+            "duration": 300
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    },
+    "course10": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1620,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4767,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 1,
+            "duration": 180
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 240,
+        "totalDuration": 240,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 240
+          }
+        ]
+      }
+    },
+    "course11": {
+      "walkTotalDuration": 480,
+      "runTotalDuration": 1920,
+      "totalDuration": 2400,
+      "intensity": 2,
+      "estimatedDistance": 4989,
+      "warmUpMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 120
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2160,
+        "runDuration": 1920,
+        "walkDuration": 240,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 480
+          },
+          {
+            "type": 1,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 120,
+        "totalDuration": 120,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 120
+          }
+        ]
+      }
+    },
+    "course12": {
+      "walkTotalDuration": 900,
+      "runTotalDuration": 1800,
+      "totalDuration": 2700,
+      "intensity": 2,
+      "estimatedDistance": 5389,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 2100,
+        "runDuration": 1800,
+        "walkDuration": 300,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1200
+          },
+          {
+            "type": 1,
+            "duration": 300
+          },
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 1,
+            "duration": 300
+          }
+        ]
+      }
+    }
+  },
+  "L4": {
+    "course1": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course2": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1820,
+      "totalDuration": 2600,
+      "intensity": 3,
+      "estimatedDistance": 4539,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1820,
+        "runDuration": 1220,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 600,
+        "runDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      }
+    },
+    "course3": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course4": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course5": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1820,
+      "totalDuration": 2600,
+      "intensity": 3,
+      "estimatedDistance": 4539,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1820,
+        "runDuration": 1220,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 600,
+        "runDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      }
+    },
+    "course6": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course7": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course8": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1820,
+      "totalDuration": 2600,
+      "intensity": 3,
+      "estimatedDistance": 4539,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1820,
+        "runDuration": 1220,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 600,
+        "runDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      }
+    },
+    "course9": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course10": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    },
+    "course11": {
+      "walkTotalDuration": 780,
+      "runTotalDuration": 1820,
+      "totalDuration": 2600,
+      "intensity": 3,
+      "estimatedDistance": 4539,
+      "warmUpMode": {
+        "walkDuration": 180,
+        "totalDuration": 180,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 180
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1820,
+        "runDuration": 1220,
+        "walkDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 420
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 3,
+            "duration": 600
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 600,
+        "runDuration": 600,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 600
+          }
+        ]
+      }
+    },
+    "course12": {
+      "walkTotalDuration": 660,
+      "runTotalDuration": 1980,
+      "totalDuration": 2640,
+      "intensity": 3,
+      "estimatedDistance": 5052,
+      "warmUpMode": {
+        "walkDuration": 300,
+        "totalDuration": 300,
+        "runDuration": 0,
+        "tranItems": [
+          {
+            "type": 2,
+            "duration": 300
+          }
+        ]
+      },
+      "mainTrainningMode": {
+        "totalDuration": 1980,
+        "runDuration": 1620,
+        "walkDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 1500
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          },
+          {
+            "type": 4,
+            "duration": 20
+          },
+          {
+            "type": 5,
+            "duration": 60
+          }
+        ]
+      },
+      "relaxMode": {
+        "walkDuration": 0,
+        "totalDuration": 360,
+        "runDuration": 360,
+        "tranItems": [
+          {
+            "type": 3,
+            "duration": 360
+          }
+        ]
+      }
+    }
+  }
+}

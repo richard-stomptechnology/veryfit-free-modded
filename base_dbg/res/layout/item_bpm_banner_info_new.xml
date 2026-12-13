@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/deviceInfoLayout_middle" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/csDeviceInfo" android:paddingLeft="@dimen/sw_dp_8" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:id="@id/mIvDeviceImg" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" android:src="@mipmap/ic_body_scale8_home_logo" android:scaleType="fitCenter" android:layout_centerInParent="true" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/mIvDeviceImg" app:layout_constraintLeft_toRightOf="@id/mIvDeviceImg" app:layout_constraintTop_toTopOf="@id/mIvDeviceImg">
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="15.0sp" android:layout_gravity="center_vertical" android:id="@id/mMtvDeviceName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/sw_dp_135" android:maxLines="2" />
+                    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/image_bpm_help" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_ws_home_help" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:id="@id/lay_ble_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6">
+                    <androidx.appcompat.widget.AppCompatImageView android:id="@id/mImageBlueToothIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_bluetooth" android:scaleType="centerInside" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="13.0sp" android:layout_gravity="center_vertical" android:id="@id/mMtvConnectStatus" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4174" android:layout_marginStart="@dimen/sw_dp_6" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_connect" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_8" android:layout_alignParentRight="true" android:layout_centerVertical="true" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" app:layout_constraintBottom_toBottomOf="@id/mIvDeviceImg" app:layout_constraintRight_toLeftOf="@id/iamge_arrow" app:layout_constraintTop_toTopOf="@id/mIvDeviceImg">
+                <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/ivConnecting" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@drawable/progress_loading" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:gravity="center" android:id="@id/mDeviceInfoState2" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_341" android:layout_marginStart="@dimen/sw_dp_3" />
+            </LinearLayout>
+            <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center_vertical" android:id="@id/iamge_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_12" android:src="@mipmap/btn_list_arrow" app:layout_constraintBottom_toBottomOf="@id/mIvDeviceImg" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/mIvDeviceImg" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/container_et" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerInParent="true" android:showDividers="middle" />
+    <com.ido.life.customview.authcodeview.PwdEditText android:id="@id/et" android:background="@android:color/transparent" android:layout_width="match_parent" android:layout_height="match_parent" android:inputType="number" />
+</RelativeLayout>

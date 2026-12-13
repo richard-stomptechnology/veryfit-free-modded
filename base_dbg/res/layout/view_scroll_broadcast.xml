@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/scroll_broadcast_container" android:clipChildren="true" android:clipToPadding="true" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/scroll_broadcast_content" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/scroll_broadcast_marquee_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/scroll_broadcast_image" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:scaleType="centerCrop" />
+            <TextView android:textSize="@dimen/size14sp" android:ellipsize="marquee" android:id="@id/scroll_broadcast_text" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scrollHorizontally="true" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" android:layout_marginStart="@dimen/sw_dp_8" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

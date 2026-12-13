@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_music_player_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <ImageView android:layout_gravity="center" android:id="@id/image_cover" android:layout_width="@dimen/sw_dp_287" android:layout_height="@dimen/sw_dp_287" android:layout_marginTop="@dimen/sw_dp_28" android:src="@mipmap/ic_launcher" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_music_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="Something Just Like This" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_82868F" android:gravity="center" android:id="@id/tv_singer_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:text="Mr.Wang" />
+    <SeekBar android:id="@id/seek_bar" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_20" android:progress="46" android:progressTint="@color/color_red" android:progressBackgroundTint="@color/black" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_progress_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" />
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_total_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/image_up" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" android:src="@mipmap/ic_launcher" />
+        <ImageView android:id="@id/image_play" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" android:src="@mipmap/ic_launcher" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" />
+        <ImageView android:id="@id/image_down" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" android:src="@mipmap/ic_launcher" />
+    </LinearLayout>
+    <ImageView android:id="@id/image_music_list" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_20" android:src="@mipmap/ic_launcher" />
+</LinearLayout>

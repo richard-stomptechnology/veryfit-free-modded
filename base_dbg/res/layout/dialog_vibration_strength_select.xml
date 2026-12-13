@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:tag="layout/dialog_vibration_strength_select_0" android:background="@drawable/shape_rectangle_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_picker_title" layout="@layout/layout_picker_title" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_strength_1" android:text="@string/key_2683" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_strength_2" android:text="@string/key_4749" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_strength_3" android:text="@string/key_2186" style="@style/style_week_select_check_box" />
+    <include android:id="@id/divider_3" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_strength_4" android:text="@string/key_2842" style="@style/style_week_select_check_box" />
+    <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" />
+    <include android:id="@id/app_widget_pick_title_bar" layout="@layout/app_widget_pick_title_bar" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

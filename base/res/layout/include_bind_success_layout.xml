@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_bind_success" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_31" android:paddingStart="@dimen/sw_dp_28" android:paddingEnd="@dimen/sw_dp_28"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_type_in_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_30" android:text="@string/key_1733" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_171A20" android:gravity="center" android:id="@id/tv_finish" android:paddingTop="@dimen/sw_dp_13" android:paddingBottom="@dimen/sw_dp_13" android:layout_width="@dimen/sw_dp_210" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_35" android:text="@string/key_1734" />
+</LinearLayout>

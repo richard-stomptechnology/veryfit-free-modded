@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_device_wallpaper_detail_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_common_title" layout="@layout/layout_common_title" />
+    <RelativeLayout android:id="@id/lay_detail" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_common_title">
+        <androidx.core.widget.NestedScrollView android:id="@id/scroll_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.youth.banner.Banner android:id="@id/banner_view" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_285" app:banner_indicator_height="@dimen/sw_dp_18" app:banner_indicator_normal_color="#66ffffff" app:banner_indicator_normal_width="@dimen/sw_dp_6" app:banner_indicator_selected_color="@color/white" app:banner_indicator_selected_width="@dimen/sw_dp_6" />
+                <com.ido.common.view.textview.ThemeColorFourTextView android:textSize="@dimen/size12sp" android:id="@id/iv_dial_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_12" android:text="@string/key_10723" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_dial_message" android:paddingTop="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <LinearLayout android:orientation="vertical" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:id="@id/mtv_dial_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" android:minHeight="@dimen/sw_dp_25">
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_FF4A00" android:id="@id/tv_gift" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9515" />
+                                <com.ido.common.view.textview.ThemeColorLineView2 android:id="@id/line_size_left" android:visibility="gone" android:layout_width="@dimen/sw_dp_1" android:layout_height="@dimen/dp_10" android:layout_marginStart="@dimen/sw_dp_8" />
+                                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:id="@id/mtv_dial_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8" />
+                                <LinearLayout android:gravity="center_vertical" android:id="@id/ll_install_num" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+                                    <com.ido.common.view.textview.ThemeColorLineView2 android:layout_width="@dimen/sw_dp_1" android:layout_height="@dimen/dp_10" />
+                                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:id="@id/tv_install_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size13sp" android:textColor="@color/white" android:id="@id/rtv_add_and_install" android:background="@drawable/shape_current_dial_btn_bg" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_62" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_8" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_price" android:tag="binding_3" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8">
+                            <com.ido.common.view.textview.ThemeColorRedTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:id="@id/mtv_dial_price_info" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_4" />
+                            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:id="@id/tv_state" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <include android:id="@id/detail_coupon_item_layout" layout="@layout/detail_coupon_item_layout" />
+                        </LinearLayout>
+                        <include android:id="@id/llLimitedFree" android:visibility="gone" layout="@layout/layout_common_limited_free" />
+                        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:gravity="center_vertical" android:id="@id/tvValidityDay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" />
+                        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:id="@id/tvConversionClose" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/flow_dial_tag" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" />
+                    </LinearLayout>
+                    <com.ido.life.customview.ExpandLayout android:id="@id/mtv_description" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_19" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:collapseIconResId="@mipmap/ic_dial_arrow_up" app:contentTextSize="@dimen/sw_dp_13" app:expandIconResId="@mipmap/ic_dial_arrow_down" app:expandIconWidth="@dimen/sw_dp_28" app:expandStyle="ICON" app:expandTextColor="@color/color_FF131825" app:maxLines="2" app:spaceMargin="@dimen/sw_dp_30" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/layout_color_select" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="0.5dp" />
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:textStyle="bold" android:id="@id/tv_color_title" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_10719" android:layout_marginStart="@dimen/sw_dp_8" style="@style/comm_rtv_text_style" />
+                        <HorizontalScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_24" android:overScrollMode="never">
+                            <LinearLayout android:orientation="horizontal" android:id="@id/layout_color_container" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        </HorizontalScrollView>
+                    </LinearLayout>
+                    <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_80" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <include android:id="@id/item_dial_detail_bottom_btn_layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/item_dial_detail_bottom_btn_layout" />
+        <include android:id="@id/layout_common_network_error" layout="@layout/layout_common_network_error" />
+        <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingStyleLeft="true" app:loadingText="@string/key_1485" />
+        <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view_order" android:background="@drawable/bg_e86808592_corners_16dp" android:visibility="gone" android:layout_width="@dimen/sw_dp_120" android:layout_height="@dimen/sw_dp_120" android:layout_centerInParent="true" app:loadingStyleLeft="true" app:loadingText="@string/key_8996" app:loadingTextColor="@color/white" />
+    </RelativeLayout>
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_family_account_target_0" android:background="@color/color_F2F3F6" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:id="@id/lay_target_step" android:background="@drawable/selector_item_top_16_corner_bg" android:layout_marginTop="@dimen/sw_dp_12" android:onClick="onClick" style="@style/style_member_target_set_lay">
+        <ImageView android:id="@id/img_target_step" android:src="@mipmap/member_target_set_step" style="@style/style_member_target_set_img" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_title_step" android:text="@string/key_132" style="@style/style_member_target_set_title" />
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_value_step" style="@style/style_member_target_set_value" />
+    </LinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="horizontal" android:id="@id/line_step" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorLineView style="@style/style_member_target_set_line" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:id="@id/lay_target_weight" android:onClick="onClick" style="@style/style_member_target_set_lay">
+        <ImageView android:id="@id/img_target_weight" android:src="@mipmap/member_target_set_weight" style="@style/style_member_target_set_img" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_title_weight" android:text="@string/key_680" style="@style/style_member_target_set_title" />
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_value_weight" style="@style/style_member_target_set_value" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="horizontal" android:id="@id/line_weight" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorLineView style="@style/style_member_target_set_line" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:id="@id/lay_target_calorie" android:onClick="onClick" style="@style/style_member_target_set_lay">
+        <ImageView android:id="@id/img_target_calorie" android:src="@mipmap/member_target_set_calorie" style="@style/style_member_target_set_img" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_title_calorie" android:text="@string/key_2065" style="@style/style_member_target_set_title" />
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_value_calorie" style="@style/style_member_target_set_value" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="horizontal" android:id="@id/line_calorie" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorLineView style="@style/style_member_target_set_line" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:id="@id/lay_target_exercise" android:onClick="onClick" style="@style/style_member_target_set_lay">
+        <ImageView android:id="@id/img_target_exercise" android:src="@mipmap/target_exercise" style="@style/style_member_target_set_img" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_title_exercise" android:text="@string/key_913" style="@style/style_member_target_set_title" />
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_value_exercise" style="@style/style_member_target_set_value" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="horizontal" android:id="@id/line_exercise" android:background="@color/white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorLineView style="@style/style_member_target_set_line" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <LinearLayout android:id="@id/lay_target_walk" android:background="@drawable/selector_item_bottom_16_corner_bg" android:onClick="onClick" style="@style/style_member_target_set_lay">
+        <ImageView android:id="@id/img_target_walk" android:src="@mipmap/member_target_set_walk" style="@style/style_member_target_set_img" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_title_walk" android:text="@string/key_960" style="@style/style_member_target_set_title" />
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_value_walk" style="@style/style_member_target_set_value" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

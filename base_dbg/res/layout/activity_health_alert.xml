@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_health_alert_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <com.ido.life.customview.viewgroup.CustomItemLabelViewStyleTwo android:id="@id/item_sleep_reminder" app:has_bottom_divider_two_style_two="true" app:subtitle_style_two="@string/key_11216" app:title_style_two="@string/key_11215" style="@style/style_health_alert" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelViewStyleTwo android:id="@id/item_cycle_reminder" app:has_bottom_divider_two_style_two="true" app:subtitle_style_two="@string/key_11218" app:title_style_two="@string/key_11217" style="@style/style_health_alert" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelViewStyleTwo android:id="@id/item_status_change_alert" app:has_bottom_divider_two_style_two="true" app:subtitle_style_two="@string/key_11220" app:title_style_two="@string/key_11219" style="@style/style_health_alert" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelViewStyleTwo android:id="@id/item_care_reminder" app:has_bottom_divider_two_style_two="false" app:subtitle_style_two="@string/key_11222" app:title_style_two="@string/key_11221" style="@style/style_health_alert" />
+    </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

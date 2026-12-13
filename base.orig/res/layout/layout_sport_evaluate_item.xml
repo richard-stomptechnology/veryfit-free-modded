@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/layout_sport_evaluate_item_0" android:paddingTop="@dimen/sw_dp_22" android:paddingBottom="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_sport_evaluate_item" android:background="@drawable/shape_rectangle_bg_sport_evaluate_13_corner" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_22" android:layout_marginEnd="@dimen/sw_dp_16">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_3046" android:layout_marginStart="@dimen/sw_dp_10" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textColor="@color/black" android:id="@id/tv_sport_evaluate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_10" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textColor="@color/black" android:id="@id/tv_sport_evaluate_time" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_10" />
+    </LinearLayout>
+</LinearLayout>

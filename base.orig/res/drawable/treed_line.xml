@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item>
+        <rotate android:visible="true" android:drawable="@drawable/treed_line2" android:fromDegrees="90.0" />
+    </item>
+</layer-list>

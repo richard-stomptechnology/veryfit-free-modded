@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="vertical" android:tag="layout/fragment_debug_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/lay_debug" app:drawable_left="@mipmap/icon_find_phone" app:has_bottom_divider="false" app:has_bottom_divider_two="true" app:is_need_change_left_img_tint="true" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_9108" style="@style/style_function_item_with_icon" />
+        <View style="@style/user_center_divider" />
+        <ImageView android:id="@id/iv_thumb" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/list_recycler" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+    </LinearLayout>
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/recycle_view" android:visibility="gone" android:layout_width="@dimen/sw_dp_260" android:layout_height="@dimen/sw_dp_260" android:layout_centerInParent="true" />
+</RelativeLayout>

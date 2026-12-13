@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_bottom_btn" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_30" android:layout_marginBottom="@dimen/sw_dp_20" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="match_parent" android:progress="100" android:progressDrawable="@drawable/dial_progress_bar_bg" style="?android:progressBarStyleHorizontal" />
+    <com.ido.common.widget.textview.RegularTextView android:enabled="true" android:textSize="@dimen/size17sp" android:textColor="@color/selector_dial_detail_btn_text_color" android:gravity="center" android:id="@id/rtv_bottom" android:background="@drawable/selector_dial_install_btn_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/key_62" />
+    <ImageView android:id="@id/iv_cancel" android:visibility="gone" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/icon_dial_cancel" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_12" android:layout_alignParentEnd="true" />
+</RelativeLayout>

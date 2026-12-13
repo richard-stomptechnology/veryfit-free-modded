@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_item" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tv_server_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <CheckBox android:id="@id/check_box" android:layout_width="wrap_content" android:layout_height="wrap_content" android:buttonTint="@color/debug_checkbox_button_tint" />
+</LinearLayout>

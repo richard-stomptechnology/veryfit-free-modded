@@ -1,0 +1,40 @@
+.class Lcom/ido/life/database/table/sporthealth/SportHealth$2;
+.super Lcom/google/gson/reflect/TypeToken;
+.source "SportHealth.java"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ido/life/database/table/sporthealth/SportHealth;->getAltitude_itemList()Ljava/util/List;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lcom/google/gson/reflect/TypeToken<",
+        "Ljava/util/List<",
+        "Ljava/lang/Integer;",
+        ">;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/ido/life/database/table/sporthealth/SportHealth;
+
+
+# direct methods
+.method constructor <init>(Lcom/ido/life/database/table/sporthealth/SportHealth;)V
+    .locals 0
+
+    .line 2707
+    iput-object p1, p0, Lcom/ido/life/database/table/sporthealth/SportHealth$2;->this$0:Lcom/ido/life/database/table/sporthealth/SportHealth;
+
+    invoke-direct {p0}, Lcom/google/gson/reflect/TypeToken;-><init>()V
+
+    return-void
+.end method

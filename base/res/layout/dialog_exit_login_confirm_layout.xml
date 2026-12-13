@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/custom_dialog_ll_theme" android:background="@drawable/shape_rectangle_trans_bg_white_24_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_2F2F36" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_30" android:layout_marginRight="@dimen/sw_dp_30" android:text="@string/key_705" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginRight="@dimen/sw_dp_30" android:text="@string/key_519" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginRight="@dimen/sw_dp_30">
+        <CheckBox android:id="@id/check_box" android:background="@drawable/selector_checkbox_button_privicy" android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" android:checked="true" android:button="@null" android:text="" android:layout_centerVertical="true" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:text="@string/key_2505" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginBottom="@dimen/sw_dp_24" android:layout_marginStart="@dimen/sw_dp_25" android:layout_marginEnd="@dimen/sw_dp_25">
+        <com.ido.common.view.button.ThemeColorDialogBtnTimeTextView android:id="@id/tv_cancel" android:text="@string/key_507" style="@style/comm_middle_dialog_left_btn_style" />
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:id="@id/tv_confirm" android:text="@string/key_516" style="@style/comm_middle_dialog_right_btn_style" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

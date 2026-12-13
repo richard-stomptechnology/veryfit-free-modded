@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_alarm_clock_edit_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/timeLayout" android:padding="@dimen/sw_dp_15" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_15">
+            <com.watch.life.wheelview.view.WheelView android:id="@id/wv_am_pm" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:wheelview_lineSpacingMultiplier="2.8" app:wheelview_textColorCenter="@color/color_FF4A00" app:wheelview_textColorOut="@color/color_999999" app:wheelview_textSize="@dimen/size21sp" />
+            <com.watch.life.wheelview.view.WheelView android:id="@id/wv_hour" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:wheelview_lineSpacingMultiplier="2.8" app:wheelview_textColorCenter="@color/color_FF4A00" app:wheelview_textColorOut="@color/color_999999" app:wheelview_textSize="@dimen/size21sp" />
+            <com.watch.life.wheelview.view.WheelView android:id="@id/wv_min" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:wheelview_lineSpacingMultiplier="2.8" app:wheelview_textColorCenter="@color/color_FF4A00" app:wheelview_textColorOut="@color/color_999999" app:wheelview_textSize="@dimen/size21sp" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_time_parent" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_time" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:is_toggle="false" app:title="@string/key_605" app:value="@string/key_581" style="@style/style_function_item.select" />
+            <include layout="@layout/divider_ebeef4_start_16" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_repetition" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:title="@string/key_917" style="@style/style_function_item.select" />
+            <include android:id="@id/item_repetition_divider" layout="@layout/divider_ebeef4_start_16" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_alarm_name" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_387" app:value="@string/key_581" style="@style/style_function_item.select" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_delete_alarm" android:background="@drawable/selector_bg_fe0e2d_bt" android:layout_marginBottom="@dimen/sw_dp_33" android:text="@string/key_545" android:layout_alignParentBottom="true" style="@style/comm_btn_style" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

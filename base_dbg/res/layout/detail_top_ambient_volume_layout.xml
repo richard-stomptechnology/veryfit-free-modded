@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_15" android:paddingTop="@dimen/sw_dp_18" android:paddingRight="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_18" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/lay_data_no_data" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" layout="@layout/include_health_data_detail_date_nodata_layout" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/lay_has_data" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/lay_left" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_volume_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2214" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_3" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <ImageView android:id="@id/img_volume_state" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:layout_marginRight="@dimen/sw_dp_5" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size22sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_volume_state" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_date" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_no_data_tip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/lay_right" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_avg_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_442" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size22sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_volume_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textColor="@color/color_131825" android:id="@id/tv_volume_unit" android:layout_marginStart="@dimen/sw_dp_2" style="@style/style_volume_unit" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/timeLengthTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="13小时38分钟" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:id="@id/img_volume_help" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/volume_icon_info" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

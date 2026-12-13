@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/com_color_white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/widget_title_bar" />
+    <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_account_security" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="62.0dp" android:layout_marginTop="@dimen/sw_dp_15" android:paddingStart="@dimen/sw_dp_15" app:optionStartImageVisible="false" app:optionStartText="@string/key_891" app:optionStartTextColor="@color/com_color_black_text" app:optionTextSize="@dimen/com_text_normal" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" layout="@layout/widget_divider" />
+    <LinearLayout android:orientation="vertical" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_language" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="62.0dp" android:paddingStart="@dimen/sw_dp_15" app:optionStartImageVisible="false" app:optionStartText="@string/key_857" app:optionStartTextColor="@color/com_color_black_text" app:optionTextSize="@dimen/com_text_normal" />
+        <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" layout="@layout/widget_divider" />
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_unit" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="62.0dp" android:paddingStart="@dimen/sw_dp_15" app:optionStartImageVisible="false" app:optionStartText="@string/key_6831" app:optionStartTextColor="@color/com_color_black_text" app:optionTextSize="@dimen/com_text_normal" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" layout="@layout/widget_divider" />
+    <LinearLayout android:orientation="vertical" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_data_sharing" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="62.0dp" android:paddingStart="@dimen/sw_dp_15" app:optionStartImageVisible="false" app:optionStartText="@string/key_649" app:optionStartTextColor="@color/com_color_black_text" app:optionTextSize="@dimen/com_text_normal" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" layout="@layout/widget_divider" />
+    <LinearLayout android:orientation="vertical" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_remove_cache" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="62.0dp" android:paddingStart="@dimen/sw_dp_15" app:optionEndText="3.5M" app:optionEndTextColor="@color/com_color_text_A9" app:optionEndTextVisible="true" app:optionStartImageVisible="false" app:optionStartText="@string/key_466" app:optionStartTextColor="@color/com_color_black_text" app:optionTextSize="@dimen/com_text_normal" />
+    </LinearLayout>
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" layout="@layout/widget_divider" />
+</LinearLayout>

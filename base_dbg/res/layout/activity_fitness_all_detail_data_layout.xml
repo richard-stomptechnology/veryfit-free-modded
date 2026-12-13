@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_fitness_all_detail_data_layout_0" android:background="@color/color_F2F3F6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_activity_calorie" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_257" android:singleLine="true" android:layout_weight="1.0" />
+            <com.ido.life.module.view.imageview.ThemeColorMainImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right" android:layout_marginStart="@dimen/sw_dp_2" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_activity_time" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_912" android:singleLine="true" android:layout_weight="1.0" />
+            <com.ido.life.module.view.imageview.ThemeColorMainImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right" android:layout_marginStart="@dimen/sw_dp_2" />
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_walk" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_962" android:singleLine="true" android:layout_weight="1.0" />
+            <com.ido.life.module.view.imageview.ThemeColorMainImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right" android:layout_marginStart="@dimen/sw_dp_2" />
+        </LinearLayout>
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

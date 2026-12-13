@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/widget_login_home_0" android:layout_width="match_parent" android:layout_height="50.0dp" android:layout_marginLeft="@dimen/sw_dp_72" android:layout_marginTop="22.0dp" android:layout_marginRight="@dimen/sw_dp_72"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:id="@id/login_weixin" android:src="@mipmap/we_chat_icon" style="@style/ThirdLoginBtnStyle" />
+    <ImageButton android:id="@id/login_qq" android:src="@mipmap/ic_login_qq" style="@style/ThirdLoginBtnStyle" />
+    <ImageButton android:id="@id/login_other" android:src="@mipmap/ic_login_more" style="@style/ThirdLoginBtnStyle" />
+</LinearLayout>

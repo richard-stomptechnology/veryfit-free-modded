@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingTop="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_10">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:background="@color/white" android:paddingLeft="@dimen/sw_dp_27" android:paddingTop="@dimen/sw_dp_15" android:paddingRight="@dimen/sw_dp_27" android:paddingBottom="@dimen/sw_dp_29" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:padding="@dimen/sw_dp_7" android:layout_width="@dimen/sw_dp_130" android:layout_height="@dimen/sw_dp_156">
+                <ImageView android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+            </RelativeLayout>
+            <LinearLayout android:layout_gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_15">
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_16" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_9" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_101" android:layout_height="@dimen/sw_dp_32" android:layout_marginTop="@dimen/sw_dp_20" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/sw_dp_24">
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" android:layout_marginRight="@dimen/sw_dp_24" />
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_9" android:layout_marginRight="@dimen/sw_dp_125" />
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_110" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_57" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_21">
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" android:layout_marginLeft="@dimen/sw_dp_17" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" android:layout_marginLeft="@dimen/sw_dp_17" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" android:layout_marginLeft="@dimen/sw_dp_17" />
+            </LinearLayout>
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_110" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_39" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_21">
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" android:layout_marginLeft="@dimen/sw_dp_17" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" android:layout_marginLeft="@dimen/sw_dp_17" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_86" android:layout_height="@dimen/sw_dp_100" android:layout_marginLeft="@dimen/sw_dp_17" />
+            </LinearLayout>
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_110" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_39" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_21">
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:layout_marginLeft="@dimen/sw_dp_12" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:layout_marginLeft="@dimen/sw_dp_12" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:layout_marginLeft="@dimen/sw_dp_12" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:layout_marginLeft="@dimen/sw_dp_12" />
+                <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:layout_marginLeft="@dimen/sw_dp_12" />
+            </LinearLayout>
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="@dimen/sw_dp_110" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_39" />
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginRight="@dimen/sw_dp_24" />
+            <View android:background="@drawable/dial_detail_frame_bracelet_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginRight="@dimen/sw_dp_125" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

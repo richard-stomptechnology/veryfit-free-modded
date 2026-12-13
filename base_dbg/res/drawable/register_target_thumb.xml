@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:constantSize="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:state_pressed="true">
+        <shape>
+            <corners android:radius="@dimen/sw_dp_20" />
+            <solid android:color="@color/white" />
+            <size android:height="@dimen/sw_dp_20" android:width="@dimen/sw_dp_20" />
+        </shape>
+    </item>
+    <item android:state_enabled="false">
+        <shape>
+            <stroke android:width="@dimen/sw_dp_4" android:color="@color/color_FF7F00" />
+            <corners android:radius="@dimen/sw_dp_20" />
+            <solid android:color="@color/white" />
+            <size android:height="@dimen/sw_dp_20" android:width="@dimen/sw_dp_20" />
+        </shape>
+    </item>
+    <item android:state_pressed="true">
+        <shape>
+            <stroke android:width="@dimen/sw_dp_4" android:color="@color/color_FF7F00" />
+            <corners android:radius="@dimen/sw_dp_20" />
+            <solid android:color="@color/white" />
+            <size android:height="@dimen/sw_dp_20" android:width="@dimen/sw_dp_20" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <stroke android:width="@dimen/sw_dp_4" android:color="@color/color_FF7F00" />
+            <corners android:radius="@dimen/sw_dp_20" />
+            <gradient android:startColor="@color/color_E4E4E4" android:endColor="@color/color_E4E4E4" android:useLevel="true" android:angle="0.5" android:type="linear" android:centerColor="@color/white" />
+            <size android:height="@dimen/sw_dp_12" android:width="@dimen/sw_dp_12" />
+        </shape>
+    </item>
+</selector>

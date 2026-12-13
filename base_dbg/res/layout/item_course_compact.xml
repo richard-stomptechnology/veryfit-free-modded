@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_8" android:foreground="?android:selectableItemBackground" app:cardCornerRadius="@dimen/sw_dp_12" app:cardElevation="@dimen/sw_dp_2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@color/bg_color" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_80">
+        <ImageView android:id="@id/iv_course_image" android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_80" android:src="@mipmap/image_course_empty" android:scaleType="centerCrop" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_12">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:ellipsize="end" android:id="@id/tv_course_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_523" android:maxLines="1" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:gravity="center_vertical" android:id="@id/tv_duration" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="30分钟" android:drawablePadding="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

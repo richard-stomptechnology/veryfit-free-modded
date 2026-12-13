@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_use_guide_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_24" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <LinearLayout android:id="@id/lay_device_connect" style="@style/style_user_guide_item_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:text="@string/key_4265" style="@style/style_user_guide_title_lay" />
+                <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right_home" app:tint="@color/color_CCCDD1" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/lay_message_notification" style="@style/style_user_guide_item_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:text="@string/key_4335" style="@style/style_user_guide_title_lay" />
+                <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right_home" app:tint="@color/color_CCCDD1" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/lay_call" style="@style/style_user_guide_item_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:text="@string/key_2639" style="@style/style_user_guide_title_lay" />
+                <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right_home" app:tint="@color/color_CCCDD1" />
+            </LinearLayout>
+            <LinearLayout android:id="@id/lay_alexa" style="@style/style_user_guide_item_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:text="@string/alexa_title" style="@style/style_user_guide_title_lay" />
+                <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right_home" app:tint="@color/color_CCCDD1" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

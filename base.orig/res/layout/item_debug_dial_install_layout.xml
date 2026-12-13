@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingTop="@dimen/sw_dp_4" android:paddingBottom="@dimen/sw_dp_4" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size10sp" android:textColor="@color/white" android:id="@id/tv_dial_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <TextView android:textSize="@dimen/size10sp" android:textColor="@color/white" android:id="@id/tv_delete" android:background="@drawable/bg_white_12_corner" android:paddingTop="@dimen/sw_dp_2" android:paddingBottom="@dimen/sw_dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="删除表盘" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_4" android:backgroundTint="@color/color_6752E3" />
+</LinearLayout>

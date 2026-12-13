@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/container" android:tag="layout/widget_item_sport_data_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_describe" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_describe" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:singleLine="false" style="@style/text_small_gray" />
+        <ImageView android:id="@id/iv_describe_explain" android:visibility="gone" android:layout_width="@dimen/sw_dp_15" android:layout_height="@dimen/sw_dp_15" android:src="@mipmap/ic_sport_history_locus_explain" android:contentDescription="@null" android:layout_marginStart="@dimen/sw_dp_5" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:paddingBottom="@dimen/sw_dp_3" android:layout_width="match_parent" android:layout_height="0.0px" android:layout_marginTop="@dimen/sw_dp_8" android:layout_weight="1.0">
+        <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size22sp" android:textColor="@color/color_131825" android:id="@id/tv_date" android:paddingTop="@dimen/sw_dp_2" android:paddingBottom="@dimen/sw_dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/text_normal_black" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_131825" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_2" android:layout_marginStart="@dimen/sw_dp_4" style="@style/text_small_gray" />
+    </LinearLayout>
+</LinearLayout>

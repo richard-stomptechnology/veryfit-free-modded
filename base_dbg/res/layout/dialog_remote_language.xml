@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:id="@id/dialog_remote_language" android:tag="layout/dialog_remote_language_0" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:paddingTop="@dimen/sw_dp_24" android:paddingBottom="@dimen/sw_dp_34" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_36" android:paddingEnd="@dimen/sw_dp_36"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_remote_language_tip" layout="@layout/layout_remote_language_tip" />
+    <include android:id="@id/layout_progress" layout="@layout/layout_progress" />
+    <include android:id="@id/layout_language_success" layout="@layout/layout_language_success" />
+</RelativeLayout>

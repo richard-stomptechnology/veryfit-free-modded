@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/lay_type_item" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/sw_dp_114" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6">
+        <com.ido.common.view.textview.NumberTextSecondView android:textSize="@dimen/size18sp" android:textColor="@color/color_454D5A" android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.ido.common.view.textview.NumberTextSecondView android:textSize="@dimen/size12sp" android:textColor="@color/color_454D5A" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout>

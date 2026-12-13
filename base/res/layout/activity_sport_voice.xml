@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center|bottom" android:orientation="vertical" android:tag="layout/activity_sport_voice_0" android:background="@drawable/shape_rectangle_white_30_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="middle" android:gravity="center" android:id="@id/rtv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_19" android:text="@string/key_10714" android:singleLine="true" />
+    <RadioGroup android:orientation="vertical" android:id="@id/radio_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_20" android:showDividers="middle|end" android:paddingEnd="@dimen/sw_dp_3">
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_no_remind" android:checked="true" android:text="@string/key_121" style="@style/sport_radio_button_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:textColor="@color/color_82868F" android:id="@id/mrb_one_km" style="@style/sport_radio_button_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:textColor="@color/color_82868F" android:id="@id/mrb_three_km" style="@style/sport_radio_button_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:textColor="@color/color_82868F" android:id="@id/mrb_five_km" style="@style/sport_radio_button_style" />
+        <com.ido.common.view.textview.ThemeColorLineView android:layout_width="match_parent" android:layout_height="0.5dp" />
+        <com.ido.life.customview.MediumRadioButton android:textColor="@color/color_82868F" android:id="@id/mrb_ten_km" style="@style/sport_radio_button_style" />
+    </RadioGroup>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginBottom="@dimen/sw_dp_42" android:layout_marginStart="@dimen/sw_dp_42" android:layout_marginEnd="@dimen/sw_dp_42">
+        <com.ido.common.view.button.ThemeColorDialogBtnTimeTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/selector_grey_btn" android:padding="@dimen/sw_dp_10" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_8" android:minHeight="@dimen/sw_dp_46" android:text="@string/key_507" android:layout_weight="1.0" app:bold="true" />
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/selector_black_btn" android:padding="@dimen/sw_dp_10" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_8" android:minHeight="@dimen/sw_dp_46" android:text="@string/key_516" android:layout_weight="1.0" app:bold="true" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

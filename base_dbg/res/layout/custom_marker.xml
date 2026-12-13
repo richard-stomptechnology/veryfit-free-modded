@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/imageLocation" android:layout_width="@dimen/sw_dp_27" android:layout_height="@dimen/sw_dp_38" android:layout_marginTop="@dimen/sw_dp_8" android:src="@mipmap/icon_location_orange" android:layout_marginEnd="@dimen/sw_dp_8" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/imageDelete" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/icon_delete" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

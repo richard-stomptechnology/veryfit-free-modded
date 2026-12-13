@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/fragment_coupon_state_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="true">
+            <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlDrawableMarginRight="0.0dp" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextHeadVisibility="false" />
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12" android:overScrollMode="never" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+            <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:id="@id/refresh_footer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </com.ido.smartrefresh.layout.SmartRefreshLayout>
+        <include android:id="@id/lay_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_base_no_data" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view_cl" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_day_card" android:background="@drawable/bg_integral_sign_day" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="@dimen/sw_dp_44" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_F8513F" android:id="@id/tv_points" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <TextView android:textSize="@dimen/size11sp" android:textColor="@color/color_131825" android:id="@id/tv_day" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" />
+        <ImageView android:id="@id/iv_sign_status" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_6" android:src="@mipmap/img_integral_sign_undone" android:scaleType="fitCenter" />
+    </LinearLayout>
+</LinearLayout>

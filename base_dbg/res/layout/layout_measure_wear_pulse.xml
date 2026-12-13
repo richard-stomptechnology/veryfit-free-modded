@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:transitionName="shared"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" app:cardBackgroundColor="@color/white" app:cardCornerRadius="@dimen/sw_dp_20">
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_113619" />
+                <ImageView android:id="@id/ic_measure_wear" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:src="@mipmap/ic_measure_wear" android:scaleType="fitXY" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/tv_wear_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_114781" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_wear_note" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_114782" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_114783" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_114803" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+                <View android:background="@color/color_E6E6E6" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_10681" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </com.ido.life.customview.cardview.CustomCardView>
+    <ImageView android:layout_gravity="center" android:id="@id/close_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_39" android:src="@mipmap/dialog_close_icon" />
+</LinearLayout>

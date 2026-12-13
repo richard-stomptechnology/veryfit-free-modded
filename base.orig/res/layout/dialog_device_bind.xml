@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:id="@id/fl_dialog_parent" android:tag="layout/dialog_device_bind_0" android:background="@drawable/shape_rectangle_bg_white_32_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/img_top_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_80" android:scaleType="fitXY" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_30" android:layout_marginBottom="@dimen/sw_dp_30" android:layout_marginStart="@dimen/sw_dp_22" android:layout_marginEnd="@dimen/sw_dp_22">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ImageView android:id="@id/img_bind_state" android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_60" android:layout_marginTop="@dimen/sw_dp_19" android:layout_marginBottom="@dimen/sw_dp_18" android:src="@mipmap/icon_bind_success" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:gravity="center" android:id="@id/tv_bind_sub_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_1729" />
+        <ViewStub android:id="@id/stub_binding_connecting" android:layout="@layout/include_connecting_or_binding_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/stub_bind_connect_failed" android:layout="@layout/include_connect_or_bind_failed_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/stub_bind_confirm" android:layout="@layout/include_bind_confirm_tip_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/stub_bind_success" android:layout="@layout/include_bind_success_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/stub_auth_code" android:layout="@layout/include_auth_code_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+</FrameLayout>

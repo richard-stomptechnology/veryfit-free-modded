@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:paddingLeft="@dimen/sw_dp_15" android:paddingRight="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_25" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:src="@mipmap/icon_shortcut_app_sports_1" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_40" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginRight="@dimen/sw_dp_40" android:src="@mipmap/icon_shortcut_app_sports_2" />
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:src="@mipmap/icon_shortcut_app_sports_3" />
+</LinearLayout>

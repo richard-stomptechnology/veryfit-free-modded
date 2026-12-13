@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lay_item" android:layout_width="94.0dp" android:layout_height="94.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/feedback_iv_pic" android:layout_width="74.0dp" android:layout_height="74.0dp" android:layout_margin="10.0dp" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/feedback_iv_video_play" android:visibility="gone" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:src="@mipmap/ic_feedback_video_play" app:layout_constraintBottom_toBottomOf="@id/feedback_iv_pic" app:layout_constraintLeft_toLeftOf="@id/feedback_iv_pic" app:layout_constraintRight_toRightOf="@id/feedback_iv_pic" app:layout_constraintTop_toTopOf="@id/feedback_iv_pic" />
+    <ImageView android:id="@id/feedback_iv_delete" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@mipmap/ic_remove" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorConstraintLayout android:tag="layout/activity_redeem_record_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_parent" layout="@layout/layout_common_title" />
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refresh_layout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_70" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="true">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:layout_width="match_parent" android:layout_height="wrap_content" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextHeadVisibility="false" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:loadingText="@string/key_1485" />
+    <include android:id="@id/lay_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_base_no_data" />
+</com.ido.common.view.layout.ThemeBgColorConstraintLayout>

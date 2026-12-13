@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_remind_set_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_menstruation_remind_tip" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_410" style="@style/tip_text_style" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_menstrual_remind" android:layout_width="match_parent" android:layout_height="wrap_content" app:drawable_left="@mipmap/icon_menstrual_length" app:has_bottom_divider="false" app:title="@string/key_291" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_menstrual_remind" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_menstrual_date" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_0" style="@style/tip_text_style" />
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_menstrual_detail" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_0" android:layout_marginStart="@dimen/sw_dp_0" style="@style/tip_text_style" />
+    </LinearLayout>
+    <include layout="@layout/layout_divider" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_ovulation_remind" android:layout_width="match_parent" android:layout_height="wrap_content" app:drawable_left="@mipmap/icon_ovulation_remind" app:has_bottom_divider="false" app:title="@string/key_434" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_ovulation_remind" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_ovulation_date" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_0" style="@style/tip_text_style" />
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_ovulation_detail" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_0" android:layout_marginStart="@dimen/sw_dp_0" style="@style/tip_text_style" />
+    </LinearLayout>
+    <include layout="@layout/layout_divider" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_remind_time_tip" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_411" style="@style/tip_text_style" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_remind_time" android:layout_width="match_parent" android:layout_height="wrap_content" app:drawable_left="@mipmap/icon_remind_time" app:title="@string/key_678" />
+</LinearLayout>

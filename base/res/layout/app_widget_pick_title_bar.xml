@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/app_widget_pick_title_bar_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_37"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:layout_width="0.0dp" android:layout_height="@dimen/sw_dp_1" android:layout_weight="0.1" />
+    <com.ido.common.view.button.ThemeColorDialogBtnTimeTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_cancel" android:background="@drawable/bg_f1f2f6_12_conner" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_507" android:layout_weight="0.44" />
+    <View android:id="@id/divider" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_1" />
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/com_color_white" android:gravity="center" android:id="@id/tv_confirm" android:background="@drawable/bg_black_12_conner" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_516" android:layout_weight="0.44" />
+    <View android:layout_width="0.0dp" android:layout_height="@dimen/sw_dp_1" android:layout_weight="0.1" />
+</LinearLayout>

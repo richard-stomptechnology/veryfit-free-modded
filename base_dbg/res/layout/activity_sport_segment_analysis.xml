@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/llParent" android:tag="layout/activity_sport_segment_analysis_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_9">
+        <ImageView android:id="@id/btnBack" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/icon_back_left" android:layout_marginStart="@dimen/sw_dp_46" android:layout_marginEnd="@dimen/sw_dp_10" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:ellipsize="end" android:id="@id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_114046" android:singleLine="true" android:layout_weight="1.0" />
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_18" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:paddingHorizontal="@dimen/sw_dp_17">
+            <LinearLayout android:orientation="horizontal" android:id="@id/llTitleParent" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:gravity="center|bottom" android:layout_width="@dimen/sw_dp_80" android:text="@string/key_114047" android:maxLines="2" android:textAlignment="center" style="@style/style_sa_full_screen_item_title" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:gravity="center|bottom" android:layout_width="@dimen/sw_dp_80" android:text="@string/key_847" android:maxLines="2" android:textAlignment="center" style="@style/style_sa_full_screen_item_title" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycleView" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_10" android:layout_weight="1.0" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/llValueParent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:ellipsize="end" android:gravity="center" android:layout_width="@dimen/sw_dp_80" android:text="@string/key_956" android:singleLine="true" android:textAlignment="center" style="@style/style_sa_full_screen_item_content" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:gravity="center" android:id="@id/timeLongTotalValue" android:layout_width="@dimen/sw_dp_80" android:text="--" android:textAlignment="center" style="@style/style_sa_full_screen_item_content" />
+            </LinearLayout>
+            <RelativeLayout android:background="@drawable/bg_ff4826_12_conner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_11" android:layout_marginBottom="@dimen/sw_dp_30">
+                <LinearLayout android:orientation="horizontal" android:id="@id/llFilterParent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <com.ido.common.view.textview.ThemeColorMainTextReversalView android:ellipsize="end" android:gravity="center" android:layout_width="@dimen/sw_dp_80" android:text="@string/key_114052" android:singleLine="true" android:textAlignment="center" style="@style/style_sa_full_screen_item_content" />
+                    <com.ido.common.view.textview.ThemeColorMainTextReversalView android:gravity="center" android:id="@id/timeLongSegmentedValue" android:layout_width="@dimen/sw_dp_80" android:text="--" android:textAlignment="center" style="@style/style_sa_full_screen_item_content" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorMainTextReversalView android:textSize="@dimen/size12sp" android:id="@id/tvClickFilterTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_114049" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_20" />
+            </RelativeLayout>
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

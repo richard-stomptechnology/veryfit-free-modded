@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/lay_fourteen_active" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:padding="@dimen/sw_dp_16" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/tv_fourteen_days_active_result" android:layout_marginBottom="@dimen/sw_dp_12" style="@style/distance_detail_desc" />
+    <include layout="@layout/line_ebeef4" />
+    <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_12" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.life.customview.AverageHistogramView android:id="@id/hv_fourteen_days_active_last" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_136" app:average_histogram_avg_line_color="@color/color_distance_secondary" app:average_histogram_avg_line_height="@dimen/sw_dp_4" app:average_histogram_avg_tip_label="@string/key_442" app:average_histogram_avg_tip_label_color="@color/color_distance_secondary" app:average_histogram_avg_tip_label_size="@dimen/size12sp" app:average_histogram_bar_width="@dimen/sw_dp_8" app:average_histogram_color="@color/color_DDE0EA" app:average_histogram_horizontal="vertical" app:average_histogram_label_bar_distance="@dimen/sw_dp_4" app:average_histogram_label_color="@color/color_distance_secondary" app:average_histogram_label_size="@dimen/size10sp" app:average_histogram_margin_left="@dimen/sw_dp_44" app:average_histogram_radius="@dimen/sw_dp_4" app:average_histogram_show_desc="true">
+                    <LinearLayout android:paddingTop="@dimen/sw_dp_5" android:paddingBottom="@dimen/sw_dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <com.ido.common.widget.textview.NumberTextView android:textSize="24.0sp" android:textColor="@color/color_131825" android:id="@id/tv_fourteen_days_active_last_data" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/color_131825" android:id="@id/tv_average_recent_7_days_before_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5122" />
+                    </LinearLayout>
+                </com.ido.life.customview.AverageHistogramView>
+                <include android:orientation="vertical" android:id="@id/lay_past_fourteen_active_chart_value_info_left" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" layout="@layout/sleep_detail_chart_value_info_view" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/size10sp" android:textColor="@color/color_distance_secondary" android:id="@id/tv_fourteen_days_active_last_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" />
+        </LinearLayout>
+        <androidx.legacy.widget.Space android:layout_width="@dimen/sw_dp_26" android:layout_height="wrap_content" />
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.life.customview.AverageHistogramView android:id="@id/hv_fourteen_days_active_current" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_136" app:average_histogram_avg_line_color="@color/color_16C5A7" app:average_histogram_avg_line_height="@dimen/sw_dp_4" app:average_histogram_avg_tip_label="@string/key_442" app:average_histogram_avg_tip_label_color="@color/color_81C2B9" app:average_histogram_avg_tip_label_size="@dimen/size12sp" app:average_histogram_bar_width="@dimen/sw_dp_8" app:average_histogram_color="@color/color_DEF0EE" app:average_histogram_horizontal="vertical" app:average_histogram_label_bar_distance="@dimen/sw_dp_4" app:average_histogram_label_color="@color/color_distance_secondary" app:average_histogram_label_size="@dimen/size10sp" app:average_histogram_margin_left="@dimen/sw_dp_44" app:average_histogram_radius="@dimen/sw_dp_4" app:average_histogram_show_desc="true">
+                    <LinearLayout android:paddingTop="@dimen/sw_dp_5" android:paddingBottom="@dimen/sw_dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <com.ido.common.widget.textview.NumberTextView android:textSize="24.0sp" android:textColor="@color/color_00BAA0" android:id="@id/tv_fourteen_days_active_current_data" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                        <TextView android:textSize="12.0sp" android:textColor="@color/color_00BAA0" android:id="@id/tv_average_recent_7_days_after_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5122" />
+                    </LinearLayout>
+                </com.ido.life.customview.AverageHistogramView>
+                <include android:orientation="vertical" android:id="@id/lay_past_fourteen_active_chart_value_info_right" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" layout="@layout/sleep_detail_chart_value_info_view" />
+            </FrameLayout>
+            <TextView android:textSize="@dimen/size10sp" android:textColor="@color/color_distance_secondary" android:id="@id/tv_fourteen_days_active_current_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

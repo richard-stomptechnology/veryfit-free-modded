@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:id="@id/lay_advertisement" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/article_fragment_ll" android:background="@drawable/shape_rectangle_white_16_corner" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:id="@id/img" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_114" android:scaleType="fitXY" android:adjustViewBounds="true" />
+        <TextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_6227" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+        <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:id="@id/tv_desc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_3272" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+    </LinearLayout>
+</LinearLayout>

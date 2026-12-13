@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_tip_parent" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/image_tip_icon" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/home_tip" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.life.customview.HistoryNewLoadStateView android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_history_sync" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_20" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_normal_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="marquee" android:id="@id/tv_tip_desc" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="0.0dp" android:layout_height="wrap_content" android:maxLines="1" android:scrollHorizontally="true" android:singleLine="true" android:layout_weight="1.0" android:marqueeRepeatLimit="marquee_forever" android:layout_marginStart="@dimen/sw_dp_8" />
+            <LinearLayout android:orientation="horizontal" android:id="@id/ll_action_parent" android:background="@drawable/bg_ffe7ba_corners_8dp" android:paddingTop="@dimen/sw_dp_5" android:paddingBottom="@dimen/sw_dp_5" android:layout_width="@dimen/sw_dp_61" android:layout_height="@dimen/sw_dp_26" android:paddingStart="@dimen/sw_dp_5" android:paddingEnd="@dimen/sw_dp_5" android:layout_marginStart="@dimen/sw_dp_8" android:backgroundTint="@color/color_FFAE0D">
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size11sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_action" android:layout_width="match_parent" android:layout_height="match_parent" android:singleLine="true" />
+            </LinearLayout>
+            <ImageView android:id="@id/img_tips_close" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/home_close" android:layout_marginStart="@dimen/sw_dp_8" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

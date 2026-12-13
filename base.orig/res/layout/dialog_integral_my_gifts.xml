@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:background="@drawable/bg_integral_task_sheet" android:layout_width="match_parent" android:layout_height="wrap_content" android:clipToOutline="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <RelativeLayout android:paddingTop="@dimen/sw_dp_11" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <TextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_sheet_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_9516" android:layout_centerVertical="true" android:paddingStart="@dimen/sw_dp_32" android:paddingEnd="@dimen/sw_dp_32" />
+            <ImageView android:id="@id/iv_close" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/interal_icon_close" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <com.ido.life.module.user.integral.center.MaxHeightScrollView android:id="@id/scroll_content" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_gift_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+        </com.ido.life.module.user.integral.center.MaxHeightScrollView>
+        <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:id="@id/tv_empty" android:padding="@dimen/sw_dp_40" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_115861" />
+    </LinearLayout>
+</FrameLayout>

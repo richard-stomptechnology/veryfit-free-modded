@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/space_left" android:layout_width="@dimen/sw_dp_4" android:layout_height="wrap_content" />
+    <FrameLayout android:gravity="center" android:orientation="vertical" android:id="@id/lay_content" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_6">
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_454D5A" android:gravity="center" android:id="@id/tv_text" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageView android:layout_gravity="center|bottom" android:id="@id/img_date_light" android:background="@drawable/circle_dot" android:layout_width="@dimen/sw_dp_4" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_2" />
+    </FrameLayout>
+    <Space android:id="@id/space_right" android:layout_width="@dimen/sw_dp_4" android:layout_height="wrap_content" />
+</LinearLayout>

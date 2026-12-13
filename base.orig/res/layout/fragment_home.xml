@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/home_blur_root" android:tag="layout/fragment_home_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:srlAccentColor="@android:color/white" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false" app:srlPrimaryColor="@color/translate">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="@string/key_756" app:srlTextRelease="@string/key_905" />
+        <com.ido.life.customview.HomeScrollView android:id="@id/ns_scroll" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:overScrollMode="never">
+            <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/cl_home_parent" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <View android:id="@id/view_empty" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent" />
+                <include android:id="@id/ll_fitness_buddy_parent" layout="@layout/item_health_data_fitness_incloud_buddy_layout" />
+                <LinearLayout android:orientation="vertical" android:id="@id/ll_scroll" android:tag="binding_2" android:paddingBottom="@dimen/sw_dp_32" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_137" app:layout_constraintTop_toBottomOf="@id/view_empty">
+                    <View android:layout_gravity="center_horizontal" android:id="@id/view_top_line" android:visibility="gone" android:layout_width="@dimen/sw_dp_73" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_4" />
+                    <androidx.constraintlayout.widget.ConstraintLayout android:tag="binding_3" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <include android:id="@id/home_quick_horizontalScrollview" layout="@layout/item_health_home_quick_layout" />
+                        <LinearLayout android:orientation="vertical" android:id="@id/layTopAdBanner" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toBottomOf="@id/home_quick_horizontalScrollview" />
+                        <include android:id="@id/lay_title" layout="@layout/layout_edit_style" />
+                        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view_home_squared" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_10" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_13" android:layout_marginEnd="@dimen/sw_dp_13" app:layout_constraintTop_toBottomOf="@id/lay_title" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                    <TextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_view_all_health_data" android:layout_width="@dimen/sw_dp_140" android:layout_height="@dimen/sw_dp_38" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_2907" android:singleLine="true" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/lay_ad_manager" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_health_no_data" android:background="@drawable/shape_rectangle_white_16_corner" android:paddingTop="@dimen/sw_dp_21" android:paddingBottom="@dimen/sw_dp_21" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_16">
+                        <ImageView android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/home_health_data" />
+                        <TextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_gravity="center" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_2907" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_10" />
+                        <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/home_arrow_right" />
+                    </LinearLayout>
+                    <include android:id="@id/include_layout_home_health_manager" layout="@layout/include_layout_home_health_manager" />
+                    <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_20" />
+                </LinearLayout>
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.ido.life.customview.HomeScrollView>
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <eightbitlab.com.blurview.BlurView android:id="@id/blur_view" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/ll_top_parent" app:layout_constraintTop_toTopOf="@id/ll_top_parent" />
+    <com.ido.life.customview.ObservableLinearLayout android:orientation="vertical" android:id="@id/ll_top_parent" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <com.ido.life.customview.StatusBarView android:id="@id/status_bar" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_device_status" android:paddingTop="@dimen/sw_dp_13" android:paddingBottom="@dimen/sw_dp_13" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_15">
+                <LinearLayout android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_device_status_content" android:padding="@dimen/sw_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <FrameLayout android:id="@id/lay_device_syncing" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18">
+                            <com.ido.life.customview.HomeSyncProgressView android:layout_gravity="center" android:id="@id/home_device_sync_progress" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:home_progress_background_color="#4ced3816" app:home_progress_center_color="@android:color/transparent" app:home_progress_color="@color/color_ED3816" app:home_progress_max="100" app:home_progress_width="@dimen/sw_dp_2" />
+                            <ImageView android:layout_gravity="center" android:id="@id/img_home_device" android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" app:tint="@color/color_ED3816" />
+                        </FrameLayout>
+                        <TextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:textColor="@color/color_ED3816" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="@dimen/sw_dp_4" />
+                        <ImageView android:id="@id/img_home_device_arrow_right" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:src="@mipmap/home_add_device_arrow_right" android:layout_marginStart="@dimen/sw_dp_2" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+                    <ImageView android:id="@id/img_function_exception" android:visibility="gone" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/stage_info_tip" android:layout_marginEnd="@dimen/sw_dp_16" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/home_weather_ll" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_16">
+                        <ImageView android:id="@id/home_weather_icon" android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" android:src="@mipmap/ic_weather_type_0" />
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size17sp" android:gravity="center" android:id="@id/home_weather_info" android:layout_width="wrap_content" android:layout_height="match_parent" android:fontFamily="@font/veryfitnum_regular" android:layout_marginStart="@dimen/sw_dp_6" />
+                    </LinearLayout>
+                    <ImageView android:id="@id/img_search" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/icon_search" android:layout_marginEnd="@dimen/sw_dp_8" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/rl_message_center" android:layout_width="wrap_content" android:layout_height="match_parent">
+                        <ImageView android:id="@id/img_message" android:background="@mipmap/home_message_icon" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="@id/tv_un_read" app:layout_constraintTop_toTopOf="parent" app:layout_goneMarginEnd="@dimen/sw_dp_5" />
+                        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_un_read" android:background="@drawable/bg_ff4343_stroke_ffffff_corners_8dp" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_15" android:minWidth="@dimen/sw_dp_15" android:includeFontPadding="false" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:layout_marginEnd="@dimen/dp_10" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_10">
+                <LinearLayout android:orientation="vertical" android:id="@id/rl_tips_parent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.youth.banner.Banner android:id="@id/banner_top_tips" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_45" app:banner_auto_loop="true" app:banner_loop_time="12000" />
+                    <com.ido.life.customview.CustomIndicator android:layout_gravity="center" android:id="@id/custom_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_music" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            </RelativeLayout>
+        </LinearLayout>
+    </com.ido.life.customview.ObservableLinearLayout>
+    <com.youth.banner.Banner android:id="@id/banner_view" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_104" android:layout_marginTop="@dimen/status_bar_height" app:banner_indicator_height="@dimen/dp_4" app:banner_indicator_normal_color="#1a131825" app:banner_indicator_normal_width="@dimen/sw_dp_10" app:banner_indicator_selected_color="@color/color_131825" app:banner_indicator_selected_width="@dimen/sw_dp_10" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

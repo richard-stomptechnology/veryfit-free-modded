@@ -1,0 +1,20 @@
+.class public final Lcom/ironsource/adqualitysdk/sdk/i/ב;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public final synthetic ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ѓ;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ironsource/adqualitysdk/sdk/i/ѓ;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ב;->ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ѓ;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

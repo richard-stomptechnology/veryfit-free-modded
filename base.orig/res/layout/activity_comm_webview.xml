@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_comm_webview_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_parent" android:visibility="visible" layout="@layout/layout_common_title" />
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_parent" app:srlAccentColor="@android:color/white" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false" app:srlEnableRefresh="false">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="@string/key_756" app:srlTextRefreshing="@string/key_1485" app:srlTextRelease="@string/key_629" />
+        <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.ido.common.view.IdoCompatTextView android:id="@id/btn" android:visibility="gone" android:layout_marginBottom="@dimen/sw_dp_40" android:text="@string/key_2880" android:layout_alignParentBottom="true" style="@style/comm_btn_style" />
+            <ProgressBar android:id="@id/progressBar" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_2" android:max="100" android:indeterminateOnly="false" android:progressDrawable="@drawable/bg_progressbar" style="?android:progressBarStyleHorizontal" />
+            <com.github.lzyzsd.jsbridge.BridgeWebView android:id="@id/web_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_2" android:layout_above="@id/btn" android:overScrollMode="never" />
+            <include android:id="@id/layout_common_network_error" layout="@layout/layout_common_network_error" />
+        </RelativeLayout>
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

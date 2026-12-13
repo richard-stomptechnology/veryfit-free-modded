@@ -1,0 +1,1173 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="36" android:compileSdkVersionCodename="16" package="com.watch.life" platformBuildVersionCode="36" platformBuildVersionName="16">
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_REMOTE_MESSAGING"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.SEND_SMS"/>
+    <uses-permission android:name="android.permission.READ_SMS"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PROJECTION"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.WRITE"/>
+    <uses-permission android:name="com.sec.android.provider.badge.permission.READ"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:maxSdkVersion="32" android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.BLUETOOTH"/>
+    <uses-permission android:maxSdkVersion="30" android:name="android.permission.BLUETOOTH_ADMIN"/>
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_PRIVILEGED"/>
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.READ_CONTACTS"/>
+    <uses-permission android:name="android.permission.CALL_PHONE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.RECEIVE_SMS"/>
+    <uses-permission android:name="android.permission.ANSWER_PHONE_CALLS"/>
+    <uses-permission android:name="android.permission.READ_CALL_LOG"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW"/>
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT"/>
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" android:usesPermissionFlags="neverForLocation"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE "/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_NOTIFICATION_POLICY"/>
+    <uses-permission android:name="com.hihonor.android.launcher.permission.CHANGE_BADGE"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.CHANGE_BADGE"/>
+    <uses-permission android:name="com.vivo.notification.permission.BADGE_ICON"/>
+    <uses-feature android:name="android.hardware.camera.autofocus"/>
+    <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false"/>
+    <uses-feature android:name="android.hardware.telephony" android:required="false"/>
+    <uses-feature android:name="android.hardware.camera" android:required="false"/>
+    <uses-permission android:name="android.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_LOGS"/>
+    <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+    <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WAKE_LOCK"/>
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS"/>
+    <uses-permission android:name="android.permission.BODY_SENSORS"/>
+    <queries>
+        <package android:name="com.eg.android.AlipayGphone"/>
+        <package android:name="hk.alipay.wallet"/>
+        <intent>
+            <action android:name="*"/>
+            <data android:scheme="tbopen"/>
+        </intent>
+        <package android:name="com.eg.android.AlipayGphoneRC"/>
+        <package android:name="hk.alipay.walletRC"/>
+        <package android:name="com.google.android.apps.healthdata"/>
+        <package android:name="com.google.android.gms.policy_cast_dynamite"/>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="https"/>
+        </intent>
+        <intent>
+            <action android:name="android.support.customtabs.action.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.INSERT"/>
+            <data android:mimeType="vnd.android.cursor.dir/event"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="sms"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.DIAL"/>
+            <data android:path="tel:"/>
+        </intent>
+        <package android:name="com.android.vending"/>
+        <package android:name="com.facebook.katana"/>
+        <package android:name="com.google.android.apps.maps"/>
+        <intent>
+            <action android:name="com.android.vending.billing.InAppBillingService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
+        </intent>
+        <intent>
+            <action android:name="androidx.browser.customtabs.CustomTabsService"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <category android:name="android.intent.category.BROWSABLE"/>
+            <data android:scheme="http"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+            <data android:scheme="market"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+        </intent>
+        <package android:name="com.topjohnwu.magisk"/>
+        <package android:name="eu.chainfire.supersu"/>
+        <package android:name="com.noshufou.android.su"/>
+        <package android:name="com.koushikdutta.superuser"/>
+        <package android:name="com.thirdparty.superuser"/>
+        <intent>
+            <action android:name="com.attribution.REFERRAL_PROVIDER"/>
+        </intent>
+        <package android:name="com.google.market"/>
+        <package android:name="com.amazon.venezia"/>
+        <package android:name="com.sec.android.app.samsungapps"/>
+        <package android:name="com.xiaomi.market"/>
+        <package android:name="com.huawei.appmarket"/>
+        <package android:name="com.oppo.market"/>
+        <package android:name="com.bbk.appstore"/>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.LAUNCHER"/>
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW"/>
+        </intent>
+    </queries>
+    <queries>
+        <package android:name="com.tencent.mm"/>
+    </queries>
+    <queries>
+        <package android:name="com.google.android.apps.healthdata"/>
+    </queries>
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN"/>
+            <category android:name="android.intent.category.DEFAULT"/>
+        </intent>
+    </queries>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.WRITE_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_STEPS"/>
+    <uses-permission android:name="android.permission.health.WRITE_STEPS"/>
+    <uses-permission android:name="android.permission.health.READ_ACTIVE_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.WRITE_ACTIVE_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.READ_WEIGHT"/>
+    <uses-permission android:name="android.permission.health.WRITE_WEIGHT"/>
+    <uses-permission android:name="android.permission.health.WRITE_DISTANCE"/>
+    <uses-permission android:name="android.permission.health.READ_DISTANCE"/>
+    <uses-permission android:name="android.permission.health.READ_BLOOD_PRESSURE"/>
+    <uses-permission android:name="android.permission.health.WRITE_BLOOD_PRESSURE"/>
+    <uses-permission android:name="android.permission.health.READ_SLEEP"/>
+    <uses-permission android:name="android.permission.health.WRITE_SLEEP"/>
+    <uses-permission android:name="android.permission.health.READ_TOTAL_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.WRITE_TOTAL_CALORIES_BURNED"/>
+    <uses-permission android:name="android.permission.health.READ_OXYGEN_SATURATION"/>
+    <uses-permission android:name="android.permission.health.WRITE_OXYGEN_SATURATION"/>
+    <uses-permission android:name="android.permission.health.READ_SKIN_TEMPERATURE"/>
+    <uses-permission android:name="android.permission.health.WRITE_SKIN_TEMPERATURE"/>
+    <uses-permission android:name="android.permission.health.READ_HEART_RATE_VARIABILITY"/>
+    <uses-permission android:name="android.permission.health.WRITE_HEART_RATE_VARIABILITY"/>
+    <uses-permission android:name="android.permission.health.READ_RESPIRATORY_RATE"/>
+    <uses-permission android:name="android.permission.health.WRITE_RESPIRATORY_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_RESTING_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.WRITE_RESTING_HEART_RATE"/>
+    <uses-permission android:name="android.permission.health.READ_EXERCISE"/>
+    <uses-permission android:name="android.permission.health.WRITE_EXERCISE"/>
+    <uses-permission android:name="android.permission.health.READ_EXERCISE_ROUTES"/>
+    <uses-permission android:name="android.permission.health.WRITE_EXERCISE_ROUTE"/>
+    <uses-permission android:name="android.permission.health.READ_SPEED"/>
+    <uses-permission android:name="android.permission.health.WRITE_SPEED"/>
+    <uses-permission android:name="android.permission.health.READ_ELEVATION_GAINED"/>
+    <uses-permission android:name="android.permission.health.WRITE_ELEVATION_GAINED"/>
+    <uses-permission android:name="android.permission.health.READ_VO2_MAX"/>
+    <uses-permission android:name="android.permission.health.WRITE_VO2_MAX"/>
+    <uses-permission android:name="android.permission.FLASHLIGHT"/>
+    <uses-permission android:name="android.permission.READ_BASIC_PHONE_STATE"/>
+    <uses-permission android:name="com.google.android.c2dm.permission.RECEIVE"/>
+    <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_CUSTOM_AUDIENCE"/>
+    <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
+    <uses-feature android:glEsVersion="0x20000" android:required="true"/>
+    <uses-permission android:name="com.android.vending.BILLING"/>
+    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
+    <uses-permission android:name="com.amazon.privacypass.ATTEST"/>
+    <permission android:name="com.watch.life.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.watch.life.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"/>
+    <uses-permission android:name="com.htc.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.htc.launcher.permission.UPDATE_SHORTCUT"/>
+    <uses-permission android:name="com.sonyericsson.home.permission.BROADCAST_BADGE"/>
+    <uses-permission android:name="com.sonymobile.home.permission.PROVIDER_INSERT_BADGE"/>
+    <uses-permission android:name="com.anddoes.launcher.permission.UPDATE_COUNT"/>
+    <uses-permission android:name="com.majeur.launcher.permission.UPDATE_BADGE"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.huawei.android.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="android.permission.READ_APP_BADGE"/>
+    <uses-permission android:name="com.oppo.launcher.permission.READ_SETTINGS"/>
+    <uses-permission android:name="com.oppo.launcher.permission.WRITE_SETTINGS"/>
+    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_READ"/>
+    <uses-permission android:name="me.everything.badger.permission.BADGE_COUNT_WRITE"/>
+    <permission android:name="com.watch.life.permission.JPUSH_MESSAGE" android:protectionLevel="signature"/>
+    <uses-permission android:name="com.watch.life.permission.JPUSH_MESSAGE"/>
+    <uses-permission android:name="android.permission.CHANGE_WIFI_STATE"/>
+    <application android:allowBackup="true" android:allowNativeHeapPointerTagging="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:enableOnBackInvokedCallback="false" android:extractNativeLibs="false" android:hardwareAccelerated="true" android:icon="@mipmap/ic_launcher" android:label="@string/app_name_vf" android:name="com.ido.life.VeryFitApp" android:networkSecurityConfig="@xml/network_security_config" android:preserveLegacyExternalStorage="true" android:requestLegacyExternalStorage="true" android:resizeableActivity="false" android:roundIcon="@mipmap/ic_launcher" android:supportsRtl="true" android:theme="@style/AppTheme">
+        <activity android:exported="false" android:name="com.ido.life.healthdevice.module.weighingscale.tpd.WsHelperActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.ido.life.keeplive.view.OutdoorScreenLockActivity" android:taskAffinity="" android:theme="@style/ThemeTrans"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.ido.life.keeplive.receiver.OutdoorServiceRecoverReceiver">
+            <intent-filter>
+                <action android:name="com.watch.life.outdoor.service_recover_receive"/>
+                <category android:name="com.watch.life.outdoor"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:foregroundServiceType="location|specialUse" android:name="com.ido.life.keeplive.service.OutdoorWorkoutBackgroundService"/>
+        <service android:exported="false" android:foregroundServiceType="mediaProjection" android:name="com.ido.life.module.sport.map.server.ScreenRecordingServer"/>
+        <service android:exported="false" android:name="com.ido.life.service.TraceServiceImpl"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.ido.life.module.alexa.music.receiver.NotificationClickReceiver"/>
+        <meta-data android:name="android.max_aspect" android:value="2.4"/>
+        <meta-data android:name="android.notch_support" android:value="true"/>
+        <meta-data android:name="notch.config" android:value="portrait|landscape"/>
+        <meta-data android:name="com.facebook.sdk.ApplicationId" android:value="@string/facebook_app_id"/>
+        <meta-data android:name="com.facebook.sdk.ClientToken" android:value="@string/facebook_client_token"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:label="@string/app_name_vf" android:name="com.facebook.FacebookActivity" android:theme="@style/com_facebook_activity_theme"/>
+        <activity android:exported="true" android:name="com.ido.life.module.splash.SplashActivity" android:screenOrientation="portrait" android:theme="@style/splash_style_default">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:enabled="true" android:exported="true" android:name="com.ido.life.module.splash.SplashDefaultActivity" android:screenOrientation="portrait" android:targetActivity="com.ido.life.module.splash.SplashActivity" android:theme="@style/splash_style_default">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:exported="true" android:launchMode="singleTask" android:name="com.ido.life.module.main.MainActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="VeryFitFirebase"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.ido.life.module.device.activity.GestureControlMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.ido.life.module.device.activity.EmergencyContactsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.alexa.CBLLoginGuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.editcard.EditSportTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.editcard.SportNameEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.start.StartSportActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.prepare.StartSportPrepareActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.prodata.SyncProDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.FitnessGuidanceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PressureEmotionMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.HandWashingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.activity.ThirdPartyReminderActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ReminderSelectActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ScientificSleepMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.HealthMonitoringListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.BodyTemperatureMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.NotificationSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.NotificationOtherActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind.smart_ring.SearchSmartRingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.MyCourseActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.MyScheduleActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.QuickReplyMsgEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.commweb.CommWebWaiViewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ApplicationMarketActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ApplicationDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MyApplicationActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodsugar.manager.BloodSugarSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.track.ExitFormatActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.history.detail.SportHistoryIntervalDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodsugar.manager.BloodSugarRemindSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodsugar.manager.BloodSugarUpdateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodsugar.BloodSugarNoDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.healthmanager.StretchAfterRunHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.activity.AdSplashActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.QuickReplyMsgActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.push.PushSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.weather.WeatherForecastActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.track.RouteDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.HuaweiSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.SportsDataViewDetailListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.wap.BrandMallActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.SportsDataViewListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PayRecordDeleteActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.SportGameListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.HistoryGameListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.MyGameListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.membercenter.activity.VipAutomaticRenewalAgreementActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.participate.ParticipateListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.reward.MyRewardActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.reward.address.RewardAddressEditActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.ido.life.module.device.activity.FacePayConfirmActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.activityGame.GameServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.FacePayConfirmSuccessActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.aiservice.AIServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.aichat.AiChatActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.ido.life.module.home.aichat.cs.IdodoCsActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.ido.life.module.home.aiservice.AIHengShengServiceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MotionTypeChooseActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.reminders.complete.RemindersCompleteActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.reminders.add.RemindAddActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.reminders.RemindersActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.contract.add.ContractAddActivity"/>
+        <activity android:name="com.ido.life.module.device.contract.search.ContractSearchActivity"/>
+        <activity android:name="com.ido.life.module.device.contract.ContractActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.tpd.WeightScaleAllDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MotionTypesActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WorldTimeCityChooseActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.integral.IntegralSignSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WorldTimeDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WorldTimeListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ShortcutAppListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ShortcutEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.UserExperienceActivity"/>
+        <activity android:name="com.ido.life.module.sport.history.detail.SportHistoryDetailNewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.member.MemberActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.member.create.MemberCreateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.member.already.MemberAlreadyActvity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.member.already.MemberAlreadyVerifyAccountActvity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.member.auth.MemberAuthActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceHelpDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.habit.HabitTrainingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.habit.EditHabitActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.menstrualcycle.guide.MenstrualCycleGuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.menstrualcycle.record.MenstrualRecordActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.menstrualcycle.MenstrualCycleNewDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.feedback.FeedbackReplyActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.ido.life.module.user.feedback.FeedbackVideoPlayerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceManagerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.adjust.BloodPressureAdjustHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.adjust.BloodPressureSetUserInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.adjust.BloodPressureAdjustPrepareOneActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.adjust.BloodPressureNewAdjustActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.adjust.BloodPressureAdjustMeasureOneActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.explain.SportExplainLocusActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.BloodOxySettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.alexa.AwakeAlexaActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.newhealthreport.HealthReportNewestActivity"/>
+        <activity android:name="com.ido.life.module.sport.power.SportSettingPowerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.pressure.guide.PressureAjustGuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.pressure.prestart.PressureAjustPreStartActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.pressure.question.PressureQuestionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.setting.explain.RateExplainActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.explain.SportExplainActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.setting.rate.SportRateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WashHandSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.familyaccount.home.FamilyHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.setting.SportSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.familyaccount.info.MemberInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.familyaccount.target.TargetSetActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:launchMode="singleTop" android:name="com.ido.life.module.user.set.data.strava.StravaAccreditActivity" android:screenOrientation="portrait">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="veryfitlife"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.ido.life.web.SimpleWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.user.set.data.DataShareActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.test.activity.DebugActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.about.AboutUsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="locale|orientation|screenLayout|fontScale" android:launchMode="singleTop" android:name="com.ido.life.module.sport.run.SportRunActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.userdata.weight.WeightSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.cancel.CancelConfirmActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.modify.ModifyPwdActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.vertical.ChartDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bodyage.report.BodyAgeReportActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.userdata.message.typelist.MessageTypeListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.userdata.message.list.MessageListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.SettingNewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.target.SettingTargetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.settingitem.SettingItemActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.feedback.FeedbackActivity" android:screenOrientation="portrait" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:name="com.ido.life.module.user.userinfo.UserInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.usertarget.UserTargetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.country.CountryChooseActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.register.RegisterActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.resetpassword.SetNewPasswordActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.resetpassword.ResetPassActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.ido.life.module.user.login.LoginActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan">
+            <intent-filter>
+                <action android:name="com.ido.life.login"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.bind.scan.ScanCodeActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.user.redeem.RedeemScanActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.redeem.RedeemExchangeActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <activity android:name="com.ido.life.module.user.redeem.RedeemRecordActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.sport.ready.SportRunReadyActivity" android:screenOrientation="portrait" android:theme="@style/AppTheme.WindowFullScreen"/>
+        <activity android:name="com.ido.life.module.alexa.AlexaLoginActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.alexa.AlexaHelpActivity" android:screenOrientation="portrait"/>
+        <activity android:allowTaskReparenting="true" android:exported="true" android:launchMode="singleTask" android:name="com.amazon.identity.auth.device.workflow.WorkflowActivity" android:theme="@android:style/Theme.NoDisplay">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.watch.life" android:scheme="amzn"/>
+            </intent-filter>
+        </activity>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.device.activity.DialMarketActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DialDefinedActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.NotificationActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MusicControlActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WeatherSelectActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.NotificationTipsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.HeartRateMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PressureMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.eatpill.EatPillMonitoringActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.eatpill.EatPillDetailActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustPan"/>
+        <activity android:name="com.ido.life.module.device.eatpill.EatPillHasReminderActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DNDModeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.theme.ThemeSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WalkReminderActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmClockActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmClockEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MultiMotionModeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WaterClockActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.device.activity.MyDialActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DialDefinedFunctionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MyDialEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.TimeFormatActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MotionRecognitionActivity" android:screenOrientation="portrait"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:name="com.ido.life.module.device.activity.MenstrualSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MenstrualRemindSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.CommWebViewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceLanguageActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.RemoteLanguageActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DialDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WallpaperDialActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.KaleidoscopeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.healthmanager.HealthManagerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.backgroundoperation.BackgroundOperationProtectionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind_guide.dev_language.DevLanguageActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind_guide.dev_units.DevUnitsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind_guide.dev_health.GuideHealthMonitoringListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind_guide.dev_notification.DevNtfSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind_guide.dev_notification.NotificationV2GuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind_guide.result.DevGuideResultActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.ido.life.module.deeplink.DeepLinkActivity" android:screenOrientation="portrait" android:theme="@style/TransparentStyle2">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:scheme="veryfit"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:name="com.ido.ble.bluetooth.DeviceConnectService"/>
+        <service android:exported="false" android:name="com.ido.life.module.home.music.service.MusicService"/>
+        <service android:exported="false" android:name="com.ido.life.module.alexa.music.server.MyMusicService"/>
+        <service android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.ido.life.module.home.sleepmusic.server.MySleepMusicService"/>
+        <service android:exported="false" android:foregroundServiceType="mediaPlayback" android:name="com.ido.life.module.home.sleepmusic.player.WhiteNoisePlaybackService"/>
+        <receiver android:exported="false" android:name="com.ido.life.module.home.sleepmusic.player.system.SleepAudioMediaButtonReceiver"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="com.ido.ble.dfu.DFUService"/>
+        <provider android:authorities="com.watch.life.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="androidx.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/filepaths"/>
+        </provider>
+        <meta-data android:name="com.google.android.geo.API_KEY" android:value="@string/google_map_key"/>
+        <service android:exported="true" android:foregroundServiceType="specialUse" android:name="com.ido.life.service.NotificationService" android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter android:priority="1000">
+                <action android:name="android.service.notification.NotificationListenerService"/>
+            </intent-filter>
+        </service>
+        <service android:name="com.ido.life.service.DeviceAssistService"/>
+        <service android:name="com.ido.life.service.MusicControlService"/>
+        <service android:name="com.ido.life.service.data_upload.DataUploadService"/>
+        <service android:name="com.ido.life.syncdownload.DataDownLoadService"/>
+        <service android:name="com.ido.life.service.AlexaDataService"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.RepetitionPeriodSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.medal.list.MedalSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.game.GameSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.falling.FallingDetectionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PayOrderRecordDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PayRecordListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.privacyandsecurity.PrivacyAndSecurityActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MenstrualCycleSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmClockSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.AllCoursesActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.squaredpaper.HealDataEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.squaredpaper.HealDataTabEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmReminderParamSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.CallReminderActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MoreActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WristScreenActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bodyelectricity.BodyPowerSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.NightLightActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.QuickMsgReplyActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MsgEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.QuickAppActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.AllActionsActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceAboutActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.data.strava.StravaWebActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmNameEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmClockV3Activity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmClockV3EditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DialTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.detail.BreathingQualityActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.emailcheck.CheckEmailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.set.modifyemail.ModifyEmailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.DeviceUpgradeNewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.TestActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.AlarmTypeEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.ScreenLuminanceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.autotest.AutoTestActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.user.login.StartUseOrLoginActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.userdata.newinput.InputUserDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.bind.SearchAndBindActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.userdata.nickname.NewNicknameActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PayOrderRecordListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.main.PreferencesSettingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.familyaccount.list.FamilyAccountListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.userdata.addfamily.AddFamilyUserDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.familyaccount.share.MemberShareActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.NoiseMonitoringActivity" android:screenOrientation="portrait"/>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="specialUse" android:name="com.realsil.sdk.dfu.DfuService"/>
+        <activity android:name="com.ido.life.module.home.stepranking.StepRankingActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.user.integral.mall.IntegralMallPageActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.integral.history.IntegralHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.user.integral.IntegralHomePageActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.user.integral.center.IntegralCenterActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.trend.TrendActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.healdata.HealthDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.music.MusicActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.music.device.sheet.MusicDeviceSheetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.music.search.MusicSearchActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.music.local.MusicLocalActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.music.device.MusicDeviceActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WeatherSelectCityActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.test.datafactory.DataFactoryActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.music.sheet.MusicSheetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.noticerecord.NoticeRecordActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.data.BloodPressureDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.bloodpressure.adjust.BloodPressureAdjustActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.medal.list.MedalListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.medal.my.MyMedalActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.medal.detail.MedalDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.test.MockLocationActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.huawei.PrivacyAndPolicyActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.MsgAndIncomingCallActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.stateinfo.DeviceConnectStateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.devfunctionexception.DevConnectExceptionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.PermissionStateActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.CallPermissionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.useguide.UseGuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.batterylife.BatteryLifeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.alexa.AlexaGuideActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.BreatheRateSettingActivity" android:screenOrientation="portrait"/>
+        <meta-data android:name="com.google.firebase.messaging.default_notification_channel_id" android:value="@string/default_notification_channel_id"/>
+        <meta-data android:name="firebase_data_collection_default_enabled" android:value="false"/>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false"/>
+        <meta-data android:name="firebase_crashlytics_collection_enabled" android:value="false"/>
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false"/>
+        <service android:exported="false" android:name="com.ido.life.module.message.IDOFirebaseMessagingService">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.ShowAllDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.history.detail.SportRuleTestActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.itemdetail.normal.ItemDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.sleep.SleepAllDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.sleep.detail.SleepTypeDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.sleep.detailinfo.SleepDetailInfoActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.fitness.detail.FitnessAllDetailDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.calorie.CalorieAllDetailDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.rate.vertical.RateAllDetailDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.step.StepRemindSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.itemdetail.weight.WeightItemDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.chartdetail.alldate.itemdetail.bloodsugar.BloodSugarItemDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.hrv.HRVMoreAbnormalActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.history.share.SportRecordShareActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.share.OverallSituationShareActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.search.SearchFunctionActivity" android:windowSoftInputMode="stateVisible"/>
+        <activity android:name="com.ido.life.module.home.search.SearchFunctionResultActivity"/>
+        <activity android:name="com.ido.life.module.alexa.AlexaDailyInstructionActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.alexa.music.activity.AlexaMusicPlayBackActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.sleepmusic.activity.SleepMusicDeadActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.sleepmusic.activity.SleepMusicDetailsActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTop" android:name="com.ido.life.module.home.sleepmusic.activity.SleepAudioPlayerDetailActivity" android:screenOrientation="portrait" android:theme="@style/ThemeTrans"/>
+        <activity android:name="com.ido.life.module.alexa.music.activity.MusicPlayerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.alexa.music.activity.MusicListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.FacePayMedalActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.device.dial.activity.DialManagerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.dial.activity.DialAllTypeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.dial.activity.DialPhotoListActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.thematicpeel.activity.ThematicPeelActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.thematicpeel.activity.MyThemeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.thematicpeel.activity.LoseEfficacyThemeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.thematicpeel.activity.ThemeDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.watch.life.wxapi.WXPayEntryActivity" android:taskAffinity="com.watch.life"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.watch.life.wxapi.WXEntryActivity" android:taskAffinity="com.watch.life"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.sportsbuddy.activity.SportsBuddyHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sportsbuddy.activity.SportsBuddyShopActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sportsbuddy.activity.SportsBuddySetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sportsbuddy.activity.BuddyProductDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sportsbuddy.activity.BuddyPreviewActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.membercenter.activity.MemberCenterActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.sleepmusic.activity.SleepMusicPageActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.BreathingTrainingHomeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.MyTrainingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.LoseEfficacyTrainingActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.BreathingTrainingDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.BreathingAnimationActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.BreathingTrainingSetActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.track.MyRouteActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.SearchWeighingScaleActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.DeviceTypeSelectActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.ido.life.healthdevice.module.weighingscale.tpd.WsMeasureActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.ido.life.healthdevice.module.weighingscale.tpd.TPDManagerActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.ido.life.healthdevice.module.bpm.BpmAllDataActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:launchMode="singleTask" android:name="com.ido.life.healthdevice.module.bpm.SearchBpMeasurerActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.breathingtraining.activity.OverallSituationShareSquareGraphActivity"/>
+        <activity android:name="com.ido.life.module.user.set.data.GoogleFitAccreditActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="true" android:name="com.ido.life.module.device.activity.HealthConnectPolicyActivity">
+            <intent-filter>
+                <action android:name="androidx.health.ACTION_SHOW_PERMISSIONS_RATIONALE"/>
+            </intent-filter>
+        </activity>
+        <activity-alias android:exported="true" android:name="com.ido.life.ViewPermissionUsageActivity" android:permission="android.permission.START_VIEW_PERMISSION_USAGE" android:targetActivity="com.ido.life.module.device.activity.HealthConnectPolicyActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW_PERMISSION_USAGE"/>
+                <category android:name="android.intent.category.HEALTH_PERMISSIONS"/>
+            </intent-filter>
+        </activity-alias>
+        <activity android:name="com.ido.life.module.home.weight.recipe.activity.RecipeIntroductionNonmemberActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.weight.recipe.activity.RecipeIntroductionMemberActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.weight.recipe.activity.RecipeGoalActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.user.backgroundoperation.activity.SingleSettingItemActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.guideset.activity.GuideSetSystemPermissionActivity"/>
+        <activity android:name="com.ido.life.module.user.backgroundoperation.activity.BackgroundOperationBrandListActivity"/>
+        <activity android:name="com.ido.life.module.user.coupon.activity.CouponActivity"/>
+        <activity android:name="com.ido.life.module.user.coupon.activity.ExpiredCouponActivity"/>
+        <activity android:name="com.ido.life.module.user.coupon.activity.CouponApplyProductListActivity"/>
+        <activity android:name="com.ido.life.module.user.thirdlogin.activity.BindAccountActivity"/>
+        <activity android:name="com.ido.life.module.user.set.accountmanager.activity.AccountManagerActivity"/>
+        <activity android:name="com.ido.life.module.test.dialInstall.DialInstallActivity"/>
+        <activity android:name="com.ido.life.devicewallpaper.activity.DeviceWallpaperMarketActivity"/>
+        <activity android:name="com.ido.life.devicewallpaper.activity.DeviceWallpaperDetailActivity"/>
+        <activity android:name="com.ido.life.devicewallpaper.activity.DeviceAllWallpaperActivity"/>
+        <activity android:name="com.ido.life.devicewallpaper.activity.WallpaperTypeActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.SportInfoSettingActivity"/>
+        <activity android:name="com.ido.life.devicewallpaper.activity.DeviceWallpaperEditActivity"/>
+        <activity android:name="com.ido.life.module.third.healthAssist.CMCCHealthAssistActivity"/>
+        <service android:exported="true" android:name="com.ido.life.module.home.bloodpressure.BleScanService"/>
+        <activity android:name="com.ido.life.module.user.usertarget.weight.WeightTargetActivity"/>
+        <activity android:name="com.ido.life.module.home.weight.measure.bodyfat.BodyFatMeasureActivity"/>
+        <activity android:name="com.ido.life.module.home.weight.measure.profile.BodyFatProfileActivity"/>
+        <activity android:name="com.ido.life.module.home.weight.measure.claimdata.BodyFatDataClaimActivity"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.lefu8.manager.LFDeviceManagerActivity"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.lefu8.config.LFMeasureModeConfigActivity"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.lefu8.abort.LFDeviceAbortActivity"/>
+        <activity android:name="com.ido.life.module.home.weight.interpret.activity.BodyCompositionInterpretActivity"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.lefu8.wifi.list.LFWifiListActivity"/>
+        <activity android:name="com.ido.life.healthdevice.module.weighingscale.lefu8.wifi.config.LFWifiConfigActivity"/>
+        <activity android:name="com.ido.life.module.camera.PreviewAndTakeActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.home.aihealth.check_info.CheckUserInfoActivity"/>
+        <service android:enabled="true" android:exported="true" android:name="com.ido.life.keeplive.service.DaemonService" android:process=":deamon"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <meta-data android:name="com.google.android.gms.games.APP_ID" android:value="@string/app_id_by_google"/>
+        <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:name="com.google.android.gms.auth.api.signin.internal.SignInHubActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:name="com.ido.life.module.familyaccount.activity.AddMemberMessageSetActivity"/>
+        <activity android:name="com.ido.life.module.familyaccount.activity.HealthAlertActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.WallpaperVideoEditActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.activity.WallpaperVideoResultActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.ring.activity.DeviceMeasurementActivity"/>
+        <activity android:name="com.ido.life.module.sport.map.activity.MapFullScreenActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.map.activity.VideoTrackActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.dial.activity.DialRankActivity"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.ido.life.module.sport.course.activity.CourseVideoActivity" android:screenOrientation="landscape">
+            <intent-filter>
+                <data android:scheme="http"/>
+                <data android:scheme="https"/>
+                <data android:scheme="content"/>
+                <data android:scheme="file"/>
+                <data android:mimeType="video/*"/>
+            </intent-filter>
+        </activity>
+        <activity android:name="com.ido.life.module.user.activity.PaySettlementLoadingActivity"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.CourseDetailActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.PracticeMovementsActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="false" android:name="com.ido.life.module.sport.course.activity.CourseReadyActivity" android:screenOrientation="landscape"/>
+        <activity android:name="com.ido.life.module.sport.course.activity.CourseReportActivity" android:screenOrientation="portrait"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ido.life.module.sport.history.detail.segmented.SportSegmentedAnalysisActivity" android:screenOrientation="landscape"/>
+        <activity android:name="com.ido.life.module.device.offlinemap.activity.OfflineMapActivity"/>
+        <activity android:name="com.ido.life.module.device.offlinemap.activity.MapBoxSelectionActivity" android:windowSoftInputMode="stateHidden|adjustPan"/>
+        <activity android:name="com.ido.life.module.device.offlinemap.activity.MapListActivity"/>
+        <activity android:name="com.ido.life.module.user.membercenter.activity.MemberAutoRenewalDescActivity"/>
+        <activity android:name="com.ido.life.module.device.safeguardian.activity.SafeZoneActivity" android:screenOrientation="portrait"/>
+        <activity android:launchMode="singleTask" android:name="com.ido.life.module.device.safeguardian.activity.RealTimeLocationActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.safeguardian.activity.SafeGuardianActivity"/>
+        <activity android:name="com.ido.life.module.device.safeguardian.activity.LocationDataEmptyActivity"/>
+        <activity android:name="com.ido.life.module.device.safeguardian.activity.RealTimeLocationSetActivity"/>
+        <activity android:name="com.ido.life.module.device.safeguardian.activity.SafeGuardianMessageActivity"/>
+        <activity android:name="com.ido.life.imgpicker.ui.ImageCropActivity"/>
+        <activity android:name="com.ido.life.imgpicker.ui.ImagePreviewActivity"/>
+        <activity android:name="com.ido.life.imgpicker.ui.ImagePreviewBaseActivity"/>
+        <activity android:exported="true" android:launchMode="singleTask" android:name="com.ido.life.module.user.set.data.fitbit.FitbitAccreditActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="fitbit" android:scheme="veryfitfitbit"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="false" android:name="com.ido.life.module.home.weight.report.activity.WeightReportActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.dial.activity.DialPurchaseProgressActivity"/>
+        <activity android:name="com.ido.life.module.test.monitor.SleepMonitorActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.SportPredictActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.SportDataViewScreenActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.SportDataViewSelectLayoutActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.SportDataViewScreenEditActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.SportDataViewManageActivity"/>
+        <activity android:name="com.ido.life.module.test.InterfaceMonitorActivity"/>
+        <activity android:exported="false" android:name="com.ido.life.module.user.set.export.ExportDataActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.ido.life.module.user.set.export.ExportDataHistoryActivity" android:screenOrientation="portrait"/>
+        <activity android:exported="false" android:name="com.ido.life.module.user.set.deletedata.DeleteDataActivity" android:screenOrientation="portrait"/>
+        <activity android:name="com.ido.life.module.device.ring.activity.ShareElementActivity" android:theme="@style/DialogActivityAnim"/>
+        <activity android:name="com.ido.life.module.device.activity.VibrationRingtoneActivity"/>
+        <activity android:name="com.ido.life.module.device.activity.NotificationCenterActivity"/>
+        <activity android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTask" android:name="com.ido.life.notification.DevNoticeClickActivity" android:taskAffinity="" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|density|layoutDirection|fontScale" android:hardwareAccelerated="true" android:name="com.ido.life.flutter.VfFlutterActivity" android:screenOrientation="portrait" android:windowSoftInputMode="adjustResize"/>
+        <meta-data android:name="com.google.android.gms.ads.AD_MANAGER_APP" android:value="true"/>
+        <service android:exported="false" android:name="com.sifli.siflidfu.SifliDFUService"/>
+        <service android:exported="false" android:foregroundServiceType="dataSync|remoteMessaging" android:name="org.eclipse.paho.android.service.MqttService"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.ido.life.receiver.MyJPushReceiver">
+            <intent-filter>
+                <action android:name="cn.jpush.android.intent.REGISTRATION"/>
+                <action android:name="cn.jpush.android.intent.NOTIFICATION_ARRIVED"/>
+                <action android:name="cn.jpush.android.intent.NOTIFICATION_OPENED"/>
+                <action android:name="cn.jpush.android.intent.RECEIVE_MESSAGE"/>
+                <category android:name="com.watch.life"/>
+            </intent-filter>
+        </receiver>
+        <service android:enabled="true" android:exported="false" android:name="com.ido.life.service.MyJPushService" android:process=":pushcore">
+            <intent-filter>
+                <action android:name="cn.jiguang.user.service.action"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.ido.tracking_point.provider" android:exported="false" android:name="com.ido.life.trackingpoint.remote.TrackingPointProvider" android:process="com.ido.event_log"/>
+        <provider android:authorities="com.ido.flavor.common_init_provider" android:exported="false" android:name="com.ido.life.provider.CommonInitProvider"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5PayActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5AuthActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleInstance" android:name="com.alipay.sdk.app.PayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.alipay.sdk.app.AlipayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5OpenAuthActivity" android:screenOrientation="behind" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.APayEntranceActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:name="com.hama.health.HealthOperationActivity" android:theme="@style/health_theme"/>
+        <activity android:name="com.king.zxing.CaptureActivity"/>
+        <service android:enabled="true" android:exported="true" android:name="com.tencent.mars.xlog.LogService" android:process="com.ido.log_service">
+            <intent-filter>
+                <action android:name="com.ido.log.service"/>
+            </intent-filter>
+        </service>
+        <activity android:exported="false" android:label="@string/places_autocomplete_label" android:name="com.google.android.libraries.places.widget.AutocompleteActivity" android:theme="@style/PlacesAutocompleteOverlay" android:windowSoftInputMode="adjustResize"/>
+        <meta-data android:name="com.google.android.gms.ads.INTEGRATION_MANAGER" android:value="webview"/>
+        <meta-data android:name="com.yandex.mobile.ads.AUTOMATIC_SDK_INITIALIZATION" android:value="false"/>
+        <receiver android:exported="false" android:name="com.google.android.gms.cast.framework.media.MediaIntentReceiver"/>
+        <service android:exported="false" android:name="com.google.android.gms.cast.framework.ReconnectionService"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:exported="false" android:name="com.google.android.libraries.ads.mobile.sdk.common.AdActivity" android:theme="@style/Theme.GoogleMobileAds"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:excludeFromRecents="true" android:exported="false" android:launchMode="singleTop" android:name="com.google.android.play.core.hsdp.service.HsdpShimActivity" android:theme="@style/Theme.HsdpServiceTransparent"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.blankj.utilcode.util.UtilsTransActivity4MainProcess" android:theme="@style/ActivityTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:multiprocess="true" android:name="com.blankj.utilcode.util.UtilsTransActivity" android:theme="@style/ActivityTranslucent" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <provider android:authorities="com.watch.life.utilcode.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.blankj.utilcode.util.UtilsFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/util_code_provider_paths"/>
+        </provider>
+        <service android:exported="false" android:name="com.blankj.utilcode.util.MessengerUtils$ServerService">
+            <intent-filter>
+                <action android:name="com.watch.life.messenger"/>
+            </intent-filter>
+        </service>
+        <activity android:name="com.facebook.CustomTabMainActivity"/>
+        <activity android:exported="true" android:name="com.facebook.CustomTabActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="cct.com.watch.life" android:scheme="fbconnect"/>
+            </intent-filter>
+        </activity>
+        <meta-data android:name="flutterProjectType" android:value="module"/>
+        <meta-data android:name="flutterEmbedding" android:value="2"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:enableOnBackInvokedCallback="false" android:name="com.yandex.mobile.ads.common.AdActivity" android:theme="@style/MonetizationAdsInternal.AdActivity"/>
+        <activity android:enableOnBackInvokedCallback="false" android:exported="false" android:name="com.yandex.mobile.ads.features.debugpanel.ui.IntegrationInspectorActivity" android:theme="@style/DebugPanelTheme"/>
+        <provider android:authorities="com.watch.life.monetization.ads.inspector.fileprovider" android:exported="false" android:grantUriPermissions="true" android:name="com.yandex.mobile.ads.features.debugpanel.data.local.DebugPanelFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/debug_panel_file_paths"/>
+        </provider>
+        <service android:enabled="true" android:exported="true" android:name="androidx.health.platform.client.impl.sdkservice.HealthDataSdkService">
+            <intent-filter>
+                <action android:name="androidx.health.platform.client.ACTION_BIND_SDK_SERVICE"/>
+            </intent-filter>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:enableOnBackInvokedCallback="true" android:hardwareAccelerated="true" android:name="com.tapjoy.TJAdUnitActivity" android:theme="@style/TranslucentTheme"/>
+        <activity android:configChanges="keyboardHidden|orientation|uiMode|screenSize" android:enableOnBackInvokedCallback="true" android:hardwareAccelerated="true" android:name="com.tapjoy.TJWebViewActivity" android:theme="@style/TranslucentTheme"/>
+        <provider android:authorities="com.watch.life.androidx-startup" android:exported="false" android:name="androidx.startup.InitializationProvider">
+            <meta-data android:name="net.danlew.android.joda.JodaTimeInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.lifecycle.ProcessLifecycleInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.work.WorkManagerInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.emoji2.text.EmojiCompatInitializer" android:value="androidx.startup"/>
+            <meta-data android:name="androidx.profileinstaller.ProfileInstallerInitializer" android:value="androidx.startup"/>
+        </provider>
+        <receiver android:exported="true" android:name="com.google.firebase.iid.FirebaseInstanceIdReceiver" android:permission="com.google.android.c2dm.permission.SEND">
+            <intent-filter>
+                <action android:name="com.google.android.c2dm.intent.RECEIVE"/>
+            </intent-filter>
+            <meta-data android:name="com.google.android.gms.cloudmessaging.FINISHED_AFTER_HANDLED" android:value="true"/>
+        </receiver>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.messaging.FirebaseMessagingService">
+            <intent-filter android:priority="-500">
+                <action android:name="com.google.firebase.MESSAGING_EVENT"/>
+            </intent-filter>
+        </service>
+        <service android:directBootAware="true" android:exported="false" android:name="com.google.firebase.components.ComponentDiscoveryService">
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.messaging.FirebaseMessagingRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.ktx.FirebaseCrashlyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.ktx.FirebaseAnalyticsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.analytics.connector.internal.AnalyticsConnectorRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.crashlytics.CrashlyticsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.installations.FirebaseInstallationsRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.ktx.FirebaseCommonLegacyRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+            <meta-data android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar" android:value="com.google.firebase.components.ComponentRegistrar"/>
+        </service>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.twitter.sdk.android.tweetui.PlayerActivity" android:theme="@style/MediaTheme"/>
+        <activity android:name="com.twitter.sdk.android.tweetui.GalleryActivity" android:theme="@style/MediaTheme"/>
+        <receiver android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementReceiver"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementService"/>
+        <service android:enabled="true" android:exported="false" android:name="com.google.android.gms.measurement.AppMeasurementJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <provider android:authorities="com.watch.life.FacebookInitProvider" android:exported="false" android:name="com.facebook.internal.FacebookInitProvider"/>
+        <receiver android:exported="false" android:name="com.facebook.CurrentAccessTokenExpirationBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_ACCESS_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="com.facebook.AuthenticationTokenManager$CurrentAuthenticationTokenChangedBroadcastReceiver">
+            <intent-filter>
+                <action android:name="com.facebook.sdk.ACTION_CURRENT_AUTHENTICATION_TOKEN_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.google.android.gms.auth.api.signin.RevocationBoundService" android:permission="com.google.android.gms.auth.api.signin.permission.REVOCATION_NOTIFICATION" android:visibleToInstantApps="true"/>
+        <provider android:authorities="com.watch.life.flutter.image_provider" android:exported="false" android:grantUriPermissions="true" android:name="io.flutter.plugins.imagepicker.ImagePickerFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/flutter_image_picker_file_paths"/>
+        </provider>
+        <service android:enabled="false" android:exported="false" android:name="com.google.android.gms.metadata.ModuleDependencies">
+            <intent-filter>
+                <action android:name="com.google.android.gms.metadata.MODULE_DEPENDENCIES"/>
+            </intent-filter>
+            <meta-data android:name="photopicker_activity:0:required" android:value=""/>
+        </service>
+        <service android:enabled="true" android:exported="false" android:foregroundServiceType="location" android:name="com.baseflow.geolocator.GeolocatorLocationService"/>
+        <provider android:authorities="com.watch.life.flutter.share_provider" android:exported="false" android:grantUriPermissions="true" android:name="dev.fluttercommunity.plus.share.ShareFileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/flutter_share_file_paths"/>
+        </provider>
+        <receiver android:exported="false" android:name="dev.fluttercommunity.plus.share.SharePlusPendingIntent">
+            <intent-filter>
+                <action android:name="EXTRA_CHOSEN_COMPONENT"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.google.gms.fitness.sdk.version" android:value="20.0.0"/>
+        <meta-data android:name="com.google.android.play.billingclient.version" android:value="8.0.0"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:name="com.android.billingclient.api.ProxyBillingActivityV2" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.applovin.adview.AppLovinFullscreenActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.applovin.adview.AppLovinFullscreenImmersiveActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.sdk.AppLovinWebViewActivity"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerDetailActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerMultiAdActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerAdUnitsListActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerAdUnitWaterfallsListActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerAdUnitDetailActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerCmpNetworksListActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerTcfConsentStatusesListActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerTcfInfoListActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerTcfStringActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerTestModeNetworkActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerUnifiedFlowActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerWaterfallSegmentsActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.mediation.MaxDebuggerAxonEventsListActivity" android:theme="@style/com.applovin.mediation.MaxDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.creative.MaxCreativeDebuggerActivity" android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:name="com.applovin.creative.MaxCreativeDebuggerDisplayedAdActivity" android:theme="@style/com.applovin.creative.CreativeDebuggerActivity.Theme"/>
+        <service android:exported="false" android:name="com.applovin.impl.adview.activity.FullscreenAdService" android:stopWithTask="false"/>
+        <service android:exported="false" android:name="com.applovin.impl.adview.activity.AppRestartDuringAdDetectionService"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:hardwareAccelerated="true" android:name="com.inmobi.ads.rendering.InMobiAdActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:hardwareAccelerated="true" android:name="com.inmobi.ads.rendering.InMobiInAppBrowserActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="true" android:exported="false" android:name="io.appmetrica.analytics.internal.AppMetricaService">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="io.appmetrica.analytics.IAppMetricaService"/>
+                <data android:scheme="appmetrica"/>
+            </intent-filter>
+        </service>
+        <provider android:authorities="com.watch.life.appmetrica.preloadinfo.retail" android:enabled="true" android:exported="true" android:name="io.appmetrica.analytics.internal.PreloadInfoContentProvider"/>
+        <activity android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:enableOnBackInvokedCallback="false" android:exported="false" android:hardwareAccelerated="true" android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:exported="false" android:name="com.google.android.gms.common.api.GoogleApiActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <service android:enabled="false" android:exported="true" android:name="com.google.android.play.core.assetpacks.AssetPackExtractionService">
+            <meta-data android:name="com.google.android.play.core.assetpacks.versionCode" android:value="20300"/>
+        </service>
+        <service android:enabled="false" android:exported="false" android:foregroundServiceType="dataSync" android:name="com.google.android.play.core.assetpacks.ExtractionForegroundService"/>
+        <receiver android:enabled="true" android:exported="true" android:name="com.google.android.play.core.assetpacks.SessionStateBroadcastReceiver" android:permission="android.permission.INSTALL_PACKAGES">
+            <intent-filter>
+                <action android:name="com.google.android.play.core.assetpacks.receiver.ACTION_SESSION_UPDATE"/>
+            </intent-filter>
+        </receiver>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_job_service_default" android:exported="true" android:name="androidx.work.impl.background.systemjob.SystemJobService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <service android:directBootAware="false" android:enabled="@bool/enable_system_foreground_service_default" android:exported="false" android:name="androidx.work.impl.foreground.SystemForegroundService"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="false" android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"/>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.BATTERY_OKAY"/>
+                <action android:name="android.intent.action.BATTERY_LOW"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy">
+            <intent-filter>
+                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
+                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="false" android:exported="false" android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.intent.action.TIME_SET"/>
+                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="@bool/enable_system_alarm_service_default" android:exported="false" android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver">
+            <intent-filter>
+                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
+            </intent-filter>
+        </receiver>
+        <uses-library android:name="androidx.window.extensions" android:required="false"/>
+        <uses-library android:name="androidx.window.sidecar" android:required="false"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize" android:hardwareAccelerated="true" android:launchMode="singleTop" android:name="com.vungle.ads.internal.ui.VungleActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <uses-library android:name="com.amazon.privacypass" android:required="false"/>
+        <meta-data android:name="com.bytedance.sdk.pangle.version" android:value="8.3.0.3"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTCeilingLandingPageActivity">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.IABLandingPageActivity" android:theme="@style/tt_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTLandingPageActivity" android:theme="@style/tt_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTPlayableLandingPageActivity" android:theme="@style/tt_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTVideoLandingPageLink2Activity" android:theme="@style/tt_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTHistoryLandingPageActivity" android:theme="@style/tt_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTHistoryActivity" android:theme="@style/tt_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTDelegateActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTWebsiteActivity" android:theme="@style/tt_privacy_landing_page">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdActivity" android:theme="@style/tt_app_open_ad_no_animation">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTAppOpenAdTransActivity" android:theme="@style/tt_app_open_ad_no_animation_trans">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTRewardVideoActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.activity.TTRewardWebActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:name="com.bytedance.sdk.openadsdk.activity.TTFullWebActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTRewardExpressVideoActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTFullScreenVideoActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTFullScreenExpressVideoActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:multiprocess="true" android:name="com.bytedance.sdk.openadsdk.activity.single.TTAdActivity" android:theme="@style/tt_full_screen_new">
+            <property android:name="android.window.PROPERTY_COMPAT_ALLOW_RESTRICTED_RESIZABILITY" android:value="true"/>
+        </activity>
+        <service android:directBootAware="true" android:exported="false" android:name="androidx.room.MultiInstanceInvalidationService"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:exported="false" android:name="com.facebook.ads.AudienceNetworkActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <receiver android:directBootAware="false" android:enabled="true" android:exported="true" android:name="androidx.profileinstaller.ProfileInstallReceiver" android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SKIP_FILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery">
+            <meta-data android:name="backend:com.google.android.datatransport.cct.CctBackendFactory" android:value="cct"/>
+        </service>
+        <service android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE"/>
+        <receiver android:exported="false" android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver"/>
+        <provider android:authorities="com.watch.life.sls_provider" android:exported="false" android:name="com.aliyun.sls.android.producer.provider.SLSContentProvider"/>
+        <activity android:exported="false" android:name="com.twitter.sdk.android.tweetcomposer.ComposerActivity" android:windowSoftInputMode="stateVisible|adjustResize"/>
+        <service android:enabled="true" android:exported="false" android:name="com.twitter.sdk.android.tweetcomposer.TweetUploadService"/>
+        <provider android:authorities="com.watch.life.com.squareup.picasso" android:exported="false" android:name="com.squareup.picasso.PicassoProvider"/>
+        <activity android:configChanges="orientation|screenSize" android:excludeFromRecents="true" android:exported="false" android:name="com.twitter.sdk.android.core.identity.OAuthActivity"/>
+        <receiver android:exported="true" android:name="com.xdandroid.hellodaemon.WakeUpReceiver" android:process=":watch">
+            <intent-filter>
+                <action android:name="android.intent.action.USER_PRESENT"/>
+                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
+                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
+                <action android:name="com.xdandroid.hellodaemon.CANCEL_JOB_ALARM_SUB"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="true" android:name="com.xdandroid.hellodaemon.WakeUpReceiver$WakeUpAutoStartReceiver" android:process=":watch">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.PACKAGE_ADDED"/>
+                <action android:name="android.intent.action.PACKAGE_REMOVED"/>
+                <data android:scheme="package"/>
+            </intent-filter>
+        </receiver>
+        <service android:exported="true" android:name="com.xdandroid.hellodaemon.AbsWorkService$WorkNotificationService"/>
+        <service android:enabled="true" android:exported="true" android:name="com.xdandroid.hellodaemon.JobSchedulerService" android:permission="android.permission.BIND_JOB_SERVICE" android:process=":watch"/>
+        <service android:exported="true" android:name="com.xdandroid.hellodaemon.WatchDogService" android:process=":watch"/>
+        <service android:exported="true" android:name="com.xdandroid.hellodaemon.WatchDogService$WatchDogNotificationService" android:process=":watch"/>
+        <activity android:exported="true" android:name="cn.jpush.android.ui.PopWinActivity" android:theme="@style/JPushDialogStyle">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <action android:name="cn.jpush.android.ui.PopWinActivity"/>
+                <category android:name="com.watch.life"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="keyboardHidden|orientation" android:exported="true" android:name="cn.jpush.android.ui.PushActivity" android:theme="@android:style/Theme.NoTitleBar">
+            <intent-filter>
+                <action android:name="cn.jpush.android.ui.PushActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="com.watch.life"/>
+            </intent-filter>
+        </activity>
+        <service android:enabled="true" android:exported="false" android:name="cn.jpush.android.service.PushService" android:process=":pushcore">
+            <intent-filter>
+                <action android:name="cn.jpush.android.intent.REGISTER"/>
+                <action android:name="cn.jpush.android.intent.REPORT"/>
+                <action android:name="cn.jpush.android.intent.PushService"/>
+                <action android:name="cn.jpush.android.intent.PUSH_TIME"/>
+            </intent-filter>
+        </service>
+        <receiver android:enabled="true" android:exported="false" android:name="cn.jpush.android.service.PushReceiver">
+            <intent-filter android:priority="1000">
+                <action android:name="cn.jpush.android.intent.NOTIFICATION_RECEIVED_PROXY"/>
+                <category android:name="com.watch.life"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:exported="false" android:name="cn.jpush.android.service.AlarmReceiver"/>
+        <receiver android:exported="false" android:name="cn.jpush.android.service.SchedulerReceiver"/>
+        <provider android:authorities="com.watch.life.DataProvider" android:exported="false" android:name="cn.jpush.android.service.DataProvider" android:process=":pushcore"/>
+        <activity android:exported="true" android:name="cn.jpush.android.service.JNotifyActivity" android:taskAffinity="" android:theme="@style/JPushTheme">
+            <intent-filter>
+                <action android:name="cn.jpush.android.intent.JNotifyActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="com.watch.life"/>
+            </intent-filter>
+        </activity>
+        <activity android:exported="true" android:name="cn.android.service.JTransitActivity" android:taskAffinity="" android:theme="@style/JPushTheme">
+            <intent-filter>
+                <action android:name="cn.android.service.JTransitActivity"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="com.watch.life"/>
+            </intent-filter>
+        </activity>
+        <receiver android:exported="false" android:name="cn.jpush.android.asus.AsusPushMessageReceiver"/>
+        <meta-data android:name="JPUSH_CHANNEL" android:value="developer-default"/>
+        <meta-data android:name="JPUSH_APPKEY" android:value="57a7b46cc27d67dfec36d9dd"/>
+        <provider android:authorities="com.watch.life.jiguang.InitProvider" android:exported="false" android:name="cn.jpush.android.service.InitProvider" android:readPermission="com.watch.life.permission.JPUSH_MESSAGE" android:writePermission="com.watch.life.permission.JPUSH_MESSAGE"/>
+        <activity android:exported="false" android:name="com.google.android.play.core.common.PlayCoreDialogWrapperActivity" android:stateNotNeeded="true" android:theme="@style/Theme.PlayCore.Transparent"/>
+        <meta-data android:name="JCORE_VT" android:value="r506000"/>
+        <meta-data android:name="JCORE_MD5" android:value="1:50600:ebf15037:330:r:"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTask" android:name="com.thinkup.core.activity.TUGdprAuthActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.thinkup.core.common.inner.ui.TULandscapeActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.thinkup.core.common.inner.ui.TUPortraitActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.thinkup.core.common.inner.ui.TULandscapeTranslucentActivity" android:theme="@style/thinkup_myoffer_half_screen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.thinkup.core.common.inner.ui.TUPortraitTranslucentActivity" android:theme="@style/thinkup_myoffer_half_screen"/>
+        <activity android:configChanges="keyboard|keyboardHidden|orientation|screenSize" android:exported="false" android:launchMode="standard" android:name="com.thinkup.core.common.inner.ui.activity.TUMixSplashActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.thinkup.core.basead.ui.web.WebLandPageActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:name="sg.bigo.ads.ad.splash.AdSplashActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme"/>
+        <activity android:name="sg.bigo.ads.ad.splash.LandscapeAdSplashActivity" android:screenOrientation="landscape" android:theme="@android:style/Theme"/>
+        <activity android:name="sg.bigo.ads.controller.form.AdFormActivity" android:windowSoftInputMode="adjustPan"/>
+        <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.AdActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Holo.Light.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.PopupAdActivity" android:screenOrientation="portrait" android:theme="@style/TransparentDialog" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.LandingStyleableActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.Holo.Light.Dialog.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.LandscapeAdActivity" android:screenOrientation="landscape" android:theme="@android:style/Theme.Holo.Light.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.CompanionAdActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.Holo.Light.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="orientation|screenSize" android:name="sg.bigo.ads.api.LandscapeCompanionAdActivity" android:screenOrientation="landscape" android:theme="@android:style/Theme.Holo.Light.NoActionBar" android:windowSoftInputMode="stateAlwaysHidden"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="sg.bigo.ads.core.mraid.MraidVideoActivity" android:screenOrientation="portrait" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.amazon.aps.ads.activity.ApsInterstitialActivity" android:theme="@style/NoWindow"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:name="com.amazon.device.ads.DTBInterstitialActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.smartdigimkt.expressad.reward.player.ATRewardVideoActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.smartdigimkt.sdk.basead.ui.ATLandscapeActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.smartdigimkt.sdk.basead.ui.ATPortraitActivity" android:theme="@android:style/Theme.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.smartdigimkt.sdk.basead.ui.ATLandscapeTranslucentActivity" android:theme="@style/sdm_myoffer_half_screen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="standard" android:name="com.smartdigimkt.sdk.basead.ui.ATPortraitTranslucentActivity" android:theme="@style/sdm_myoffer_half_screen"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize" android:exported="false" android:launchMode="singleTop" android:name="com.smartdigimkt.sdk.basead.ui.web.WebLandPageActivity" android:theme="@android:style/Theme.Light.NoTitleBar" android:windowSoftInputMode="adjustResize"/>
+        <activity android:exported="false" android:name="com.smartdigimkt.sdk.basead.ui.RewardExitConfirmDialogActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale" android:exported="false" android:name="com.mbridge.msdk.config.activity.MBRewardVideoActivity" android:theme="@style/mbridge_transparent_activity_style"/>
+        <service android:exported="false" android:name="com.mbridge.msdk.config.activity.MBAdTaskWatchService" android:stopWithTask="false"/>
+        <activity android:configChanges="keyboard|orientation" android:exported="false" android:name="com.mbridge.msdk.activity.MBCommonActivity" android:theme="@style/mbridge_common_activity_style"/>
+        <activity android:name="com.mbridge.msdk.out.LoadingActivity"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:name="com.mbridge.msdk.reward.player.MBRewardVideoActivity" android:theme="@style/mbridge_transparent_activity_style"/>
+        <receiver android:exported="true" android:name="com.mbridge.msdk.foundation.same.broadcast.NetWorkChangeReceiver">
+            <intent-filter>
+                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
+            </intent-filter>
+        </receiver>
+        <meta-data android:name="com.android.stamp.source" android:value="https://play.google.com/store"/>
+        <meta-data android:name="com.android.stamp.type" android:value="STAMP_TYPE_DISTRIBUTION_APK"/>
+        <meta-data android:name="com.android.vending.derived.apk.id" android:value="3"/>
+    </application>
+</manifest>

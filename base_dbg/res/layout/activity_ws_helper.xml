@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/activity_ws_helper_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <TextView android:gravity="left" android:id="@id/tvMsg1" android:layout_width="match_parent" android:layout_height="wrap_content" />
+            <FrameLayout android:id="@id/flWsInaccurate" android:visibility="gone" android:layout_width="@dimen/sw_dp_343" android:layout_height="@dimen/sw_dp_318">
+                <ImageView android:id="@id/ivWsInaccurate" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/ic_ws_inaccurate_helper" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:gravity="center" android:layout_gravity="start" android:layout_width="@dimen/sw_dp_140" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_80" android:text="@string/key_9800" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_25" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:gravity="center" android:layout_gravity="start" android:layout_width="@dimen/sw_dp_140" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_168" android:text="@string/key_9802" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_25" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:gravity="center" android:layout_gravity="start" android:layout_width="@dimen/sw_dp_140" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_256" android:text="@string/key_9804" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_25" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:gravity="center" android:layout_gravity="end" android:layout_width="@dimen/sw_dp_140" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_80" android:text="@string/key_9801" android:maxLines="2" android:layout_marginEnd="@dimen/sw_dp_25" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:gravity="center" android:layout_gravity="end" android:layout_width="@dimen/sw_dp_140" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_168" android:text="@string/key_9803" android:maxLines="2" android:layout_marginEnd="@dimen/sw_dp_25" />
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:gravity="center" android:layout_gravity="end" android:layout_width="@dimen/sw_dp_140" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_256" android:text="@string/key_9805" android:maxLines="2" android:layout_marginEnd="@dimen/sw_dp_25" />
+            </FrameLayout>
+            <TextView android:gravity="left" android:id="@id/tvMsg2" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

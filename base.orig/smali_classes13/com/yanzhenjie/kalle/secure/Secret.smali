@@ -1,0 +1,37 @@
+.class public interface abstract Lcom/yanzhenjie/kalle/secure/Secret;
+.super Ljava/lang/Object;
+.source "Secret.java"
+
+
+# virtual methods
+.method public abstract decrypt(Ljava/lang/String;)Ljava/lang/String;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/GeneralSecurityException;
+        }
+    .end annotation
+.end method
+
+.method public abstract decrypt([B)[B
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/GeneralSecurityException;
+        }
+    .end annotation
+.end method
+
+.method public abstract encrypt(Ljava/lang/String;)Ljava/lang/String;
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/GeneralSecurityException;
+        }
+    .end annotation
+.end method
+
+.method public abstract encrypt([B)[B
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Ljava/security/GeneralSecurityException;
+        }
+    .end annotation
+.end method

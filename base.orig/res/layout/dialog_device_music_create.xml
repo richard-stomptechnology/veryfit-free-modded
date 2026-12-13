@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center|bottom" android:orientation="vertical" android:tag="layout/dialog_device_music_create_0" android:background="@drawable/shape_rectangle_line_gray_bg_white_20_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size17sp" android:textStyle="bold" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_2437" style="@style/text_normal_black" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_container_edit" android:background="@drawable/shape_rectangle_bg_f4f5f7_10_corner" android:visibility="visible" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_48" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15">
+        <EditText android:textSize="@dimen/size15sp" android:id="@id/et_name" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="@string/key_2440" android:singleLine="true" android:layout_weight="1.0" android:imeOptions="actionSearch" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+        <ImageView android:layout_gravity="end|center" android:id="@id/search_iv_delete" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/ic_login_delete" android:paddingStart="10.0dp" android:paddingEnd="10.0dp" style="@style/ImageButtonStyle" />
+    </LinearLayout>
+    <include android:id="@id/widget_comm_pro_bottom_bar" layout="@layout/widget_comm_pro_bottom_bar" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

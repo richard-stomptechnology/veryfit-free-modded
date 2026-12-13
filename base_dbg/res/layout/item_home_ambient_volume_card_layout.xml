@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/lay_item" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:id="@id/card_out" style="@style/style_home_card">
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/home_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/lay_out" style="@style/style_home_card_lay">
+                <LinearLayout style="@style/home_card_title_layout_style">
+                    <TextView android:id="@id/tv_title" android:text="@string/key_2213" style="@style/home_card_title_style" />
+                    <com.ido.life.customview.HomeIconAnimView android:id="@id/anim_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView android:id="@id/tv_date" android:layout_marginLeft="@dimen/sw_dp_12" android:layout_marginTop="@dimen/sw_dp_2" style="@style/home_card_date_style" />
+                <LinearLayout android:orientation="vertical" android:id="@id/lay_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                    <LinearLayout android:gravity="right|bottom" android:orientation="vertical" android:id="@id/lay_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                        <ImageView android:id="@id/img_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/main_volume" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+                    </LinearLayout>
+                    <com.ido.life.customview.AmbientVolumeProgressView android:id="@id/ambient_volume" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginRight="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_16" app:ambient_volume_color="@color/color_F2F2F6" app:ambient_volume_label_array="@array/ambient_volume_label" app:ambient_volume_label_color="@color/color_D1D2D9" app:ambient_volume_label_size="@dimen/size9sp" app:ambient_volume_max="10" app:ambient_volume_normal_prominent_percent="0.75" app:ambient_volume_progress="0" app:ambient_volume_progress_color="@color/color_16CE90" app:ambient_volume_progress_label_distance="@dimen/sw_dp_12" app:ambient_volume_progress_radius="@dimen/sw_dp_3" app:ambient_volume_progress_space="@dimen/sw_dp_3" app:ambient_volume_prominent_progress="5" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/lay_bottom" android:paddingLeft="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.widget.textview.MediumTextView android:id="@id/tv_volume" style="@style/style_home_card_item_value" />
+                    <TextView android:id="@id/tv_volume_unit" android:text="@string/key_6705" style="@style/style_home_card_item_unit" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.ido.life.customview.cardview.CustomCardView>
+</LinearLayout>

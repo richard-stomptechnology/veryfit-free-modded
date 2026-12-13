@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_user_vip_flag" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:background="@mipmap/member_icon" android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_36" />
+    <TextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_F6C26D" android:ellipsize="end" android:id="@id/tv_vip" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/vip" android:maxLines="2" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8" />
+    <ImageView android:id="@id/image_vip_arrow" android:visibility="gone" android:layout_width="@dimen/sw_dp_14" android:layout_height="@dimen/sw_dp_14" android:src="@mipmap/btn_list_arrow" android:layout_marginStart="@dimen/sw_dp_2" app:tint="@color/color_F6C26D" />
+</LinearLayout>

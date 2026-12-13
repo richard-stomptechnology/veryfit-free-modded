@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout_unbind" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_90" android:src="@mipmap/icon_unbind_device" android:layout_centerHorizontal="true" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_btn_bottom" android:text="@string/key_85" android:layout_alignParentBottom="true" style="@style/comm_btn_style" />
+</RelativeLayout>

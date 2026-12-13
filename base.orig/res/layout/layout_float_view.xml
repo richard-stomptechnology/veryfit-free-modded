@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/ll_root" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/floating_ball" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/hengsheng_ai_service" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_close" />
+    <TextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_count" android:background="@drawable/circle_dot" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="-4.0dp" android:minWidth="@dimen/sw_dp_16" android:maxLines="1" android:includeFontPadding="false" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:backgroundTint="@color/color_FF183F" app:layout_constraintStart_toStartOf="@id/floating_ball" app:layout_constraintTop_toTopOf="@id/floating_ball" />
+    <ImageView android:id="@id/img_close" android:visibility="visible" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/float_close" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

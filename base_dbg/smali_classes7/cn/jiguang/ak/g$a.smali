@@ -1,0 +1,33 @@
+.class final Lcn/jiguang/ak/g$a;
+.super Ljava/lang/Object;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcn/jiguang/ak/g;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = "a"
+.end annotation
+
+
+# instance fields
+.field private final a:Lcn/jiguang/al/i;
+
+.field private final b:Lcn/jiguang/al/i;
+
+
+# direct methods
+.method public constructor <init>(Lcn/jiguang/al/i;Lcn/jiguang/al/i;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcn/jiguang/ak/g$a;->b:Lcn/jiguang/al/i;
+
+    iput-object p2, p0, Lcn/jiguang/ak/g$a;->a:Lcn/jiguang/al/i;
+
+    return-void
+.end method

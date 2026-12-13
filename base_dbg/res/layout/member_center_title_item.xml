@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/imageView" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" android:layout_marginTop="@dimen/sw_dp_16" android:scaleType="centerCrop" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/ivNew" android:visibility="gone" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_10" android:src="@mipmap/home_new_version_icon" app:layout_constraintEnd_toEndOf="@id/imageView" app:layout_constraintTop_toTopOf="parent" />
+    <TextView android:textSize="@dimen/size10sp" android:textColor="@color/color_C2C2BE" android:gravity="center" android:id="@id/textView" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_5" android:maxLines="2" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/imageView" />
+</androidx.constraintlayout.widget.ConstraintLayout>

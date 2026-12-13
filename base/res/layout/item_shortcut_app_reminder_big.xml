@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingLeft="@dimen/sw_dp_20" android:paddingRight="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/bg_shortcut_app_reminder_line" android:layout_width="@dimen/sw_dp_3" android:layout_height="match_parent" android:layout_marginRight="@dimen/sw_dp_20" />
+    <RelativeLayout android:paddingTop="@dimen/sw_dp_3" android:paddingBottom="@dimen/sw_dp_3" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.common.view.IdoCompatTextView android:textSize="30.0sp" android:textColor="#fff0f0f2" android:id="@id/tvReminder" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2642" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="15.0sp" android:textColor="#ff5b6067" android:id="@id/tv_reminder_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:layout_below="@id/tvReminder" />
+    </RelativeLayout>
+</LinearLayout>

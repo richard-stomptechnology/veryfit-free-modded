@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgConstraintLayout android:tag="layout/fragment_sleep_music_my_purchase_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/my_music_refreshLayout" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_below="@id/layout_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" app:srlAccentColor="@android:color/white" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="@string/key_756" app:srlTextRefreshing="@string/key_1485" app:srlTextRelease="@string/key_629" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/rl" android:visibility="gone" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" app:layout_constraintTop_toTopOf="parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/my_sleep_music_list" android:paddingBottom="@dimen/sw_dp_130" android:scrollbars="none" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12" android:overScrollMode="never" android:nestedScrollingEnabled="true" />
+            </RelativeLayout>
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/record_no_data_bg_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_80" android:src="@mipmap/record_no_data_bg" />
+            <com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeSecondTextView android:layout_gravity="center_horizontal" android:id="@id/record_no_data_bg_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3" android:text="@string/key_883" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center" android:id="@id/ll_dead_music" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_40" android:layout_marginTop="@dimen/sw_dp_100">
+                <com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_4F6EB9" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_dead_music" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_30" android:text="@string/key_9846" />
+                <ImageView android:id="@id/btn_list_arrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/btn_list_arrow" android:layout_marginStart="@dimen/sw_dp_8" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:id="@id/refresh_footer" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlTextNothing="" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view_mall" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgConstraintLayout>

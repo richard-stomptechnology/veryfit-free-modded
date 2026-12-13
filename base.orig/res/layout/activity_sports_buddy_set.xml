@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_sports_buddy_set_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_buddy_show_set" android:background="@drawable/bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_9661" app:title_size="@dimen/size15sp" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

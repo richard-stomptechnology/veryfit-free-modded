@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:id="@id/ll_image_parent" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/device_rl" android:layout_width="@dimen/sw_dp_246" android:layout_height="@dimen/sw_dp_246">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_device_img" android:layout_width="@dimen/sw_dp_246" android:layout_height="@dimen/sw_dp_246" android:scaleType="fitCenter" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_function" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_function_one" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_7" android:layout_marginEnd="@dimen/sw_dp_7">
+                <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_wallpaper_sport" />
+                <TextView android:textSize="@dimen/size9sp" android:ellipsize="end" android:id="@id/tv_sport" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2971" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_7" android:layout_marginEnd="@dimen/sw_dp_7">
+                <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_wallpaper_sport_record" />
+                <TextView android:textSize="@dimen/size9sp" android:ellipsize="end" android:id="@id/tv_sport_record" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_862" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_7" android:layout_marginEnd="@dimen/sw_dp_7">
+                <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_wallpaper_heart" />
+                <TextView android:textSize="@dimen/size9sp" android:ellipsize="end" android:id="@id/tv_heart" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_779" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_function_four" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_7" android:layout_marginEnd="@dimen/sw_dp_7">
+                <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_wallpaper_set" />
+                <TextView android:textSize="@dimen/size9sp" android:ellipsize="end" android:id="@id/tv_set" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_581" android:maxLines="2" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

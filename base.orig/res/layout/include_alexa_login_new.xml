@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/loginedLayout" android:tag="layout/include_alexa_login_new_0" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/languageLayout" android:background="@drawable/shape_spinner_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_20">
+        <com.ido.life.module.alexa.SpinnerTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/languageSpinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/sw_dp_200" android:minHeight="@dimen/sw_dp_44" android:drawablePadding="@dimen/sw_dp_5" android:paddingStart="@dimen/sw_dp_14" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/arrowImg" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/arrow_down" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/white" app:cardCornerRadius="@dimen/sw_dp_16" app:cardElevation="@dimen/sw_dp_0">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_daily_instruction" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_114" android:src="@mipmap/alexa_daily_instruction_bg" android:scaleType="fitXY" />
+                    <TextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_75" android:text="@string/daily_instruction" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+            <androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" app:cardBackgroundColor="@color/white" app:cardCornerRadius="@dimen/sw_dp_16" app:cardElevation="@dimen/sw_dp_0">
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_music_play" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_114" android:src="@mipmap/alexa_music_play_bg" android:scaleType="fitXY" />
+                    <TextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_75" android:text="@string/music_s_play" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:tag="layout/include_background_running_protection_layout_0" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_1452" style="@style/solution_title_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/tv_device_function_info_background" android:tag="layout/include_background_running_protection_layout_1" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/device_function_info_background" style="@style/solution_content_style" />
+    <ImageView android:id="@id/image_stage_info" android:tag="layout/include_background_running_protection_layout_2" android:background="@mipmap/device_stage_info_background" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/tv_background_info2" android:tag="layout/include_background_running_protection_layout_3" android:layout_marginTop="@dimen/sw_dp_16" style="@style/solution_content_style" />
+</merge>

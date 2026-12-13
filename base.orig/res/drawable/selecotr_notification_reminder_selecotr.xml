@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="true" android:drawable="@mipmap/icon_reminder_select" />
+    <item android:state_checked="false">
+        <shape>
+            <size android:height="@dimen/sw_dp_27" android:width="@dimen/sw_dp_27" />
+            <solid android:color="@color/translate" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <size android:height="@dimen/sw_dp_27" android:width="@dimen/sw_dp_27" />
+            <solid android:color="@color/translate" />
+        </shape>
+    </item>
+</selector>

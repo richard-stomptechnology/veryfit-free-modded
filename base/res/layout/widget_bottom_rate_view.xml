@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/widget_bottom_rate_view_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_131825" android:id="@id/option_top_text" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_988" style="@style/text_normal_black" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:gravity="left" android:id="@id/option_bottom_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_988" android:lineSpacingExtra="@dimen/sw_dp_4" android:textAllCaps="false" />
+    </LinearLayout>
+</RelativeLayout>

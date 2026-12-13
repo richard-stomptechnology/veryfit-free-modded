@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_auto_test_0" android:background="@color/com_color_white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/widget_title_bar_jump" layout="@layout/widget_title_bar_jump" />
+    <EditText android:id="@id/et_auto_test" android:background="@drawable/shape_rectangle_line_gray_bg_white_10_corner" android:layout_width="match_parent" android:layout_height="60.0dp" android:layout_marginLeft="@dimen/sw_dp_30" android:layout_marginTop="45.0dp" android:layout_marginRight="@dimen/sw_dp_30" android:hint="请输入设备命令" android:layout_centerHorizontal="true" />
+    <Button android:textSize="@dimen/sw_dp_16" android:layout_gravity="center_horizontal" android:id="@id/btn_auto_test" android:layout_width="200.0dp" android:layout_height="60.0dp" android:layout_marginTop="@dimen/sw_dp_40" android:text="发送" android:layout_centerHorizontal="true" />
+</LinearLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:tag="layout/dialog_sport_name_explain_0" android:background="@drawable/shape_rectangle_bg_white_20_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_choose_country_explain" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_25" android:text="@string/key_3033" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_24" android:layout_marginTop="@dimen/sw_dp_25" android:layout_marginRight="@dimen/sw_dp_24" android:layout_marginBottom="@dimen/sw_dp_20">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_131" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_3034" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_3035" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_3036" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_440" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_3037" />
+        </LinearLayout>
+    </ScrollView>
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

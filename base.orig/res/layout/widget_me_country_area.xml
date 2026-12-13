@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/container" android:tag="layout/widget_me_country_area_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:gravity="center_vertical" android:id="@id/tv_country_choose" android:background="@null" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/key_1751" android:layout_marginStart="@dimen/sw_dp_8" style="@style/comm_lable_style" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_address" android:background="@drawable/shape_rectangle_bg_white_10_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:minHeight="@dimen/sw_dp_47">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textColorHint="@color/color_131825" android:gravity="center_vertical" android:id="@id/me_name_et" android:background="@null" android:layout_width="0.0dp" android:layout_height="match_parent" android:hint="@string/key_1922" android:layout_weight="2.5" android:layout_marginStart="@dimen/sw_dp_16" style="@style/comm_lable_style" />
+        <ImageView android:id="@id/me_ib_delete_name" android:layout_width="@dimen/sw_dp_18" android:layout_height="match_parent" android:src="@mipmap/btn_register_more" android:layout_marginStart="@dimen/sw_dp_11" android:layout_marginEnd="@dimen/sw_dp_13" />
+    </LinearLayout>
+</LinearLayout>

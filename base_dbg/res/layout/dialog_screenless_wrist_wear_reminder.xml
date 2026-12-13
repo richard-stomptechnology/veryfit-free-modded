@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/dialog_screenless_wrist_wear_reminder_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:id="@id/cardRoot" android:paddingTop="@dimen/sw_dp_24" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_30" android:paddingEnd="@dimen/sw_dp_30">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:gravity="center" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_114758" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:gravity="center" android:id="@id/tvContent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_114759" />
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btnConfirm" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_4486" />
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/rowDontRemind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16">
+            <ImageView android:id="@id/ivCheckbox" android:layout_width="@dimen/sw_dp_12" android:layout_height="@dimen/sw_dp_12" android:scaleType="fitCenter" android:layout_marginEnd="@dimen/sw_dp_4" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size10sp" android:id="@id/tvDontRemind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4863" />
+        </LinearLayout>
+    </com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>
+</FrameLayout>

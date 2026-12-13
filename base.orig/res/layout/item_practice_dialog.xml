@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_horizontal" android:paddingLeft="@dimen/sw_dp_1" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/practice_top_ll" android:visibility="invisible" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_30" android:layout_marginBottom="@dimen/sw_dp_5" android:layout_above="@id/tv_pactice_progress">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_practice_bg" android:background="@mipmap/arrow_practice" android:visibility="visible" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_8" android:scaleType="fitXY" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size8sp" android:textStyle="bold" android:textColor="#1e1e23" android:id="@id/rtv_practice_title" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_5" android:text="维持" android:layout_above="@id/iv_practice_bg" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size8sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_pactice_progress" android:background="#00ff00" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_15" android:layout_alignParentBottom="true" />
+</RelativeLayout>

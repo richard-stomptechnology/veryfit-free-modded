@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.RadiusProgressBar android:id="@id/sleep_progress" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" app:radius_indicator_enable="false" app:radius_progress_height="@dimen/sw_dp_10" app:radius_progress_radius="@dimen/sw_dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

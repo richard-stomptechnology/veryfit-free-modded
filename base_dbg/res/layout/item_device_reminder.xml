@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.recyclerview.SwipeItemLayout android:orientation="vertical" android:id="@id/lay_member" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lay_device_member" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_16" android:clipChildren="true" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <CheckBox android:id="@id/check_reminder" android:background="@drawable/selector_check_box_normal" android:visibility="gone" android:clickable="true" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:button="@null" android:layout_marginStart="@dimen/sw_dp_8" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:ellipsize="end" android:id="@id/tv_remind_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:lines="1" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_remind_desc" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_repeat_parent" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_6" app:layout_constraintStart_toEndOf="@id/tv_time" app:layout_constraintTop_toBottomOf="@id/tv_remind_desc">
+            <View android:id="@id/view_line" android:layout_width="@dimen/sw_dp_1" android:layout_height="@dimen/sw_dp_11" />
+            <ImageView android:id="@id/image_repeat" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/icon_todo_repeat" android:layout_marginStart="@dimen/sw_dp_4" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:id="@id/tv_repeat_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_2" />
+        </LinearLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/flDelete" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/ivSlideDelete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_24" android:layout_marginRight="@dimen/sw_dp_16" android:src="@drawable/btn_world_time_delete" />
+    </FrameLayout>
+</com.ido.life.customview.recyclerview.SwipeItemLayout>

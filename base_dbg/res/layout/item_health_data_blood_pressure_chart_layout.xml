@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.RadiusProgressBar android:id="@id/blood_pressure_progress" android:layout_width="match_parent" android:layout_height="wrap_content" app:radius_indicator_enable="true" app:radius_indicator_height="@dimen/sw_dp_8" app:radius_indicator_icon="@mipmap/health_data_indicator_icon" app:radius_indicator_label_enable="false" app:radius_indicator_width="@dimen/sw_dp_9" app:radius_progress_height="@dimen/sw_dp_10" app:radius_progress_radius="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

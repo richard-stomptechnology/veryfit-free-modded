@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size32sp" android:textColor="@color/color_292C2F" android:id="@id/mtv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:text="--" />
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_A9ABAC" android:id="@id/mtv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5124" android:layout_alignBaseline="@id/mtv_value" android:layout_marginStart="@dimen/sw_dp_2" android:layout_toEndOf="@id/mtv_value" />
+    <ProgressBar android:id="@id/progress_bar" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_24" android:max="100" android:progressDrawable="@drawable/progress_bar_bg" android:layout_below="@id/mtv_value" style="?android:progressBarStyleHorizontal" />
+    <com.ido.common.widget.textview.RegularTextView android:textColor="@color/white" android:gravity="center_vertical" android:id="@id/rtv_date" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_24" android:layout_below="@id/mtv_value" android:layout_marginStart="@dimen/sw_dp_12" />
+</RelativeLayout>

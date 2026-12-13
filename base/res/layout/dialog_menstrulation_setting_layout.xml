@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_menstrulation_setting_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_dialog_mens" android:background="@drawable/menstrual_setting_top_bg" android:paddingTop="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24">
+        <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_4F6EB9" android:id="@id/tv_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_507" />
+        <Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A7B6DC" android:id="@id/tv_complete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_710" />
+    </LinearLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_2899" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:gravity="center_horizontal" android:id="@id/tv_title_desc" android:paddingTop="@dimen/sw_dp_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_2615" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_week" android:paddingTop="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_8" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_bottom" android:background="@drawable/menstrual_setting_bottom_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/recycler_calendar" android:layout_width="match_parent" android:layout_height="wrap_content" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:reverseLayout="false" />
+    </LinearLayout>
+</LinearLayout>

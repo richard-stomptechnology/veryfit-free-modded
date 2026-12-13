@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center|bottom" android:orientation="vertical" android:tag="layout/dialog_pick_0" android:background="@drawable/shape_rectangle_line_gray_bg_white_10_top_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_line" android:background="@drawable/shape_rectangle_bg_gray_10_corner" android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_6" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="middle" android:gravity="center" android:id="@id/rtv_title" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_19" android:singleLine="true" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+    <com.ido.common.widget.view.CustomPickerView android:id="@id/custom_picker" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_30" />
+    <include android:id="@id/widget_pick_title_bar" layout="@layout/widget_pick_title_bar" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

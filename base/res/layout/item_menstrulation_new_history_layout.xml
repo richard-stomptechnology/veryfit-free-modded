@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_year" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" />
+    <com.ido.common.view.textview.NumberTextMainView android:id="@id/tv_menstrulation_history_value_one" android:layout_marginTop="@dimen/sw_dp_12" style="@style/style_mensulation_history_value" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_mensulation_history_desc_one" style="@style/style_mensulation_history_desc" />
+    <com.ido.life.customview.MenstrulationProgressView android:id="@id/progress_menstrulation_one" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_12" android:layout_marginTop="@dimen/sw_dp_12" app:menstrulation_background_radius="@dimen/sw_dp_4" app:menstrulation_max_progress="32" app:menstrulation_progress="0" app:menstrulation_progress_color="@color/color_FE6F75" app:menstrulation_progress_radius="@dimen/sw_dp_3" app:menstrulation_progress_space="@dimen/sw_dp_2" />
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginTop="@dimen/sw_dp_16" />
+</LinearLayout>

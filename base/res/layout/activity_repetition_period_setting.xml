@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_repetition_period_setting_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_1" android:text="@string/key_365" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_2" android:text="@string/key_369" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_3" android:text="@string/key_363" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_4" android:text="@string/key_366" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_5" android:text="@string/key_367" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_6" android:text="@string/key_368" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+    <androidx.appcompat.widget.AppCompatCheckBox android:id="@id/rcb_week_7" android:text="@string/key_364" style="@style/style_check_box" />
+    <include layout="@layout/widget_divider" />
+</LinearLayout>

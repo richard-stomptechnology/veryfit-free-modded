@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/container" android:tag="layout/widget_sport_info_map_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:layout_gravity="center" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/text_normal_black" />
+    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size22sp" android:textColor="@color/color_131825" android:layout_gravity="center" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" style="@style/text_normal_black" />
+</LinearLayout>

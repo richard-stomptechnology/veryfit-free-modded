@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/bigImage" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_412" android:src="@mipmap/icon_feedback_default_img" android:scaleType="fitEnd" android:layout_centerHorizontal="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size20sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/titleTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_30" android:text="运动" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_6B6C76" android:id="@id/contentTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_20" android:text="在“运动”界面选择你要进行的运动类型，点击“GO”发起运动。运动结束后你还可以查看或分享运动记录。" android:layout_weight="1.0" android:lineSpacingExtra="@dimen/sw_dp_3" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+            <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_gravity="center_horizontal" android:id="@id/opBtn" android:background="@drawable/shape_rectangle_bg_f6f7fa_10_corner" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_0" android:layout_marginBottom="@dimen/sw_dp_30" android:minWidth="@dimen/sw_dp_216" style="@style/comm_btn_style" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

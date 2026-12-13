@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_sport_explain_locus_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/widget_title_bar" layout="@layout/widget_title_bar" />
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_36" android:layout_marginStart="@dimen/sw_dp_20">
+                <ImageView android:id="@id/image_trajectory_icon" android:layout_width="@dimen/sw_dp_36" android:layout_height="match_parent" android:src="@mipmap/ic_sport_explain_locus_small" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/com_color_black" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/key_1635" android:layout_marginStart="@dimen/sw_dp_15" />
+            </LinearLayout>
+            <ImageView android:id="@id/image_speed_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_36" android:src="@mipmap/ic_sport_explain_locus_color" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/com_color_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_36" android:text="@string/key_113599" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_parent_one" android:background="@drawable/shape_rectangle_bg_gray_8_corner" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sport_locus_out_run" android:drawableLeft="@drawable/shape_oval_gray_8" android:drawablePadding="@dimen/sw_dp_6" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="S＜3，3≤S＜5，5≤S＜6，6≤S＜7，7≤S＜8，8≤S＜9，9≤S＜10，10≤S" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_parent_two" android:background="@drawable/shape_rectangle_bg_gray_8_corner" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sport_locus_out_cycling" android:drawableLeft="@drawable/shape_oval_gray_8" android:drawablePadding="@dimen/sw_dp_6" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="S＜21，21≤S＜22，22≤S＜23，23≤S＜24，24≤S＜25，25≤S＜26，26≤S＜30，30≤S" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_parent_three" android:background="@drawable/shape_rectangle_bg_gray_8_corner" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/sport_locus_out_walking" android:drawableLeft="@drawable/shape_oval_gray_8" android:drawablePadding="@dimen/sw_dp_6" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="S＜3，3≤S＜4，4≤S＜5，5≤S＜6，6≤S＜7，7≤S＜7.5，7.5≤S＜8，8≤S" />
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_36" android:layout_marginTop="@dimen/sw_dp_33" android:layout_marginStart="@dimen/sw_dp_20">
+                <ImageView android:layout_width="@dimen/sw_dp_36" android:layout_height="match_parent" android:src="@mipmap/ic_sport_explain_locus_small_gray" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/com_color_black" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/key_113644" android:layout_marginStart="@dimen/sw_dp_15" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/com_color_black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_113645" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+        </LinearLayout>
+    </ScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

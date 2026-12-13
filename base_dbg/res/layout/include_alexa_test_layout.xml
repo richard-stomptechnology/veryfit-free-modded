@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:tag="layout/include_alexa_test_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/testLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_lostPackage" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <EditText android:textSize="@dimen/size16sp" android:textColor="@color/black" android:textColorHint="@color/black" android:id="@id/alexaProductIdEt" android:padding="@dimen/sw_dp_8" android:paddingLeft="@dimen/sw_dp_14" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_47" android:textCursorDrawable="@drawable/shape_rectangle_bg_black" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/mediaLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30">
+            <Button android:id="@id/playVoice" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_1415" android:layout_weight="1.0" android:textAllCaps="false" />
+            <Button android:id="@id/stopVoice" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_1416" android:layout_weight="1.0" android:textAllCaps="false" />
+            <Button android:id="@id/exportVoice" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="Voice_File" android:layout_weight="1.0" android:textAllCaps="false" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30">
+            <Button android:id="@id/rtv_record" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_1413" android:layout_weight="1.0" android:textAllCaps="false" />
+            <Button android:id="@id/rtv_endpoint" android:visibility="visible" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="亚洲" android:layout_weight="1.0" android:textAllCaps="false" />
+            <Button android:id="@id/btn_lostpackagerate" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="查看丢包率" android:layout_weight="1.0" android:textAllCaps="false" />
+            <Button android:id="@id/btn_clear" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="clear" android:layout_weight="1.0" android:textAllCaps="false" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

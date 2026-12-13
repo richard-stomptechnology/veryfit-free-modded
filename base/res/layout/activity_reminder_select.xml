@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.view.ThemeBgColorLoadingLayout android:id="@id/llContainer" android:tag="layout/activity_reminder_select_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.life.customview.ReminderSelectView android:id="@id/vReminder" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" />
+    </LinearLayout>
+</com.ido.life.module.view.ThemeBgColorLoadingLayout>

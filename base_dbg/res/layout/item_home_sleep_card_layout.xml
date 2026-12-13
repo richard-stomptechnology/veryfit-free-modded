@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/lay_item" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:id="@id/card_out" style="@style/style_home_card">
+        <LinearLayout android:orientation="horizontal" android:id="@id/sleep_ll" android:background="@drawable/home_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/lay_out" style="@style/style_home_card_lay">
+                <LinearLayout style="@style/home_card_title_layout_style">
+                    <TextView android:gravity="center_vertical" android:id="@id/tv_title" android:text="@string/key_862" style="@style/home_card_title_style" />
+                    <com.ido.life.customview.HomeIconAnimView android:id="@id/anim_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <TextView android:id="@id/tv_date" android:layout_marginTop="@dimen/sw_dp_2" android:layout_marginStart="@dimen/sw_dp_12" style="@style/home_card_date_style" />
+                <LinearLayout android:gravity="right|bottom" android:orientation="vertical" android:id="@id/lay_empty" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+                    <ImageView android:id="@id/img_empty" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/main_sleep_home" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:background="@drawable/mian_sleep_bg" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_60" android:layout_marginTop="@dimen/sw_dp_3" android:paddingStart="@dimen/sw_dp_5" android:paddingEnd="@dimen/sw_dp_5" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <com.ido.life.customview.RadiusProgressTextBar android:layout_gravity="center" android:id="@id/sleep_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:radius_indicator_label_enable="false" app:radius_progress_height="@dimen/sw_dp_9" app:radius_progress_radius="@dimen/sw_dp_8" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/lay_bottom" android:paddingTop="@dimen/sw_dp_5" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16">
+                    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size34sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_hour" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:ellipsize="end" android:id="@id/tv_hour_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_4" android:text="@string/health_heart_rate_unit" android:maxLines="2" />
+                    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size34sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_minute" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_4" />
+                    <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:ellipsize="end" android:id="@id/tv_minute_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_4" android:text="@string/health_heart_rate_unit" android:maxLines="2" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.ido.life.customview.cardview.CustomCardView>
+</LinearLayout>

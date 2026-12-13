@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size28sp" android:textStyle="bold" android:textColor="@color/color_131825" android:tag="layout/layout_alexa_how_to_use_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_2484" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+    <ImageView android:tag="layout/layout_alexa_how_to_use_1" android:src="@mipmap/alexa_help_guide_six" style="@style/alexa_image" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:tag="layout/layout_alexa_how_to_use_2" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4610" style="@style/alexa_title" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_how_to_use_3" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4611" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_how_to_use_4" android:text="@string/key_4612" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_how_to_use_5" android:text="@string/key_4613" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_how_to_use_6" android:text="@string/key_4614" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:tag="layout/layout_alexa_how_to_use_7" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_4615" style="@style/alexa_title" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_how_to_use_8" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4616" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:tag="layout/layout_alexa_how_to_use_9" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_4617" style="@style/alexa_title" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_how_to_use_10" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4618" style="@style/alexa_subtitle" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_4F6EB9" android:layout_gravity="center_horizontal" android:id="@id/rtv_six" android:tag="layout/layout_alexa_how_to_use_11" android:background="@drawable/bg_f1f2f6_corners_8dp" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_4619" android:paddingStart="@dimen/sw_dp_14" android:paddingEnd="@dimen/sw_dp_14" />
+</merge>

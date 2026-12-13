@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_game_manager_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_parent" android:visibility="gone" layout="@layout/layout_common_title" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_layout" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.github.lzyzsd.jsbridge.BridgeWebView android:id="@id/wv_h5" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <TextView android:id="@id/tv_bg" android:background="@color/color_131825" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="horizontal" android:id="@id/rv_qr_code_ll" android:padding="@dimen/sw_dp_20" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:gravity="end" android:id="@id/tv_qr_down" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_8" android:text="@string/sport_share_qr_text" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_qr_code" android:background="@mipmap/ic_qr_code" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" />
+    </LinearLayout>
+    <include android:id="@id/layout_health_manager_network_error" layout="@layout/layout_health_manager_network_error" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

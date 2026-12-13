@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:id="@id/cardView" android:tag="layout/dialog_rich_text_layout_0" android:layout_width="match_parent" android:layout_height="match_parent" app:cardCornerRadius="@dimen/sw_dp_30" app:cardElevation="0.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_rich_parent" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="end" android:id="@id/image_close" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_16" android:src="@mipmap/dialog_close_icon" android:layout_marginEnd="@dimen/sw_dp_16" />
+        <WebView android:id="@id/webView" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_8" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

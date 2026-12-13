@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:tag="layout/include_system_ble_set_layout_0" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4266" style="@style/solution_title_style" />
+    <ImageView android:layout_gravity="center" android:id="@id/image_system_ble_setting" android:tag="layout/include_system_ble_set_layout_1" android:background="@mipmap/system_ble_set_icon" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/tv_bluetooth_set_desc_one" android:tag="layout/include_system_ble_set_layout_2" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/system_bluetooth_authorization_one" style="@style/solution_content_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/tv_bluetooth_set_desc_two" android:tag="layout/include_system_ble_set_layout_3" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/system_bluetooth_authorization_two" style="@style/solution_content_style" />
+</merge>

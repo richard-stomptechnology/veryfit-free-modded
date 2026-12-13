@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/vs_home_guide" android:tag="layout/layout_device_guide_0" android:focusable="true" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ViewStub android:id="@id/vs_guide_one" android:visibility="gone" android:layout="@layout/layout_device_guide_one" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/vs_guide_two" android:visibility="gone" android:layout="@layout/layout_device_guide_two" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/vs_guide_three" android:visibility="gone" android:layout="@layout/layout_device_guide_three" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ViewStub android:id="@id/vs_guide_four" android:visibility="gone" android:layout="@layout/layout_device_guide_four" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:id="@id/image_guide_close" android:layout_width="@dimen/sw_dp_28" android:layout_height="@dimen/sw_dp_28" android:layout_marginTop="@dimen/sw_dp_47" android:src="@mipmap/icon_guide_close" android:layout_marginStart="@dimen/sw_dp_15" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

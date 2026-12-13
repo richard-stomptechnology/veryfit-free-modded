@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size28sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/login_and_settings" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+    <ImageView android:src="@mipmap/alexa_help_guide_seven" style="@style/alexa_image" />
+    <TextView android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/alexa_login_and_settings_title" style="@style/alexa_title" />
+    <com.ido.common.widget.textview.RegularTextView android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/alexa_subtitle_ten" style="@style/alexa_subtitle" />
+</merge>

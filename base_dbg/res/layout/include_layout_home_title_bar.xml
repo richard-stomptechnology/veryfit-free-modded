@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_title" android:tag="layout/include_layout_home_title_bar_0" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_56"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:id="@id/lay_refresh_state" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_marginLeft="@dimen/sw_dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="@id/img_left" app:layout_constraintRight_toLeftOf="@id/lay_more" app:layout_constraintTop_toTopOf="parent">
+        <com.ido.life.customview.HomeSyncProgressView android:id="@id/sync_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" app:home_progress_background_color="#33ffffff" app:home_progress_center_color="@android:color/transparent" app:home_progress_color="@color/white" app:home_progress_max="100" app:home_progress_width="@dimen/sw_dp_2" />
+        <ImageView android:id="@id/img_sync_state" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" />
+        <ImageView android:id="@id/img_connect_state" android:layout_width="@dimen/sw_dp_27" android:layout_height="@dimen/sw_dp_27" />
+        <TextView android:textSize="@dimen/size14sp" android:textColor="@color/white" android:id="@id/tv_progress_desc" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_6" android:maxLines="2" />
+    </LinearLayout>
+    <ImageView android:id="@id/img_left" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_36" android:layout_marginLeft="@dimen/sw_dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_more" android:layout_width="wrap_content" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/img_more" android:padding="@dimen/sw_dp_5" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/home_more" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

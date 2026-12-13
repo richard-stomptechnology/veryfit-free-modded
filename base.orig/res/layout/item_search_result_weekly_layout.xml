@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_week_report" android:paddingTop="@dimen/sw_dp_22" android:paddingBottom="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_101922" android:id="@id/tv_title_week_report" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_932" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:id="@id/tv_week_report_date_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:singleLine="true" />
+    </LinearLayout>
+    <ImageView android:id="@id/img_has_new_version" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/home_new_version_icon" />
+    <com.ido.life.module.view.imageview.ThemeColorMainImageView style="@style/home_health_data_arrow_style" />
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

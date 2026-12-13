@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="5.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/activity_horizontal_margin"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/country_divider" android:background="@color/com_color_gray_divider" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="5.0dp" />
+    <com.ido.common.view.IdoCompatTextView android:textColor="@color/com_color_black_text" android:id="@id/country_head_tv" android:layout_marginTop="20.0dp" style="@style/text_normal_black" />
+</LinearLayout>

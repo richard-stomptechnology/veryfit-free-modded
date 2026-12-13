@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/clParent" android:tag="layout/dialog_loading_main_text_view_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivLoading" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/icon_loading" android:scaleType="fitXY" android:layout_marginEnd="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.ido.common.widget.textview.MediumTextView android:textColor="@color/color_FA791F" android:ellipsize="middle" android:id="@id/mtvText" android:singleLine="true" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintHorizontal_chainStyle="packed" app:layout_constraintTop_toTopOf="parent" style="@style/comm_rtv_text_style" />
+</androidx.constraintlayout.widget.ConstraintLayout>

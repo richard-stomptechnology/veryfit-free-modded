@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_alarm_clock_setting_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_parent" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_remind_interval" app:has_bottom_divider="false" app:has_bottom_divider_two="true" app:has_left_icon="false" app:title="@string/key_555" style="@style/style_function_item.select" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_repeated_times" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_919" style="@style/style_function_item.select" />
+        <com.ido.life.customview.viewgroup.CustomLabelWithProgressView android:id="@id/itemRingtone" android:background="@drawable/bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" app:label="@string/key_114787" app:subDesc="@string/key_114788" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lay_item" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <ImageView android:id="@id/home_vip_type_iv" android:layout_width="@dimen/sw_dp_38" android:layout_height="@dimen/sw_dp_38" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.life.module.user.thematicpeel.view.textview.ThemeColorThirdOnLineTextView android:textSize="@dimen/size10sp" android:ellipsize="end" android:gravity="center" android:id="@id/home_vip_type_tv" android:layout_width="@dimen/sw_dp_61" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:maxLines="2" app:layout_constraintEnd_toEndOf="@id/home_vip_type_iv" app:layout_constraintStart_toStartOf="@id/home_vip_type_iv" app:layout_constraintTop_toBottomOf="@id/home_vip_type_iv" />
+    </LinearLayout>
+    <ImageView android:id="@id/iv_new_badge" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_badge_new" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

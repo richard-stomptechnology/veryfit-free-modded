@@ -1,0 +1,500 @@
+.class final Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "SportHistoryDetailNewActivity.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1;->shotComplet(Landroid/graphics/Bitmap;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/SuspendLambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        "Lkotlin/coroutines/Continuation<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation system Ldalvik/annotation/SourceDebugExtension;
+    value = "SMAP\nSportHistoryDetailNewActivity.kt\nKotlin\n*S Kotlin\n*F\n+ 1 SportHistoryDetailNewActivity.kt\ncom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2\n+ 2 View.kt\nandroidx/core/view/ViewKt\n*L\n1#1,2355:1\n347#2:2356\n347#2:2357\n*S KotlinDebug\n*F\n+ 1 SportHistoryDetailNewActivity.kt\ncom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2\n*L\n2168#1:2356\n2169#1:2357\n*E\n"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0000\n\u0002\u0010\u0002\n\u0002\u0018\u0002\u0010\u0000\u001a\u00020\u0001*\u00020\u0002H\n"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "Lkotlinx/coroutines/CoroutineScope;"
+    }
+    k = 0x3
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "com.ido.life.module.sport.history.detail.SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2"
+    f = "SportHistoryDetailNewActivity.kt"
+    i = {}
+    l = {
+        0x86d
+    }
+    m = "invokeSuspend"
+    n = {}
+    nl = {
+        0x870
+    }
+    s = {}
+    v = 0x2
+.end annotation
+
+
+# instance fields
+.field final synthetic $imgAbortVisibility:I
+
+.field final synthetic $isGpsPictureSuccess:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+.field final synthetic $name:Ljava/lang/String;
+
+.field label:I
+
+.field final synthetic this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+
+# direct methods
+.method constructor <init>(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;ILkotlin/jvm/internal/Ref$BooleanRef;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;",
+            "I",
+            "Lkotlin/jvm/internal/Ref$BooleanRef;",
+            "Ljava/lang/String;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput-object p1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    iput p2, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$imgAbortVisibility:I
+
+    iput-object p3, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$isGpsPictureSuccess:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    iput-object p4, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$name:Ljava/lang/String;
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p5}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lkotlin/coroutines/Continuation<",
+            "*>;)",
+            "Lkotlin/coroutines/Continuation<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;
+
+    iget-object v1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    iget v2, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$imgAbortVisibility:I
+
+    iget-object v3, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$isGpsPictureSuccess:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    iget-object v4, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$name:Ljava/lang/String;
+
+    move-object v0, p1
+
+    move-object v5, p2
+
+    invoke-direct/range {v0 .. v5}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;-><init>(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;ILkotlin/jvm/internal/Ref$BooleanRef;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+
+    check-cast p1, Lkotlin/coroutines/Continuation;
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lkotlinx/coroutines/CoroutineScope;
+
+    check-cast p2, Lkotlin/coroutines/Continuation;
+
+    invoke-virtual {p0, p1, p2}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1, p2}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;
+
+    sget-object p2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    invoke-virtual {p1, p2}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 9
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 2156
+    iget v1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->label:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 2157
+    move-object p1, p0
+
+    check-cast p1, Lkotlin/coroutines/Continuation;
+
+    iput v2, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->label:I
+
+    const-wide/16 v3, 0xbb8
+
+    invoke-static {v3, v4, p1}, Lkotlinx/coroutines/DelayKt;->delay(JLkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_2
+
+    return-object v0
+
+    .line 2161
+    :cond_2
+    :goto_0
+    iget-object p1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-static {p1}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->access$getMBinding(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;)Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;
+
+    move-result-object p1
+
+    const/4 v0, 0x0
+
+    if-eqz p1, :cond_3
+
+    iget-object p1, p1, Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;->rvMapOutRoot:Landroid/widget/RelativeLayout;
+
+    goto :goto_1
+
+    :cond_3
+    move-object p1, v0
+
+    :goto_1
+    move-object v4, p1
+
+    check-cast v4, Landroid/view/ViewGroup;
+
+    .line 2164
+    sget-object v7, Landroid/graphics/Bitmap$Config;->RGB_565:Landroid/graphics/Bitmap$Config;
+
+    .line 2165
+    new-array v8, v2, [Landroid/view/View;
+
+    iget-object p1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-static {p1}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->access$getMBinding(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;)Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;
+
+    move-result-object p1
+
+    if-eqz p1, :cond_4
+
+    iget-object p1, p1, Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;->llBottomOut:Landroid/widget/LinearLayout;
+
+    goto :goto_2
+
+    :cond_4
+    move-object p1, v0
+
+    :goto_2
+    const/4 v1, 0x0
+
+    aput-object p1, v8, v1
+
+    const/4 v3, 0x0
+
+    const/4 v5, 0x0
+
+    const/4 v6, 0x0
+
+    .line 2159
+    invoke-static/range {v3 .. v8}, Lcom/ido/common/utils/BitmapUtil;->getMapAndViewScreenShot2(Landroid/graphics/Bitmap;Landroid/view/ViewGroup;Landroid/view/View;ZLandroid/graphics/Bitmap$Config;[Landroid/view/View;)Landroid/graphics/Bitmap;
+
+    move-result-object p1
+
+    .line 2168
+    iget-object v3, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-static {v3}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->access$getMBinding(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;)Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;
+
+    move-result-object v3
+
+    if-eqz v3, :cond_6
+
+    iget-object v3, v3, Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;->llBottomOut:Landroid/widget/LinearLayout;
+
+    if-eqz v3, :cond_6
+
+    check-cast v3, Landroid/view/View;
+
+    .line 2356
+    invoke-virtual {v3}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v3
+
+    instance-of v4, v3, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    if-eqz v4, :cond_5
+
+    check-cast v3, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    goto :goto_3
+
+    :cond_5
+    move-object v3, v0
+
+    :goto_3
+    if-eqz v3, :cond_6
+
+    iget v3, v3, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    goto :goto_4
+
+    :cond_6
+    move v3, v1
+
+    .line 2168
+    :goto_4
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getWidth()I
+
+    move-result v4
+
+    .line 2169
+    invoke-virtual {p1}, Landroid/graphics/Bitmap;->getHeight()I
+
+    move-result v5
+
+    iget-object v6, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-static {v6}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->access$getMBinding(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;)Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;
+
+    move-result-object v6
+
+    if-eqz v6, :cond_8
+
+    iget-object v6, v6, Lcom/ido/life/databinding/ActivitySportHistoryDetailNewBinding;->llBottomOut:Landroid/widget/LinearLayout;
+
+    if-eqz v6, :cond_8
+
+    check-cast v6, Landroid/view/View;
+
+    .line 2357
+    invoke-virtual {v6}, Landroid/view/View;->getLayoutParams()Landroid/view/ViewGroup$LayoutParams;
+
+    move-result-object v6
+
+    instance-of v7, v6, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    if-eqz v7, :cond_7
+
+    move-object v0, v6
+
+    check-cast v0, Landroid/view/ViewGroup$MarginLayoutParams;
+
+    :cond_7
+    if-eqz v0, :cond_8
+
+    iget v0, v0, Landroid/view/ViewGroup$MarginLayoutParams;->topMargin:I
+
+    goto :goto_5
+
+    :cond_8
+    move v0, v1
+
+    :goto_5
+    sub-int/2addr v5, v0
+
+    .line 2169
+    invoke-static {v2, v5}, Ljava/lang/Math;->max(II)I
+
+    move-result v0
+
+    .line 2168
+    invoke-static {p1, v1, v3, v4, v0}, Landroid/graphics/Bitmap;->createBitmap(Landroid/graphics/Bitmap;IIII)Landroid/graphics/Bitmap;
+
+    move-result-object v0
+
+    .line 2171
+    iget-object v1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-static {v1}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->access$getMPresenter$p$s-910001922(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;)Lcom/ido/life/base/BasePresenter;
+
+    move-result-object v1
+
+    check-cast v1, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewPresenter;
+
+    invoke-virtual {v1}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewPresenter;->getMScreenLongPicturePath()Ljava/lang/String;
+
+    move-result-object v1
+
+    .line 2167
+    invoke-static {v0, v1}, Lcom/ido/common/utils/BitmapUtil;->saveBitmap(Landroid/graphics/Bitmap;Ljava/lang/String;)V
+
+    .line 2177
+    :try_start_0
+    iget-object v0, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-static {v0}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->access$getMPresenter$p$s-910001922(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;)Lcom/ido/life/base/BasePresenter;
+
+    move-result-object v0
+
+    check-cast v0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewPresenter;
+
+    invoke-virtual {v0}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewPresenter;->getMScreenCustomShareTrackPath()Ljava/lang/String;
+
+    move-result-object v0
+
+    .line 2175
+    invoke-static {p1, v0}, Lcom/ido/common/utils/BitmapUtil;->saveBitmap(Landroid/graphics/Bitmap;Ljava/lang/String;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    .line 2181
+    :catch_0
+    iget-object p1, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    invoke-virtual {p1}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;->getLifecycle()Landroidx/lifecycle/Lifecycle;
+
+    move-result-object p1
+
+    invoke-static {p1}, Landroidx/lifecycle/LifecycleKt;->getCoroutineScope(Landroidx/lifecycle/Lifecycle;)Landroidx/lifecycle/LifecycleCoroutineScope;
+
+    move-result-object p1
+
+    move-object v0, p1
+
+    check-cast v0, Lkotlinx/coroutines/CoroutineScope;
+
+    invoke-static {}, Lkotlinx/coroutines/Dispatchers;->getMain()Lkotlinx/coroutines/MainCoroutineDispatcher;
+
+    move-result-object p1
+
+    move-object v1, p1
+
+    check-cast v1, Lkotlin/coroutines/CoroutineContext;
+
+    new-instance p1, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2$2;
+
+    iget-object v3, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->this$0:Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;
+
+    iget v4, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$imgAbortVisibility:I
+
+    iget-object v5, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$isGpsPictureSuccess:Lkotlin/jvm/internal/Ref$BooleanRef;
+
+    iget-object v6, p0, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2;->$name:Ljava/lang/String;
+
+    const/4 v7, 0x0
+
+    move-object v2, p1
+
+    invoke-direct/range {v2 .. v7}, Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity$toShare$1$1$shotComplet$2$2;-><init>(Lcom/ido/life/module/sport/history/detail/SportHistoryDetailNewActivity;ILkotlin/jvm/internal/Ref$BooleanRef;Ljava/lang/String;Lkotlin/coroutines/Continuation;)V
+
+    move-object v3, p1
+
+    check-cast v3, Lkotlin/jvm/functions/Function2;
+
+    const/4 v4, 0x2
+
+    const/4 v5, 0x0
+
+    const/4 v2, 0x0
+
+    invoke-static/range {v0 .. v5}, Lkotlinx/coroutines/BuildersKt;->launch$default(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/CoroutineContext;Lkotlinx/coroutines/CoroutineStart;Lkotlin/jvm/functions/Function2;ILjava/lang/Object;)Lkotlinx/coroutines/Job;
+
+    .line 2213
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method

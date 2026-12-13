@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_dial_market" android:tag="layout/item_dial_market_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_dial_market" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_120" app:title_size="@dimen/size15sp" app:value="@string/key_212" app:value_size="@dimen/size12sp" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_dial" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-10.0dp" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_15">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_dial_1" android:padding="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginTop="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_1" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/dial_1_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_one" android:visibility="gone" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_6" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_dial_2" android:padding="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginTop="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_2" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/dial_2_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_two" android:visibility="gone" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_6" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_dial_3" android:padding="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginTop="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_3" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/dial_3_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_three" android:visibility="gone" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_6" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_dial_four" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_dial_4" android:padding="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginTop="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_4" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/dial_4_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_four" android:visibility="gone" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_6" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+</LinearLayout>

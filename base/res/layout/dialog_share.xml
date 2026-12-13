@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/dialog_share_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/bg_ll" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="@dimen/sw_dp_320" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_30" android:text="@string/key_10166" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" />
+        <ProgressBar android:id="@id/progress_bar_number" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_12" android:layout_marginTop="@dimen/sw_dp_16" android:max="100" android:progress="0" android:progressDrawable="@drawable/seek_bar_feed_back" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_52" android:layout_marginEnd="@dimen/sw_dp_52" android:splitTrack="false" style="?android:progressBarStyleHorizontal" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_17" android:text="@string/key_9812" />
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_4F6EB9" android:id="@id/tv_svb" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_10170" />
+    </com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:tag="layout/dialog_date_0" android:background="@drawable/shape_rectangle_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/shape_rectangle_bg_gray_10_corner" android:visibility="gone" android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_6" />
+    <include android:id="@id/layTitle" layout="@layout/layout_picker_title" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/lay_wheel" android:paddingLeft="@dimen/sw_dp_20" android:paddingTop="@dimen/sw_dp_20" android:paddingRight="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10">
+        <com.watch.life.wheelview.view.WheelView android:id="@id/wheel_year" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PickerTextStyle" />
+        <com.watch.life.wheelview.view.WheelView android:id="@id/wheel_month" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PickerTextStyle" />
+        <com.watch.life.wheelview.view.WheelView android:id="@id/wheel_day" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" style="@style/PickerTextStyle" />
+    </LinearLayout>
+    <TextView android:textSize="@dimen/size12sp" android:textColor="@color/com_color_text_A9" android:id="@id/tv_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_20" android:layout_marginRight="@dimen/sw_dp_20" />
+    <include android:id="@id/widget_pick_title_bar" layout="@layout/widget_pick_title_bar" />
+</LinearLayout>

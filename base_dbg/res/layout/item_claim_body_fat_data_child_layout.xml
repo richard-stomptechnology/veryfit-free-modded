@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/lay_child" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingEnd="@dimen/sw_dp_16">
+        <ImageView android:id="@id/img_checked_state" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" />
+        <ImageView android:id="@id/img_device" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_12" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:id="@id/tv_value_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:id="@id/tv_value_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_20" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:gravity="right" android:id="@id/tv_time" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_4" />
+        <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right" />
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line" android:layout_marginStart="@dimen/sw_dp_28" style="@style/user_center_divider_theme" />
+</LinearLayout>

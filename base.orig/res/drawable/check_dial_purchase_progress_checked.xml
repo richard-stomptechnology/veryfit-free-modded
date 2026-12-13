@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/sw_dp_20" android:width="@dimen/sw_dp_20">
+        <bitmap android:gravity="fill" android:src="@mipmap/icon_dial_purchase_complete" />
+    </item>
+</layer-list>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background" android:layout_width="wrap_content">
+        <shape>
+            <corners android:radius="@dimen/sw_dp_6" />
+            <solid android:color="@color/color_EDEDEF" />
+        </shape>
+    </item>
+    <item android:id="@android:id/secondaryProgress">
+        <clip>
+            <shape>
+                <corners android:radius="@dimen/sw_dp_6" />
+                <gradient android:startColor="#ffc274" android:endColor="@color/color_FF4A00" android:angle="90.0" android:centerY="0.45" />
+            </shape>
+        </clip>
+    </item>
+    <item android:id="@android:id/progress">
+        <scale android:drawable="@drawable/progressbar_progress_ff4a00" android:scaleWidth="100%" />
+    </item>
+</layer-list>

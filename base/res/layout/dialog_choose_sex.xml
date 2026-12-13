@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:tag="layout/dialog_choose_sex_0" android:background="@drawable/shape_rectangle_line_gray_bg_white_10_top_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <View android:background="@drawable/shape_rectangle_bg_gray_10_corner" android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_6" />
+    <com.watch.life.wheelview.view.WheelView android:id="@id/wheel_sex" android:layout_width="match_parent" android:layout_height="wrap_content" app:wheelview_lineSpacingMultiplier="3.0" app:wheelview_textColorCenter="@color/color_131825" app:wheelview_textColorOut="@color/color_CCCDD1" app:wheelview_textSize="@dimen/size20sp" />
+</LinearLayout>

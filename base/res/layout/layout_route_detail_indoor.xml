@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_sport_detail_indoor" android:tag="layout/layout_route_detail_indoor_0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/sportNameTitleLayout" layout="@layout/layout_route_detail_header" />
+    <include android:id="@id/layout_exercise_detail_header_info" layout="@layout/layout_exercise_detail_header_info" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:right="@dimen/sw_dp_26">
+        <bitmap android:gravity="right|top" android:src="@drawable/icon_map_triangle" />
+    </item>
+    <item android:gravity="bottom" android:top="@dimen/sw_dp_8">
+        <shape android:shape="rectangle">
+            <solid android:color="#424650" />
+            <corners android:radius="8.0dp" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:tag="layout/activity_quick_app_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_parent">
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:paddingBottom="@dimen/sw_dp_5" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_10" android:layout_weight="1.0" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_545657" android:gravity="center" android:id="@id/rtv_quick_app_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_20" android:text="@string/key_71" />
+    </LinearLayout>
+    <include android:id="@id/layout_load_failed" layout="@layout/layout_load_failed" />
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

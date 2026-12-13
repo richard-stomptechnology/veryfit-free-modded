@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_upgrade_status" android:tag="layout/include_layout_upgrade_status_new_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_28"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_phone" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_48" android:src="@mipmap/icon_phone_checked" android:scaleType="fitXY" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+    <com.ido.life.customview.DotView android:id="@id/dot_view_right" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_16" app:checked_color="@color/color_C0C1C6" app:checked_scale_size="1.4" app:default_color="@color/color_EAEBED" app:dot_margin="@dimen/sw_dp_4" />
+    <ImageView android:id="@id/iv_status_right" android:visibility="gone" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_27" android:src="@mipmap/icon_upgrade_success" android:scaleType="fitCenter" />
+    <ImageView android:id="@id/iv_watch" android:layout_width="@dimen/sw_dp_45" android:layout_height="@dimen/sw_dp_45" android:src="@mipmap/icon_watch_checked" android:scaleType="fitStart" android:layout_marginStart="@dimen/sw_dp_16" />
+</LinearLayout>

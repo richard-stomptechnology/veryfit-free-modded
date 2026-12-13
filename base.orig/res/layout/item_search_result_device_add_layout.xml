@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_add" android:background="@drawable/bg_color_131825_corners_12dp" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_688" android:layout_marginStart="@dimen/sw_dp_83" android:layout_marginEnd="@dimen/sw_dp_83"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

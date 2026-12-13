@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:tag="layout/weight_scale_all_day_button_layout_0" android:background="@color/splash_bg_color" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_72"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="140.0dp" android:layout_height="@dimen/sw_dp_46">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_seclet" />
+        <com.ido.common.view.IdoCompatTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2452" android:layout_marginStart="@dimen/sw_dp_8" />
+    </LinearLayout>
+</LinearLayout>

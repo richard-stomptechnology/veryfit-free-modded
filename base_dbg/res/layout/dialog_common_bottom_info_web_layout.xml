@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_common_bottom_info_web_layout_0" android:background="@drawable/shape_rectangle_white_30_corner" android:paddingTop="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/img_close" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/sleep_dialog_close" app:layout_constraintBottom_toBottomOf="@id/tv_title" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="@id/tv_title" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <WebView android:id="@id/web_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" />
+</LinearLayout>

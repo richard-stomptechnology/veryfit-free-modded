@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:layout_gravity="center" android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_25_corner" android:padding="@dimen/sw_dp_24" android:paddingLeft="@dimen/sw_dp_24" android:paddingRight="@dimen/sw_dp_24" android:paddingBottom="@dimen/sw_dp_40" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_2F2F36" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_257" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_2495" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18">
+        <ImageView android:id="@id/img_litter" android:background="@drawable/fitness_summary_withstroke_circle" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_ABACB8" android:id="@id/tv_title_litter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_18" android:text="@string/key_1887" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_7D8188" android:id="@id/tv_value_litter" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:id="@id/img_less" android:background="@drawable/fitness_summary_circle" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:backgroundTint="@color/color_FFE451" />
+        <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_CAB542" android:id="@id/tv_title_less" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_18" android:text="@string/key_1888" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_7D8188" android:id="@id/tv_value_less" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:id="@id/img_medium" android:background="@drawable/fitness_summary_circle" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:backgroundTint="@color/color_FFAE6A" />
+        <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_FFAE6A" android:id="@id/tv_title_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_18" android:text="@string/key_11" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_7D8188" android:id="@id/tv_value_medium" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:id="@id/img_much" android:background="@drawable/fitness_summary_circle" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:backgroundTint="@color/color_FF7550" />
+        <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_FF7550" android:id="@id/tv_title_much" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_18" android:text="@string/key_1890" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_7D8188" android:id="@id/tv_value_much" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:id="@id/img_more" android:background="@drawable/fitness_summary_circle" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:backgroundTint="@color/color_FF3519" />
+        <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_FF3519" android:id="@id/tv_title_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_18" android:text="@string/key_1891" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_7D8188" android:id="@id/tv_value_more" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <ImageView android:id="@id/img_so_much" android:background="@drawable/fitness_summary_withstroke_circle" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_ABACB8" android:id="@id/tv_title_so_much" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_18" android:text="@string/key_1892" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_7D8188" android:id="@id/tv_value_so_much" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

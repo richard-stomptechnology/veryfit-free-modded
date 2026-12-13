@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_sport_suggest" android:tag="layout/layout_sport_suggest_item_0" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_44" android:layout_alignParentBottom="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_454D5A" android:id="@id/tv_data_doubt" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/key_3751" style="@style/text_normal_black" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_4F6EB9" android:id="@id/tv_data_feedback" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="@string/key_668" style="@style/text_normal_black" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

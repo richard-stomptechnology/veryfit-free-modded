@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_sync_pro_data" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_8" android:onClick="onClick" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/option_start_text" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_2992" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_16" style="@style/Title" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" android:src="@mipmap/ic_sync_pro_data" />
+        <ImageView android:id="@id/img_new_pro_data" android:background="@drawable/circle_dot" android:visibility="gone" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_8" android:backgroundTint="@color/color_FF183F" />
+        <com.ido.life.module.view.imageview.ThemeColorMainImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_16" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

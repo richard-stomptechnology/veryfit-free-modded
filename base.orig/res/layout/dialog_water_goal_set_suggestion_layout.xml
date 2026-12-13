@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:tag="layout/dialog_water_goal_set_suggestion_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:weightSum="4.0" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/image_sedentariness_icon" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/icon_sedentariness" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:text="@string/key_1827" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:id="@id/tv_sedentariness_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/image_light_activity_icon" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/light_activity_icon" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:text="@string/key_10292" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:id="@id/tv_light_activity_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/image_moderate_activity_icon" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/moderate_activity_icon" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:text="@string/key_10293" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:id="@id/tv_moderate_activity_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:id="@id/image_regular_activity_icon" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/regular_activity_icon" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:text="@string/key_10294" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_C4C7CF" android:id="@id/tv_regular_activity_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" />
+        </LinearLayout>
+    </LinearLayout>
+</merge>

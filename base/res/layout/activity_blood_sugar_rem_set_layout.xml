@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_blood_sugar_rem_set_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:id="@id/ll1" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_fasting_blood_glucose_switch" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_10134" app:title_size="@dimen/size15sp" style="@style/style_function_item.v2" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_fasting_blood_glucose_remind" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_679" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:id="@id/ll2" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_breakfast_blood_glucose_switch" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_10135" app:title_size="@dimen/size15sp" style="@style/style_function_item.v2" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_breakfast_blood_glucose_remind" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_679" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:id="@id/ll3" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_lunch_blood_glucose_switch" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_10136" app:title_size="@dimen/size15sp" style="@style/style_function_item.v2" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_lunch_blood_glucose_remind" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_679" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:id="@id/ll4" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_dinner_blood_glucose_switch" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_10137" app:title_size="@dimen/size15sp" style="@style/style_function_item.v2" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_dinner_blood_glucose_remind" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_679" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

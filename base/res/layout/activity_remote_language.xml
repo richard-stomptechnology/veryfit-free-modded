@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:tag="layout/activity_remote_language_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_parent" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="@string/key_756" app:srlTextRefreshing="@string/key_1485" app:srlTextRelease="@string/key_629" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler_view" android:background="@drawable/bg_white_12_corner" android:padding="@dimen/sw_dp_10" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_failed" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/sw_dp_194" android:layout_height="@dimen/sw_dp_194" android:src="@mipmap/pic_no_data" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size17sp" android:textColor="@color/color_292C2F" android:layout_gravity="center_horizontal" android:id="@id/mtv_no_language" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_1264" />
+        <com.ido.common.widget.textview.MediumTextView android:id="@id/mtv_retry" android:layout_width="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:text="@string/key_926" android:paddingStart="@dimen/sw_dp_52" android:paddingEnd="@dimen/sw_dp_52" style="@style/comm_btn_style" />
+    </LinearLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.recyclerview.SwipeItemLayout android:orientation="horizontal" android:tag="layout/item_world_time_list_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_item_parent" android:paddingLeft="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivDelete" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_10" android:src="@drawable/selector_icon_world_time_delete" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tvCityName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_toRightOf="@id/ivDelete" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:id="@id/tvTimeDiff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_15" android:layout_toRightOf="@id/ivDelete" android:layout_below="@id/tvCityName" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="20.0sp" android:textColor="@color/black" android:id="@id/tvTime" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/ivOptIcon" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivOptIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/icon_world_time_right_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/flDelete" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/ivSlideDelete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_24" android:layout_marginRight="@dimen/sw_dp_16" android:src="@drawable/btn_world_time_delete" />
+        <View android:id="@id/vRefresh" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="@dimen/sw_dp_dot5" />
+    </FrameLayout>
+</com.ido.life.customview.recyclerview.SwipeItemLayout>

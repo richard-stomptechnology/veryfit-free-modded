@@ -1,0 +1,156 @@
+.class public abstract Lcom/ido/life/databinding/FragmentSportBgBinding;
+.super Landroidx/databinding/ViewDataBinding;
+.source "FragmentSportBgBinding.java"
+
+
+# instance fields
+.field public final activityCl:Landroidx/recyclerview/widget/RecyclerView;
+
+.field public final llActivityListParent:Landroid/widget/LinearLayout;
+
+.field public final llSportBgParent:Landroid/widget/LinearLayout;
+
+.field public final nsScroll:Landroidx/core/widget/NestedScrollView;
+
+.field public final refreshHeader:Lcom/ido/life/customview/recyclerview/CommRefreshHeader;
+
+.field public final refreshLayout:Lcom/ido/smartrefresh/layout/SmartRefreshLayout;
+
+.field public final sportPrepareOverlay:Lcom/ido/life/databinding/IncludeSportPrepareOverlayBinding;
+
+.field public final viewActivityTopLine:Landroid/view/View;
+
+
+# direct methods
+.method protected constructor <init>(Ljava/lang/Object;Landroid/view/View;ILandroidx/recyclerview/widget/RecyclerView;Landroid/widget/LinearLayout;Landroid/widget/LinearLayout;Landroidx/core/widget/NestedScrollView;Lcom/ido/life/customview/recyclerview/CommRefreshHeader;Lcom/ido/smartrefresh/layout/SmartRefreshLayout;Lcom/ido/life/databinding/IncludeSportPrepareOverlayBinding;Landroid/view/View;)V
+    .locals 0
+
+    .line 49
+    invoke-direct {p0, p1, p2, p3}, Landroidx/databinding/ViewDataBinding;-><init>(Ljava/lang/Object;Landroid/view/View;I)V
+
+    .line 50
+    iput-object p4, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->activityCl:Landroidx/recyclerview/widget/RecyclerView;
+
+    .line 51
+    iput-object p5, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->llActivityListParent:Landroid/widget/LinearLayout;
+
+    .line 52
+    iput-object p6, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->llSportBgParent:Landroid/widget/LinearLayout;
+
+    .line 53
+    iput-object p7, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->nsScroll:Landroidx/core/widget/NestedScrollView;
+
+    .line 54
+    iput-object p8, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->refreshHeader:Lcom/ido/life/customview/recyclerview/CommRefreshHeader;
+
+    .line 55
+    iput-object p9, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->refreshLayout:Lcom/ido/smartrefresh/layout/SmartRefreshLayout;
+
+    .line 56
+    iput-object p10, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->sportPrepareOverlay:Lcom/ido/life/databinding/IncludeSportPrepareOverlayBinding;
+
+    .line 57
+    iput-object p11, p0, Lcom/ido/life/databinding/FragmentSportBgBinding;->viewActivityTopLine:Landroid/view/View;
+
+    return-void
+.end method
+
+.method public static bind(Landroid/view/View;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+    .locals 1
+
+    .line 100
+    invoke-static {}, Landroidx/databinding/DataBindingUtil;->getDefaultComponent()Landroidx/databinding/DataBindingComponent;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Lcom/ido/life/databinding/FragmentSportBgBinding;->bind(Landroid/view/View;Ljava/lang/Object;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static bind(Landroid/view/View;Ljava/lang/Object;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const v0, 0x7f0d04f5
+
+    .line 112
+    invoke-static {p1, p0, v0}, Lcom/ido/life/databinding/FragmentSportBgBinding;->bind(Ljava/lang/Object;Landroid/view/View;I)Landroidx/databinding/ViewDataBinding;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/ido/life/databinding/FragmentSportBgBinding;
+
+    return-object p0
+.end method
+
+.method public static inflate(Landroid/view/LayoutInflater;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+    .locals 1
+
+    .line 82
+    invoke-static {}, Landroidx/databinding/DataBindingUtil;->getDefaultComponent()Landroidx/databinding/DataBindingComponent;
+
+    move-result-object v0
+
+    invoke-static {p0, v0}, Lcom/ido/life/databinding/FragmentSportBgBinding;->inflate(Landroid/view/LayoutInflater;Ljava/lang/Object;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;Z)Lcom/ido/life/databinding/FragmentSportBgBinding;
+    .locals 1
+
+    .line 63
+    invoke-static {}, Landroidx/databinding/DataBindingUtil;->getDefaultComponent()Landroidx/databinding/DataBindingComponent;
+
+    move-result-object v0
+
+    invoke-static {p0, p1, p2, v0}, Lcom/ido/life/databinding/FragmentSportBgBinding;->inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;ZLjava/lang/Object;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+
+    move-result-object p0
+
+    return-object p0
+.end method
+
+.method public static inflate(Landroid/view/LayoutInflater;Landroid/view/ViewGroup;ZLjava/lang/Object;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+    .locals 1
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const v0, 0x7f0d04f5
+
+    .line 77
+    invoke-static {p0, v0, p1, p2, p3}, Landroidx/databinding/ViewDataBinding;->inflateInternal(Landroid/view/LayoutInflater;ILandroid/view/ViewGroup;ZLjava/lang/Object;)Landroidx/databinding/ViewDataBinding;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/ido/life/databinding/FragmentSportBgBinding;
+
+    return-object p0
+.end method
+
+.method public static inflate(Landroid/view/LayoutInflater;Ljava/lang/Object;)Lcom/ido/life/databinding/FragmentSportBgBinding;
+    .locals 3
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    const/4 v0, 0x0
+
+    const/4 v1, 0x0
+
+    const v2, 0x7f0d04f5
+
+    .line 96
+    invoke-static {p0, v2, v0, v1, p1}, Landroidx/databinding/ViewDataBinding;->inflateInternal(Landroid/view/LayoutInflater;ILandroid/view/ViewGroup;ZLjava/lang/Object;)Landroidx/databinding/ViewDataBinding;
+
+    move-result-object p0
+
+    check-cast p0, Lcom/ido/life/databinding/FragmentSportBgBinding;
+
+    return-object p0
+.end method

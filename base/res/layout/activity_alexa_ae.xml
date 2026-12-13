@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:tag="layout/activity_alexa_ae_0" android:background="@drawable/shape_rectangle_white_30_corner" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/backImg" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/arrow_left" android:scaleType="centerCrop" android:paddingStart="@dimen/sw_dp_21" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_32" android:paddingRight="@dimen/sw_dp_32" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_80">
+            <ImageView android:layout_width="@dimen/sw_dp_88" android:layout_height="@dimen/sw_dp_88" android:src="@mipmap/alexa_help_logo" android:scaleType="centerCrop" />
+            <TextView android:textSize="@dimen/size24sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_3593" />
+            <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_545657" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_3594" android:lineSpacingExtra="@dimen/sw_dp_5" />
+            <View android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <com.ido.common.widget.textview.RegularTextView android:gravity="center" android:id="@id/rtv_btn" android:layout_width="wrap_content" android:layout_marginBottom="@dimen/sw_dp_16" android:text="@string/key_3595" style="@style/comm_btn_style" />
+            <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_50" android:text="@string/key_3596" android:lineSpacingExtra="@dimen/sw_dp_5" />
+        </LinearLayout>
+    </FrameLayout>
+</ScrollView>

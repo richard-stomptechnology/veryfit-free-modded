@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_dialog_parent" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_filters" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_26" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_32">
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:id="@id/btn_reset" android:layout_width="@dimen/sw_dp_88" android:layout_height="match_parent" android:text="@string/key_113901" android:maxLines="2" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_30" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center" android:id="@id/btn_confirm" android:layout_width="@dimen/sw_dp_88" android:layout_height="match_parent" android:text="@string/key_521" android:maxLines="2" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10" />
+    </LinearLayout>
+</LinearLayout>

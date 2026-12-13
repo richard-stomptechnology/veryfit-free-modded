@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/alexa_guide_layout" android:tag="layout/include_alexa_guide_layout_0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:src="@mipmap/ic_amzon_alexa" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/alexa_guide_viewpager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:id="@id/dots" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/image_guide_one" android:layout_width="@dimen/sw_dp_7" android:layout_height="@dimen/sw_dp_7" />
+        <ImageView android:id="@id/image_guide_two" android:layout_width="@dimen/sw_dp_7" android:layout_height="@dimen/sw_dp_7" android:layout_marginStart="@dimen/dp_10" />
+        <ImageView android:id="@id/image_guide_three" android:layout_width="@dimen/sw_dp_7" android:layout_height="@dimen/sw_dp_7" android:layout_marginStart="@dimen/dp_10" />
+        <ImageView android:id="@id/image_guide_four" android:layout_width="@dimen/sw_dp_7" android:layout_height="@dimen/sw_dp_7" android:layout_marginStart="@dimen/dp_10" />
+    </LinearLayout>
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:layout_gravity="center_horizontal" android:id="@id/rtv_login_with_amazon" android:layout_width="wrap_content" android:layout_marginBottom="@dimen/sw_dp_96" android:minWidth="@dimen/sw_dp_216" android:text="@string/key_759" style="@style/comm_btn_style" />
+</LinearLayout>

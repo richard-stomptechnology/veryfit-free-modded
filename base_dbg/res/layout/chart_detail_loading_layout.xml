@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/lay_data_loading" android:tag="layout/chart_detail_loading_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_data_loading" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/chart_detail_loading" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_data_loading" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1390" android:layout_marginStart="@dimen/sw_dp_10" />
+    </LinearLayout>
+</LinearLayout>

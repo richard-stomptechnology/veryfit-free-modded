@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgCardColorLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/llLayout" android:tag="layout/activity_ws_measure_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size26sp" android:id="@id/tvMeasureTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_9753" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:id="@id/tvMeasureTips" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_9751" />
+            <LinearLayout android:id="@id/ll_current_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_30" android:layout_centerInParent="true">
+                <com.ido.common.view.IdoCompatTextView android:textSize="40.0sp" android:textColor="@color/color_4070EC" android:id="@id/tvMeasureData" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:id="@id/tvWsDataUnit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="lb" />
+            </LinearLayout>
+            <ImageView android:id="@id/ivMeasuring" android:layout_width="@dimen/sw_dp_221" android:layout_height="@dimen/sw_dp_221" android:layout_marginTop="@dimen/sw_dp_20" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size15sp" android:id="@id/tvMeasureTips2" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_9752" />
+            <androidx.legacy.widget.Space android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btMeasureConfirm" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_70" android:text="@string/key_9760" />
+            <com.ido.common.view.button.ThemeColorBtnTimeTextView android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btMeasureRetry" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_10323" android:shadowColor="@color/translate" />
+            <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_67" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgCardColorLinearLayout>

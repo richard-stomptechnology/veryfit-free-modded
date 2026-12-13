@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/sw_dp_7" android:top="@dimen/sw_dp_7" android:right="@dimen/sw_dp_7" android:bottom="@dimen/sw_dp_7">
+        <shape android:shape="oval">
+            <solid android:color="#e2e3ea" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="oval">
+            <stroke android:width="@dimen/sw_dp_3" android:color="#e2e3ea" />
+        </shape>
+    </item>
+</layer-list>

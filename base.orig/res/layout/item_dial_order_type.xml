@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rtl_dial" android:padding="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/iv_dial" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+        <ProgressBar android:id="@id/dial_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:layout_centerInParent="true" android:alpha="0.7" />
+        <ImageView android:id="@id/iv_dial_failed" android:visibility="gone" android:layout_width="@dimen/sw_dp_40" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/refresh" android:layout_centerInParent="true" />
+    </RelativeLayout>
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_FF131825" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/rtv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:maxLines="1" android:layout_below="@id/iv_dial" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_FF131825" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/face_paymentPrice" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:maxLines="1" android:layout_below="@id/rtv_name" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_FF131825" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/face_order_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:layout_marginBottom="@dimen/sw_dp_5" android:maxLines="1" android:layout_below="@id/face_paymentPrice" />
+</LinearLayout>

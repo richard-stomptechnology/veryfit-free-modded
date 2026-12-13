@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.recyclerview.SwipeItemLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:layout_gravity="center_vertical" android:id="@id/item_alarm" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title_size="@dimen/size18sp" />
+    <FrameLayout android:id="@id/flDelete" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:gravity="center" android:layout_gravity="center" android:id="@id/ivSlideDelete" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginRight="@dimen/sw_dp_16" android:src="@drawable/btn_world_time_delete" />
+    </FrameLayout>
+</com.ido.life.customview.recyclerview.SwipeItemLayout>

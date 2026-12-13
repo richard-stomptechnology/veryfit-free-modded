@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_dial_market" android:tag="layout/fragment_top_dial_home_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_dial_market" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_120" app:title_size="@dimen/size15sp" app:value="@string/key_212" app:value_size="@dimen/size12sp" />
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recycler_dial" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="-10.0dp" android:overScrollMode="never" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_8" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+</LinearLayout>

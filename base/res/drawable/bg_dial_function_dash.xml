@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:left="@dimen/sw_dp_6" android:top="@dimen/sw_dp_6" android:right="@dimen/sw_dp_6" android:bottom="@dimen/sw_dp_6">
+        <shape>
+            <corners android:radius="@dimen/sw_dp_6" />
+            <solid android:color="#61ee8d" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <corners android:radius="@dimen/size13sp" />
+            <stroke android:width="1.0dp" android:color="@color/color_00DF46" android:dashWidth="@dimen/sw_dp_3" android:dashGap="@dimen/sw_dp_2" />
+        </shape>
+    </item>
+</layer-list>

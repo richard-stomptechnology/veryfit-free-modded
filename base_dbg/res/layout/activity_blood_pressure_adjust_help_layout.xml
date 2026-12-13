@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:tag="layout/activity_blood_pressure_adjust_help_layout_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.recyclerview.widget.RecyclerView android:id="@id/blood_pressure_help_rc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_70" android:layout_marginStart="@dimen/sw_dp_24" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_blood_adjust" android:background="@drawable/shape_rectangle_white_16_corner" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_30" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" app:layout_constraintBottom_toBottomOf="parent">
+        <TextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/start_adjust" android:background="@drawable/bg_black_12_conner" android:layout_width="0.0dp" android:layout_height="@dimen/sw_dp_46" android:text="@string/key_6469" android:layout_weight="1.0" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

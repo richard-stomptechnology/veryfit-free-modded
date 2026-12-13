@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:id="@id/sport_ll" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center_vertical" android:orientation="vertical" android:id="@id/sport_type_ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_3" android:paddingEnd="@dimen/sw_dp_3">
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/sport_type_img" android:layout_width="24.0dp" android:layout_height="24.0dp" />
+        <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_C4C7CF" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/sport_type_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:minLines="2" />
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_ABACB8" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/sport_type_speed" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:text="sdsd" android:maxLines="2" />
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_ABACB8" android:ellipsize="end" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/sport_type_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" android:text="sdsd" android:maxLines="2" />
+    </LinearLayout>
+</LinearLayout>

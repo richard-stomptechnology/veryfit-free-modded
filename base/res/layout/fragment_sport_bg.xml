@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_sport_bg_0" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_parent" app:srlAccentColor="@android:color/white" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="" app:srlTextRefreshing="" app:srlTextRelease="" />
+        <androidx.core.widget.NestedScrollView android:id="@id/ns_scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_sport_bg_parent" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+                <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_127" />
+                <include android:id="@id/sport_prepare_overlay" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_290" android:layout_marginHorizontal="@dimen/sw_dp_16" layout="@layout/include_sport_prepare_overlay" />
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_activity_list_parent" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_19">
+                    <View android:id="@id/view_activity_top_line" android:visibility="gone" android:layout_width="@dimen/sw_dp_73" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_4" />
+                    <androidx.recyclerview.widget.RecyclerView android:id="@id/activity_cl" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+</LinearLayout>

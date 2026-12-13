@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_2" android:layout_marginEnd="@dimen/sw_dp_2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/integral_sign_bg" android:background="@drawable/bg_f2f2f7_16_corner" android:layout_width="@dimen/sw_dp_40" android:layout_height="@dimen/sw_dp_60">
+        <ImageView android:id="@id/sign_in_state_bg" android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_36" android:src="@mipmap/icon_coin_my_light" android:paddingStart="@dimen/sw_dp_5" android:paddingEnd="@dimen/sw_dp_5" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.common.view.IdoCompatTextView android:textColor="@color/white" android:id="@id/integral_num_tv" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="@id/sign_in_state_bg" app:layout_constraintEnd_toEndOf="@id/sign_in_state_bg" app:layout_constraintStart_toStartOf="@id/sign_in_state_bg" app:layout_constraintTop_toTopOf="@id/sign_in_state_bg" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size10sp" android:id="@id/date" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/sign_in_state_bg" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

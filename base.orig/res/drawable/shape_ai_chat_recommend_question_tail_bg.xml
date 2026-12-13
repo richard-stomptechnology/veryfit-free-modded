@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:bottom="@dimen/sw_dp_6">
+        <shape android:shape="rectangle">
+            <corners android:radius="@dimen/sw_dp_20" />
+            <solid android:color="#ffffffff" />
+        </shape>
+    </item>
+    <item android:gravity="start|bottom" android:drawable="@drawable/shape_ai_chat_recommend_question_tail_triangle" android:left="@dimen/sw_dp_31" />
+</layer-list>

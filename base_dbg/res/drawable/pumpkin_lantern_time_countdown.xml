@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:shape="oval"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/sw_dp_44" android:width="@dimen/sw_dp_44" android:bottom="@dimen/sw_dp_6">
+        <shape android:dither="true" android:shape="oval">
+            <gradient android:startColor="#ffd20c" android:endColor="#c43000" android:angle="-90.0" android:type="linear" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/sw_dp_40" android:width="@dimen/sw_dp_40" android:bottom="@dimen/sw_dp_6">
+        <shape android:dither="true" android:shape="oval">
+            <solid android:color="#2a2720" />
+        </shape>
+    </item>
+    <item android:gravity="center|bottom" android:height="@dimen/sw_dp_24" android:width="@dimen/sw_dp_24">
+        <bitmap android:src="@mipmap/pumpkin_lantern" />
+    </item>
+</layer-list>

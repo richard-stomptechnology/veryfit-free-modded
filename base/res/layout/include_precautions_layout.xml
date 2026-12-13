@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:tag="layout/include_precautions_layout_0" android:layout_marginTop="@dimen/sw_dp_54" android:text="@string/key_4273" style="@style/solution_title_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:tag="layout/include_precautions_layout_1" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4274" style="@style/solution_content_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:tag="layout/include_precautions_layout_2" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_4305" style="@style/solution_content_style" />
+</merge>

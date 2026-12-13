@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/include_family_bind_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_16">
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size10sp" android:textColor="#82868f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2702" android:layout_marginStart="@dimen/sw_dp_13" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size10sp" android:textColor="#82868f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2703" android:layout_marginStart="@dimen/sw_dp_42" />
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:layout_marginEnd="@dimen/sw_dp_16">
+        <RelativeLayout android:id="@id/my_account_rl" android:layout_width="@dimen/sw_dp_37" android:layout_height="@dimen/sw_dp_37">
+            <ImageView android:id="@id/my_info_pic" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:layout_centerInParent="true" />
+            <ImageView android:id="@id/my_account_select_iv" android:background="@mipmap/icon_avatar_sec" android:visibility="gone" android:layout_width="@dimen/sw_dp_15" android:layout_height="@dimen/sw_dp_15" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <View android:layout_gravity="center" android:background="#ffcccdd1" android:layout_width="0.5dp" android:layout_height="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/family_recyclerViewID" android:layout_width="@dimen/sw_dp_0" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

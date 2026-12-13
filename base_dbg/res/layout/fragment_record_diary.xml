@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_record_diary_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.life.module.view.ThemeColorEditText android:textSize="@dimen/size15sp" android:textColor="@color/color_454D5A" android:textColorHint="@color/text_gray" android:gravity="start|top" android:id="@id/et_diary" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="@dimen/sw_dp_16" android:hint="@string/key_11193" android:textAlignment="textStart" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+</LinearLayout>

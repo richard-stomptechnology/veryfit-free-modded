@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_time_format_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <RadioGroup android:orientation="vertical" android:id="@id/radio_group" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_3" android:paddingEnd="@dimen/sw_dp_3">
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_follow_system" android:checked="true" android:text="@string/key_211" style="@style/comm_radio_button_style" />
+        <include layout="@layout/layout_divider" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_format_12" android:layout_marginTop="@dimen/sw_dp_15" android:text="@string/key_29" style="@style/comm_radio_button_style" />
+        <include layout="@layout/layout_divider" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_format_24" android:text="@string/key_38" style="@style/comm_radio_button_style" />
+        <include layout="@layout/layout_divider" />
+    </RadioGroup>
+</LinearLayout>

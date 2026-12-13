@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivAppIcon" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_12" android:layout_centerVertical="true" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="end" android:id="@id/tvAppName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_10" android:layout_marginRight="@dimen/sw_dp_10" android:maxLines="1" android:layout_toLeftOf="@id/tvStatus" android:layout_toRightOf="@id/ivAppIcon" android:layout_centerVertical="true" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tvStatus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toLeftOf="@id/ivArrow" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_4" />
+        <ImageView android:id="@id/ivArrow" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/sports_data_view_list_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/vDecoration" android:background="@color/color_F2F2F6" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginLeft="@dimen/sw_dp_16" />
+</LinearLayout>

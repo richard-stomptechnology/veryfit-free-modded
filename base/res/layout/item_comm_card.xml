@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@drawable/shape_rectangle_bg_white_12_corner" android:paddingLeft="@dimen/sw_dp_16" android:paddingTop="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_130" android:layout_marginLeft="@dimen/sw_dp_6" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginRight="@dimen/sw_dp_6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size18sp" android:textColor="@color/color_131415" android:id="@id/mtv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131415" android:id="@id/mtv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:layout_below="@id/mtv_title" android:alpha="0.6" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size36sp" android:textColor="@color/color_131415" android:id="@id/mtv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131415" android:id="@id/mtv_value_small" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.6" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131415" android:id="@id/mtv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.6" android:layout_marginStart="@dimen/size5dp" />
+    </LinearLayout>
+    <include android:id="@id/scale_view" android:layout_width="@dimen/sw_dp_80" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_below="@id/mtv_date" android:layout_alignParentEnd="true" layout="@layout/layout_pressure_scale_view" />
+</RelativeLayout>

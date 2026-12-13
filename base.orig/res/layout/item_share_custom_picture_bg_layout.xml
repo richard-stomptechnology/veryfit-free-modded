@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/lay_content" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10">
+        <com.ido.life.customview.CustomRoundAngleImageView android:id="@id/img_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <ImageView android:id="@id/img_selected" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_4" android:src="@mipmap/sport_share_custom_bg_selected" android:layout_marginEnd="@dimen/sw_dp_4" app:layout_constraintRight_toRightOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</LinearLayout>

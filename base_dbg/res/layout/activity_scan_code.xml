@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:tag="layout/activity_scan_code_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <SurfaceView android:id="@id/surfaceView" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <com.king.zxing.ViewfinderView android:id="@id/viewfinderView" android:layout_width="match_parent" android:layout_height="match_parent" app:labelText="@string/key_539" app:labelTextLocation="bottom" app:laserColor="@color/color_FA7923" />
+    <LinearLayout android:layout_gravity="start|top" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_44" android:layout_marginTop="@dimen/sw_dp_25">
+            <ImageButton android:id="@id/title_leftBtn" android:background="@null" android:padding="@dimen/sw_dp_5" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:layout_marginLeft="@dimen/sw_dp_16" android:src="@mipmap/icon_close_white" android:layout_centerVertical="true" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+                <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size18sp" android:textColor="@color/com_color_white" android:gravity="center" android:id="@id/tv_scan_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_541" />
+                <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:id="@id/tv_show_name" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1584" android:maxLines="1" />
+            </LinearLayout>
+        </RelativeLayout>
+        <LinearLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/tbScanTableParent" android:background="@drawable/bg_33ffffff_19_conner" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_38" android:layout_marginTop="@dimen/sw_dp_3" android:paddingHorizontal="@dimen/sw_dp_5">
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_131825" android:ellipsize="end" android:gravity="center" android:id="@id/tbBindDevice" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_28" android:text="@string/key_85" android:maxLines="1" android:paddingHorizontal="@dimen/sw_dp_20" />
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size13sp" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tbPayScan" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_28" android:text="@string/key_114190" android:maxLines="1" android:paddingHorizontal="@dimen/sw_dp_20" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/family_use_ll" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size16sp" android:textColor="@color/white" android:id="@id/family_useTv" android:background="@drawable/shape_rectangle_family_use" android:paddingLeft="@dimen/sw_dp_16" android:paddingTop="@dimen/sw_dp_6" android:paddingRight="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2704" android:drawablePadding="@dimen/sw_dp_5" android:drawableEnd="@mipmap/icon_arrow_white" />
+            <include android:id="@id/childLayout" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_32" layout="@layout/include_family_bind_layout" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_17">
+        <ImageView android:layout_gravity="center|bottom" android:id="@id/iv_torch" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/torchMarginTop" android:layout_marginBottom="@dimen/sw_dp_12" android:src="@mipmap/ic_search_light" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size14sp" android:textColor="@color/com_color_white" android:layout_gravity="center|bottom" android:id="@id/tv_light" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_17" android:text="@string/key_465" style="@style/text_small_gray" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="#878787" android:gravity="center" android:id="@id/tv_scan_not_find" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_745" />
+    </LinearLayout>
+</FrameLayout>

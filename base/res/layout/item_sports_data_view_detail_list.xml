@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivAddOrDelete" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/icon_world_time_delete" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tvMotionName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_16" android:text="距离" android:layout_toRightOf="@id/ivAddOrDelete" android:layout_centerVertical="true" />
+    <ImageView android:id="@id/ivOptIcon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/icon_drag" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

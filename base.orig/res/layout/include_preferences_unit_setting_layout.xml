@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/layout_unit" android:tag="layout/include_preferences_unit_setting_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.IdoCompatTextView android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_1768" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" style="@style/preferences_type_title_style" />
+    <com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <LinearLayout android:id="@id/layout_height" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_height_title" android:text="@string/key_590" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_height" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_height" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_weight" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_weight" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_weight_title" android:text="@string/key_680" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_weight" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_weight" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_heat" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_heat" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_heat_title" android:text="@string/key_1771" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_heat" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_heat" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_temp" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_temperature" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_temp_title" android:text="@string/key_1503" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_temperature" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_temp" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_pool_length" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_pool_length" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_pool_length_title" android:text="@string/key_844" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_pool_length" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_pool" android:layout_width="@dimen/sw_dp_10" android:layout_height="wrap_content" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_distance" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_distance" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_distance_title" android:text="@string/key_295" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_movement_distance" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_distance" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_riding" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_riding" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_riding_title" android:text="@string/key_1875" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_biking" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_riding" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_walk" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_walk_or_run" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_walk_or_run_title" android:text="@string/key_1906" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_running" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_walk" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_blood_sugar" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_blood_sugar" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_blood_sugar_title" android:text="@string/key_10189" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_blood_sugar_unit" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_blood_sugar" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_water_consumption" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_20" />
+        <LinearLayout android:id="@id/layout_drink_consumption" style="@style/preferences_item_layout_style">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_water_consumption_title" android:text="@string/key_113600" style="@style/preferences_item_title_style" />
+            <TextView android:id="@id/tv_water_consumption_unit" android:layout_marginEnd="@dimen/sw_dp_6" style="@style/preferences_unit_item_style" />
+            <ImageView android:id="@id/option_end_arrow_img_water_consumption" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+    </com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>
+</LinearLayout>

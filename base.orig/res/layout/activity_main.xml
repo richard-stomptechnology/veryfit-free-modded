@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:id="@id/layout_splash_root" android:tag="layout/activity_main_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:id="@id/lay_content" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:orientation="horizontal" android:id="@id/lay_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:scaleType="centerCrop" />
+        <RelativeLayout android:id="@id/lay_all_view" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include android:id="@id/include_main_bottom_tab" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true" layout="@layout/include_main_bottom_tab" />
+            <FrameLayout android:id="@id/fragment_container" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_above="@id/include_main_bottom_tab" />
+            <View android:background="@drawable/main_shadow_background" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_4" android:layout_above="@id/include_main_bottom_tab" />
+        </RelativeLayout>
+    </FrameLayout>
+    <ViewStub android:id="@id/view_stub_course" android:layout="@layout/layout_sport_course_guide" android:layout_width="match_parent" android:layout_height="match_parent" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/layout_disconnect" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_device_img" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_292C2F" android:id="@id/rtv_delete_device" android:padding="@dimen/sw_dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_546" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_FF4A00" android:id="@id/rtv_relink" android:padding="@dimen/sw_dp_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_928" android:layout_alignParentEnd="true" />
+</RelativeLayout>

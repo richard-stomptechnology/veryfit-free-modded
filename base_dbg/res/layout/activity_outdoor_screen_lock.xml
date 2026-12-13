@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_outdoor_screen_lock_0" android:background="@color/color_131825" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size26sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_sport_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_47" android:layout_marginStart="@dimen/sw_dp_16" />
+    <TextView android:textSize="100.0sp" android:textStyle="bold" android:textColor="@color/white" android:layout_gravity="center" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_100" android:text="0" />
+    <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:layout_gravity="center" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_80">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_item_one" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size22sp" android:textColor="@color/white" android:id="@id/tv_data_one" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_data_one_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_item_two" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size22sp" android:textColor="@color/white" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_date_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_605" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_item_three" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <TextView android:textSize="@dimen/size22sp" android:textColor="@color/white" android:id="@id/tv_heart" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_heart_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_779" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_50" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_unlock_arrow" />
+        <TextView android:textSize="@dimen/size16sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:text="@string/key_10103" />
+    </LinearLayout>
+</LinearLayout>

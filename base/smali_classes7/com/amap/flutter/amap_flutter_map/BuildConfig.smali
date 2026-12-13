@@ -1,0 +1,22 @@
+.class public final Lcom/amap/flutter/amap_flutter_map/BuildConfig;
+.super Ljava/lang/Object;
+.source "BuildConfig.java"
+
+
+# static fields
+.field public static final BUILD_TYPE:Ljava/lang/String; = "live"
+
+.field public static final DEBUG:Z = false
+
+.field public static final LIBRARY_PACKAGE_NAME:Ljava/lang/String; = "com.amap.flutter.amap_flutter_map"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    .line 6
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method

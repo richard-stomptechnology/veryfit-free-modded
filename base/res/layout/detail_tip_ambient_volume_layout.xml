@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.life.module.view.ThemeHealthDetailTipLinearLayout android:orientation="horizontal" android:id="@id/lay_tip_top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/lay_left" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_title_volume_area" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2241" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3">
+                    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size22sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_volume_area_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_volume_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_6705" android:layout_marginStart="@dimen/sw_dp_2" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/lay_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_title_volume_duration" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2259" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3">
+                    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size22sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_volume_duration_hour" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_volume_hour_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5148" android:layout_marginStart="@dimen/sw_dp_2" />
+                    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size22sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_volume_duration_min" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_2" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_volume_min_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5149" android:layout_marginStart="@dimen/sw_dp_2" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.ido.life.module.view.ThemeHealthDetailTipLinearLayout>
+        <include layout="@layout/common_chart_bottom" />
+    </LinearLayout>
+</FrameLayout>

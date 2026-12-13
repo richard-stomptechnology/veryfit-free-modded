@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:paddingStart="@dimen/sw_dp_1" android:paddingEnd="@dimen/sw_dp_1"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:id="@id/layout_dial_img" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <RelativeLayout android:id="@id/rtl_dial" android:padding="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/sw_dp_7">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+            <com.ido.life.customview.CircleImageView android:id="@id/iv_dial_circle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" app:border_color="@color/color_FF4A00" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial" android:padding="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:layout_centerInParent="true" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_10" android:src="@mipmap/icon_dial_time_small" android:scaleType="fitXY" android:layout_alignParentRight="true" />
+            <ProgressBar android:id="@id/dial_progress_bar" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:layout_centerInParent="true" android:alpha="0.7" />
+            <ImageView android:id="@id/iv_dial_failed" android:visibility="gone" android:layout_width="@dimen/sw_dp_40" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/refresh" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_FF131825" android:ellipsize="end" android:gravity="center" android:id="@id/dial_name_tv" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:singleLine="true" android:layout_below="@id/rtl_dial" android:layout_marginStart="@dimen/sw_dp_7" />
+    </RelativeLayout>
+    <View android:id="@id/view_new_version" android:background="@mipmap/icon_dial_new" android:visibility="gone" android:layout_width="@dimen/sw_dp_28" android:layout_height="@dimen/sw_dp_16" android:layout_alignParentEnd="true" />
+</RelativeLayout>

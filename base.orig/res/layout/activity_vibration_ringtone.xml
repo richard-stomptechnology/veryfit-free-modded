@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:id="@id/layout_root" android:tag="layout/activity_vibration_ringtone_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_below="@id/layout_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/lay_content" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_vibration" android:background="@drawable/bg_white_12_corner" android:visibility="visible" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="false" app:subtitle="@string/key_114786" app:title="@string/key_114785" style="@style/style_function_item.v2" />
+            <LinearLayout android:orientation="vertical" android:id="@id/llPressureModel" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.life.customview.viewgroup.CustomLabelWithProgressView android:id="@id/itemAlarm" android:background="@drawable/bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" app:label="@string/key_114787" app:subDesc="@string/key_114788" />
+                <com.ido.life.customview.viewgroup.CustomLabelWithProgressView android:id="@id/itemCall" android:background="@drawable/bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" app:custom_progressDrawable="@drawable/setting_call_progress_bg" app:label="@string/key_114789" app:subDesc="@string/key_114790" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

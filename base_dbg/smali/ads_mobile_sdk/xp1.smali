@@ -1,0 +1,253 @@
+.class public final Lads_mobile_sdk/xp1;
+.super Lads_mobile_sdk/th3;
+.source "SourceFile"
+
+
+# instance fields
+.field public final g:Lads_mobile_sdk/cc2;
+
+
+# direct methods
+.method public constructor <init>(Lads_mobile_sdk/wv0;Ljava/util/List;Ljava/util/UUID;Lads_mobile_sdk/mi3;IILads_mobile_sdk/th3;Z)V
+    .locals 24
+
+    .line 1
+    const-string v0, "cuiName"
+
+    move-object/from16 v9, p1
+
+    invoke-static {v9, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "tags"
+
+    move-object/from16 v10, p2
+
+    invoke-static {v10, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "rootTraceId"
+
+    move-object/from16 v11, p3
+
+    invoke-static {v11, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "traceMetaSet"
+
+    move-object/from16 v12, p4
+
+    invoke-static {v12, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 23
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v6
+
+    move-object/from16 v1, p0
+
+    move-object/from16 v2, p1
+
+    move-object/from16 v3, p4
+
+    move-object/from16 v4, p3
+
+    move-object/from16 v5, p7
+
+    move/from16 v8, p8
+
+    .line 24
+    invoke-direct/range {v1 .. v8}, Lads_mobile_sdk/th3;-><init>(Lads_mobile_sdk/wv0;Lads_mobile_sdk/mi3;Ljava/util/UUID;Lads_mobile_sdk/th3;JZ)V
+
+    .line 34
+    new-instance v0, Lads_mobile_sdk/cc2;
+
+    if-eqz p7, :cond_0
+
+    .line 40
+    invoke-virtual/range {p7 .. p7}, Lads_mobile_sdk/th3;->c()I
+
+    move-result v1
+
+    goto :goto_0
+
+    :cond_0
+    const/4 v1, -0x1
+
+    :goto_0
+    move v7, v1
+
+    .line 42
+    invoke-virtual/range {p0 .. p0}, Lads_mobile_sdk/th3;->f()J
+
+    move-result-wide v13
+
+    .line 43
+    invoke-virtual/range {p0 .. p0}, Lads_mobile_sdk/th3;->f()J
+
+    move-result-wide v1
+
+    sget-wide v3, Lads_mobile_sdk/fi;->a:J
+
+    sub-long v20, v1, v3
+
+    .line 45
+    sget-wide v1, Lads_mobile_sdk/fi;->b:J
+
+    const-wide/16 v3, 0x0
+
+    cmp-long v1, v1, v3
+
+    if-gez v1, :cond_1
+
+    const-wide/16 v1, -0x1
+
+    goto :goto_1
+
+    .line 48
+    :cond_1
+    invoke-virtual/range {p0 .. p0}, Lads_mobile_sdk/th3;->f()J
+
+    move-result-wide v1
+
+    sget-wide v3, Lads_mobile_sdk/fi;->b:J
+
+    sub-long/2addr v1, v3
+
+    :goto_1
+    move-wide/from16 v22, v1
+
+    const/16 v18, 0x0
+
+    const/16 v19, -0x800
+
+    const/16 v16, 0x0
+
+    const/16 v17, 0x0
+
+    move-object v1, v0
+
+    move/from16 v2, p6
+
+    move-object/from16 v3, p4
+
+    move-object/from16 v4, p1
+
+    move-object/from16 v5, p2
+
+    move-object/from16 v6, p3
+
+    move/from16 v8, p5
+
+    move-wide v9, v13
+
+    move-wide/from16 v11, v20
+
+    move-wide/from16 v13, v22
+
+    move/from16 v15, p8
+
+    .line 49
+    invoke-direct/range {v1 .. v19}, Lads_mobile_sdk/cc2;-><init>(ILads_mobile_sdk/mi3;Lads_mobile_sdk/wv0;Ljava/util/List;Ljava/util/UUID;IIJJJZLjava/lang/Boolean;Ljava/lang/Integer;Ljava/lang/Integer;I)V
+
+    move-object/from16 v1, p0
+
+    iput-object v0, v1, Lads_mobile_sdk/xp1;->g:Lads_mobile_sdk/cc2;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final a(Lads_mobile_sdk/wv0;Ljava/util/List;Z)Lads_mobile_sdk/th3;
+    .locals 10
+
+    .line 1
+    const-string v0, "cuiName"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string v0, "tags"
+
+    invoke-static {p2, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 57
+    new-instance v0, Lads_mobile_sdk/xp1;
+
+    .line 58
+    iget-object v1, p0, Lads_mobile_sdk/xp1;->g:Lads_mobile_sdk/cc2;
+
+    .line 59
+    iget-object v4, v1, Lads_mobile_sdk/cc2;->e:Ljava/util/UUID;
+
+    .line 60
+    iget-object v5, p0, Lads_mobile_sdk/th3;->a:Lads_mobile_sdk/mi3;
+
+    .line 61
+    iget v2, v1, Lads_mobile_sdk/cc2;->g:I
+
+    add-int/lit8 v6, v2, 0x1
+
+    .line 62
+    iget v1, v1, Lads_mobile_sdk/cc2;->a:I
+
+    add-int/lit8 v7, v1, 0x1
+
+    move-object v1, v0
+
+    move-object v2, p1
+
+    move-object v3, p2
+
+    move-object v8, p0
+
+    move v9, p3
+
+    .line 63
+    invoke-direct/range {v1 .. v9}, Lads_mobile_sdk/xp1;-><init>(Lads_mobile_sdk/wv0;Ljava/util/List;Ljava/util/UUID;Lads_mobile_sdk/mi3;IILads_mobile_sdk/th3;Z)V
+
+    return-object v0
+.end method
+
+.method public final e()Lads_mobile_sdk/cc2;
+    .locals 1
+
+    .line 27
+    iget-object v0, p0, Lads_mobile_sdk/xp1;->g:Lads_mobile_sdk/cc2;
+
+    return-object v0
+.end method
+
+.method public final h()V
+    .locals 6
+
+    .line 2
+    iget-object v0, p0, Lads_mobile_sdk/xp1;->g:Lads_mobile_sdk/cc2;
+
+    .line 3
+    sget-object v1, Lkotlin/time/Duration;->Companion:Lkotlin/time/Duration$Companion;
+
+    invoke-static {}, Ljava/lang/System;->currentTimeMillis()J
+
+    move-result-wide v1
+
+    sget-object v3, Lkotlin/time/DurationUnit;->MILLISECONDS:Lkotlin/time/DurationUnit;
+
+    invoke-static {v1, v2, v3}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
+
+    move-result-wide v1
+
+    .line 4
+    iget-wide v4, p0, Lads_mobile_sdk/th3;->c:J
+
+    .line 5
+    invoke-static {v4, v5, v3}, Lkotlin/time/DurationKt;->toDuration(JLkotlin/time/DurationUnit;)J
+
+    move-result-wide v3
+
+    invoke-static {v1, v2, v3, v4}, Lkotlin/time/Duration;->minus-LRDsOJo(JJ)J
+
+    move-result-wide v1
+
+    .line 6
+    iput-wide v1, v0, Lads_mobile_sdk/cc2;->p:J
+
+    return-void
+.end method

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_0" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_1" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_2" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_3" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_4" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_5" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_6" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_7" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_8" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_9" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_10" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_11" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_12" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_13" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_14" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_15" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_16" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_17" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_18" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_19" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_20" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_21" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_22" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_23" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_24" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_25" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_26" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_27" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_28" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_29" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_30" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_31" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_32" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_33" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_34" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_35" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_36" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_37" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_38" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_39" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_40" />
+    <item android:duration="48" android:drawable="@drawable/icon_click_care_41" />
+</animation-list>

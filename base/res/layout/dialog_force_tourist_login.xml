@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:tag="layout/dialog_force_tourist_login_0" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_32_corner" android:paddingTop="@dimen/sw_dp_28" android:paddingBottom="@dimen/sw_dp_28" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_115435" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:gravity="center" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_115656" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:gravity="center" android:id="@id/tv_warning" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_115657" />
+            <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_login_register" android:background="@drawable/selector_next_step_btn" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_48" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_167" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_other_login_way" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20">
+                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9278" />
+                <include android:id="@id/third_login_entry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" layout="@layout/layout_third_login_entry" />
+            </LinearLayout>
+        </com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>
+        <ImageView android:layout_gravity="end|top" android:id="@id/image_close" android:padding="@dimen/sw_dp_2" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:layout_marginTop="@dimen/sw_dp_12" android:src="@mipmap/dialog_close_icon" android:contentDescription="@null" android:layout_marginEnd="@dimen/sw_dp_12" />
+    </FrameLayout>
+</ScrollView>

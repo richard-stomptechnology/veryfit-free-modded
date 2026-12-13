@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_72"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:layout_gravity="center_vertical" android:id="@id/item_view_shortcut" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerInParent="true" app:drawable_right="@mipmap/icon_selected" app:has_bottom_divider="false" app:has_left_icon="false" app:title_size="@dimen/size17sp" />
+    <View android:background="@color/color_F2F2F6" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" />
+</RelativeLayout>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size24sp" android:textColor="@color/black" android:id="@id/mtv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/mtv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_3" />
+</LinearLayout>

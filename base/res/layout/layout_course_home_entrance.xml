@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/layout_course_home_entrance_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:weightSum="4.0" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_item_all_course" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <ImageView android:id="@id/image_all_course" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:src="@mipmap/icon_all_course_orange" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center_horizontal" android:id="@id/tv_all_course" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_113872" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_item_action" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_4">
+        <ImageView android:id="@id/image_action" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:src="@mipmap/icon_action_orange" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center_horizontal" android:id="@id/tv_action" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_113873" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_item_my_course" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_4">
+        <ImageView android:id="@id/image_my_course" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:src="@mipmap/icon_my_course_orange" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center_horizontal" android:id="@id/tv_my_course" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_113874" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_item_my_schedule" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_4">
+        <ImageView android:id="@id/image_my_schedule" android:layout_width="@dimen/sw_dp_44" android:layout_height="@dimen/sw_dp_44" android:src="@mipmap/icon_my_task_orange" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center_horizontal" android:id="@id/tv_my_schedule" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_113875" />
+    </LinearLayout>
+</LinearLayout>

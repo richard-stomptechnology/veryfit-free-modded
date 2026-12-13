@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorConstraintLayout android:orientation="vertical" android:tag="layout/fragment_wallpaper_primary_classification_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.recyclerview.widget.RecyclerView android:orientation="horizontal" android:id="@id/recycle_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" app:layout_constraintBottom_toTopOf="@id/fl_dial_first_manager" app:layout_constraintTop_toTopOf="parent" />
+    <FrameLayout android:id="@id/fl_dial_first_manager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_15" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/recycle_view" />
+</com.ido.common.view.layout.ThemeBgColorConstraintLayout>

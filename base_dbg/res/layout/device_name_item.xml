@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:background="@color/translate" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:id="@id/device_type_name" android:background="@drawable/bg_device_name_corners_10dp" android:paddingTop="@dimen/sw_dp_4" android:paddingBottom="@dimen/sw_dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

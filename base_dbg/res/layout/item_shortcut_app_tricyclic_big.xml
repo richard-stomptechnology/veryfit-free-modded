@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_shortcut_app_exercise_1" android:maxWidth="@dimen/sw_dp_50" android:maxHeight="@dimen/sw_dp_50" />
+        </LinearLayout>
+        <View android:layout_gravity="center_vertical" android:background="@color/white" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="@dimen/sw_dp_20" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_shortcut_app_kcal" android:maxWidth="@dimen/sw_dp_50" android:maxHeight="@dimen/sw_dp_50" />
+        </LinearLayout>
+        <View android:layout_gravity="center_vertical" android:background="@color/white" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="@dimen/sw_dp_20" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_shortcut_app_walking" android:maxWidth="@dimen/sw_dp_50" android:maxHeight="@dimen/sw_dp_50" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.life.customview.MultiplTextView android:textSize="20.0sp" android:textColor="#fff0f0f2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="60" app:removeDefaultPadding="true" />
+            <com.ido.life.customview.MultiplTextView android:textSize="12.0sp" android:textColor="#ff78787a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="Min" app:removeDefaultPadding="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.life.customview.MultiplTextView android:textSize="20.0sp" android:textColor="#fff0f0f2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="60" app:removeDefaultPadding="true" />
+            <com.ido.life.customview.MultiplTextView android:textSize="12.0sp" android:textColor="#ff78787a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="Kcal" app:removeDefaultPadding="true" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.life.customview.MultiplTextView android:textSize="20.0sp" android:textColor="#fff0f0f2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="60" app:removeDefaultPadding="true" />
+            <com.ido.life.customview.MultiplTextView android:textSize="12.0sp" android:textColor="#ff78787a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="Hrs" app:removeDefaultPadding="true" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

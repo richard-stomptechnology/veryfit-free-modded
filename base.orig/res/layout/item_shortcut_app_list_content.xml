@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/color_AAAFB9" android:id="@id/tvGroupTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_8" android:text="健康" />
+    <RelativeLayout android:id="@id/rlContent" android:background="@drawable/bg_shortcut_app_list_first" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivShortcutAppIcon" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:layout_margin="@dimen/sw_dp_15" android:src="@mipmap/icon_shortcut_app_tricyclic" android:layout_centerVertical="true" />
+        <TextView android:textSize="15.0sp" android:textColor="@color/color_F0F0F2" android:id="@id/tvShortcutAppName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="活动三环" android:layout_toRightOf="@id/ivShortcutAppIcon" android:layout_centerVertical="true" />
+        <View android:background="@color/color_323234" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginRight="@dimen/sw_dp_16" android:layout_toRightOf="@id/ivShortcutAppIcon" android:layout_below="@id/ivShortcutAppIcon" />
+        <ImageView android:id="@id/image_add" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/shortcut_select_icon" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_16" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

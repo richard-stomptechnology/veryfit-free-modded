@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_menstrual" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:is_title_bold="true" app:title="5/20-6/25" app:title_color="@color/black" app:title_size="@dimen/size17sp" />
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_menstrual_detail" android:paddingTop="@dimen/sw_dp_7" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_15">
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_598" />
+        <com.ido.life.customview.MenstrualCycleView android:id="@id/menstrual_cycle_view" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="6.0dp" />
+        <TableLayout android:gravity="center_vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:stretchColumns="2">
+            <TableRow android:gravity="center_vertical">
+                <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_288" android:drawablePadding="@dimen/sw_dp_10" android:drawableStart="@drawable/shape_dot_red_menstrual" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/mtv_menstrual_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_3" android:layout_marginStart="@dimen/sw_dp_20" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="end" android:layout_gravity="center_vertical" android:id="@id/mtv_menstrual_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow android:gravity="center_vertical" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_8">
+                <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_435" android:drawablePadding="@dimen/sw_dp_10" android:drawableStart="@drawable/shape_dot_blue_menstrual" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/mtv_ovulation_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_3" android:layout_marginStart="@dimen/sw_dp_20" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="end" android:layout_gravity="center_vertical" android:id="@id/mtv_ovulation_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+            <TableRow android:gravity="center_vertical">
+                <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_598" android:drawablePadding="@dimen/sw_dp_10" android:drawableStart="@drawable/shape_dot_pink_menstrual" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/mtv_menstrual_cycle_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_3" android:layout_marginStart="@dimen/sw_dp_20" />
+                <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="end" android:layout_gravity="center_vertical" android:id="@id/mtv_menstrual_cycle_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            </TableRow>
+        </TableLayout>
+        <View android:background="@color/color_F2F2F6" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" android:layout_marginTop="@dimen/sw_dp_20" />
+    </LinearLayout>
+</LinearLayout>

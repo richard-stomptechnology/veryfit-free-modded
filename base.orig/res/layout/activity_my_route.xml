@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_my_route_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <include android:id="@id/layout_route_title" layout="@layout/layout_route_title" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/title_bar">
+            <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_35" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            <com.ido.life.module.home.sleepmusic.viewpager.NonSwipeableViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_5" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/magic_indicator" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_delete_route" android:background="@drawable/selector_bg_fe0e2d_bt" android:visibility="gone" android:layout_marginBottom="@dimen/sw_dp_33" android:text="@string/key_542" android:layout_alignParentBottom="true" style="@style/comm_btn_style" />
+    <com.ido.common.view.button.ThemeColorDialogBtnMainTextView android:id="@id/rtv_import_route" android:layout_marginBottom="@dimen/sw_dp_33" android:text="@string/key_114132" android:layout_alignParentBottom="true" style="@style/comm_btn_style" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

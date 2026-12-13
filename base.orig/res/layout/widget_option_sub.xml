@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:id="@id/lay_out" android:tag="layout/widget_option_sub_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <ImageView android:id="@id/option_start_img" android:background="@null" android:visibility="visible" android:layout_width="@dimen/sw_dp_28" android:layout_height="@dimen/sw_dp_28" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <Space android:id="@id/start_text_space" android:layout_width="wrap_content" android:layout_height="match_parent" />
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/option_start_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_988" style="@style/Title" />
+                    <ImageView android:id="@id/img_state" android:background="@drawable/newversion_dot" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+                </LinearLayout>
+                <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:id="@id/ll_end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:gravity="end" android:id="@id/option_end_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_854" android:layout_marginStart="@dimen/sw_dp_10" style="@style/Title" />
+                    <Space android:id="@id/end_text_space" android:layout_width="0.0dp" android:layout_height="match_parent" />
+                    <ImageView android:id="@id/option_end_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_2" />
+                    <ImageView android:id="@id/option_end_arrow_img" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/arrow_right" android:layout_marginEnd="@dimen/sw_dp_5" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="@dimen/size13sp" android:id="@id/tv_subtitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/option_divider_line" android:background="@color/color_E9E9EA" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_marginLeft="@dimen/sw_dp_12" android:layout_marginRight="@dimen/sw_dp_12" android:layout_alignParentBottom="true" />
+</RelativeLayout>

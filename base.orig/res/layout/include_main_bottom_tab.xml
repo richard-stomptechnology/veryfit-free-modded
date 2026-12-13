@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_bottom_table" android:tag="layout/include_main_bottom_tab_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/image_bg_main_bottom" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/bottom_tabs" app:layout_constraintTop_toTopOf="parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/bottom_tabs" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <LinearLayout android:id="@id/lay_home" android:onClick="onClick" style="@style/style_home_tab_lay">
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:padding="@dimen/sw_dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/img_home" android:background="@mipmap/tab_home_default" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:maxWidth="@dimen/sw_dp_32" android:maxHeight="@dimen/sw_dp_32" />
+                    <com.ido.common.view.textview.ThemeColorFourTextView android:textColor="@color/color_CDCED1" android:id="@id/tv_home" android:text="@string/key_641" style="@style/stype_home_tab_title" />
+                </LinearLayout>
+                <ImageView android:layout_gravity="right" android:id="@id/img_home_message" android:background="@drawable/circle_dot" android:visibility="gone" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:backgroundTint="@color/color_FF183F" />
+            </FrameLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@id/lay_sport" android:onClick="onClick" style="@style/style_home_tab_lay">
+            <ImageView android:id="@id/img_sport" android:background="@mipmap/tab_sport_default" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:layout_marginTop="@dimen/sw_dp_4" android:maxWidth="@dimen/sw_dp_32" android:maxHeight="@dimen/sw_dp_32" />
+            <com.ido.common.view.textview.ThemeColorFourTextView android:id="@id/tv_sport" android:text="@string/key_1550" style="@style/stype_home_tab_title" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/lay_find" android:onClick="onClick" style="@style/style_home_tab_lay">
+            <ImageView android:id="@id/img_find" android:background="@mipmap/tab_find_default" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:layout_marginTop="@dimen/sw_dp_4" android:maxWidth="@dimen/sw_dp_32" android:maxHeight="@dimen/sw_dp_32" />
+            <com.ido.common.view.textview.ThemeColorFourTextView android:id="@id/tv_find" android:text="@string/key_115407" style="@style/stype_home_tab_title" />
+        </LinearLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/lay_device" android:onClick="onClick" style="@style/style_home_tab_lay">
+            <ImageView android:id="@id/img_device" android:background="@mipmap/tab_device_default_new" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:layout_marginTop="@dimen/sw_dp_4" android:maxWidth="@dimen/sw_dp_32" android:maxHeight="@dimen/sw_dp_32" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+            <com.ido.common.view.textview.ThemeColorFourTextView android:id="@id/tv_device" android:text="@string/key_556" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/img_device" style="@style/stype_home_tab_title" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_mall_dot" android:visibility="gone" android:layout_width="@dimen/sw_dp_23" android:layout_height="@dimen/sw_dp_12" android:src="@mipmap/icon_device_upgrade_new" android:scaleType="centerInside" android:layout_marginStart="@dimen/sw_dp_13" app:layout_constraintStart_toStartOf="@id/img_device" app:layout_constraintTop_toTopOf="@id/img_device" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <LinearLayout android:id="@id/lay_mine" android:onClick="onClick" style="@style/style_home_tab_lay">
+            <FrameLayout android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/lay_mine_content" android:padding="@dimen/sw_dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:id="@id/img_mine" android:background="@mipmap/tab_user_default" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:maxWidth="@dimen/sw_dp_32" android:maxHeight="@dimen/sw_dp_32" />
+                    <com.ido.common.view.textview.ThemeColorFourTextView android:id="@id/tv_mine" android:text="@string/key_735" style="@style/stype_home_tab_title" />
+                </LinearLayout>
+                <LinearLayout android:layout_gravity="end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_msg_count" android:background="@drawable/circle_dot" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/sw_dp_16" android:maxLines="1" android:includeFontPadding="false" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:backgroundTint="@color/color_FF183F" />
+                    <ImageView android:id="@id/img_new_message" android:background="@drawable/circle_dot" android:visibility="gone" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:backgroundTint="@color/color_FF183F" />
+                </LinearLayout>
+            </FrameLayout>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

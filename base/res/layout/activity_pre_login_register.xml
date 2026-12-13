@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/re_guide_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <VideoView android:layout_gravity="center" android:id="@id/video_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    <com.ido.common.widget.textview.RegularTextView android:textColor="@color/com_color_white" android:id="@id/tv_jump" android:padding="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginRight="@dimen/sw_dp_15" android:text="@string/key_689" android:layout_alignParentRight="true" style="@style/text_normal_black" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginBottom="@dimen/sw_dp_48" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/sw_dp_28" android:layout_marginEnd="@dimen/sw_dp_28">
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/btn_login" android:background="@drawable/selector_login_submit_btn" android:layout_width="0.0px" android:layout_height="match_parent" android:text="@string/key_166" android:layout_weight="1.0" android:layout_marginEnd="@dimen/sw_dp_14" style="@style/GuideBtnSubmit" />
+        <com.ido.common.widget.textview.RegularTextView android:textColor="@color/white" android:id="@id/btn_register" android:layout_width="0.0px" android:layout_height="match_parent" android:text="@string/key_945" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_14" style="@style/GuideBtnSubmit" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginBottom="@dimen/sw_dp_20" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/sw_dp_28" android:layout_marginEnd="@dimen/sw_dp_28">
+        <include layout="@layout/widget_other_login" />
+        <include layout="@layout/widget_login_abroad" />
+    </LinearLayout>
+</RelativeLayout>

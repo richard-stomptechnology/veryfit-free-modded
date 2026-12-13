@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_menstrual_set_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_q_menstrual_length" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_403" style="@style/tip_text_style" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_menstrual_length" android:layout_width="match_parent" android:layout_height="wrap_content" app:drawable_left="@mipmap/icon_menstrual_length" app:title="@string/key_292" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_q_period_length" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_347" style="@style/tip_text_style" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_period_length" android:layout_width="match_parent" android:layout_height="wrap_content" app:drawable_left="@mipmap/icon_period_length" app:title="@string/key_938" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_q_last_menstruation_date" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_981" style="@style/tip_text_style" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_last_menstruation" android:layout_width="match_parent" android:layout_height="wrap_content" app:drawable_left="@mipmap/icon_last_menstruation" app:title="@string/key_980" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/rtv_tip" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_2124" android:lineSpacingExtra="@dimen/sw_dp_3" android:letterSpacing="0.06" style="@style/tip_text_style" />
+</LinearLayout>

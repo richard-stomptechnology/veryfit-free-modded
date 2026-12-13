@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.recyclerview.SwipeItemLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/ll_item_parent" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_140">
+        <ImageView android:id="@id/imageMap" android:padding="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/icon_add_safe_area_bg" android:scaleType="fitXY" android:layout_marginHorizontal="@dimen/sw_dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_FF4826" android:id="@id/tvSafeZoneTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_114264" app:layout_constraintBottom_toBottomOf="@id/imageMap" app:layout_constraintEnd_toEndOf="@id/imageMap" app:layout_constraintStart_toStartOf="@id/imageMap" app:layout_constraintTop_toTopOf="@id/imageMap" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <FrameLayout android:id="@id/flDelete" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/ivSlideDelete" android:layout_width="@dimen/sw_dp_38" android:layout_height="@dimen/sw_dp_38" android:src="@mipmap/icon_my_course_delete" android:layout_marginStart="@dimen/sw_dp_7" android:layout_marginEnd="@dimen/sw_dp_32" />
+    </FrameLayout>
+</com.ido.life.customview.recyclerview.SwipeItemLayout>

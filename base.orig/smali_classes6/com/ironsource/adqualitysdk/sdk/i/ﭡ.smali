@@ -1,0 +1,38 @@
+.class public final Lcom/ironsource/adqualitysdk/sdk/i/ﭡ;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/ironsource/adqualitysdk/sdk/i/ﭜ;
+
+
+# instance fields
+.field public final synthetic ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ﭕ;
+
+
+# direct methods
+.method public constructor <init>(Lcom/ironsource/adqualitysdk/sdk/i/ﭕ;)V
+    .locals 0
+
+    .line 1
+    iput-object p1, p0, Lcom/ironsource/adqualitysdk/sdk/i/ﭡ;->ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ﭕ;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final ﾒ(Ljava/util/List;)Ljava/lang/Object;
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/ironsource/adqualitysdk/sdk/i/ﭡ;->ﾒ:Lcom/ironsource/adqualitysdk/sdk/i/ﭕ;
+
+    invoke-virtual {v0, p1}, Lcom/ironsource/adqualitysdk/sdk/i/ﭕ;->ﻛ(Ljava/util/List;)Lcom/ironsource/adqualitysdk/sdk/i/ﻤ;
+
+    move-result-object p1
+
+    return-object p1
+.end method

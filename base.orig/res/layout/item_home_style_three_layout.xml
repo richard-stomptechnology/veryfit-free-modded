@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_goal_setting" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_14" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title_goal" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_target_calorie" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textColor="@color/color_FC463D" android:id="@id/tv_target_calorie_value" android:text="0" style="@style/fitness_target_value_style" />
+        <TextView android:textColor="@color/color_FC463D" android:id="@id/tv_target_calorie_unit" style="@style/fitness_target_value_style" />
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_D0D2D5" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_8" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_target_exercise" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textColor="@color/color_F8D449" android:id="@id/tv_target_exercise_value" android:text="0" style="@style/fitness_target_value_style" />
+        <TextView android:textColor="@color/color_F8D449" android:id="@id/tv_target_exercise_unit" style="@style/fitness_target_value_style" />
+    </LinearLayout>
+    <View android:background="@color/color_D0D2D5" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_8" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_target_walk" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textColor="@color/color_1AA5F0" android:id="@id/tv_target_walk_value" android:text="0" style="@style/fitness_target_value_style" />
+        <TextView android:textColor="@color/color_1AA5F0" android:id="@id/tv_target_walk_unit" style="@style/fitness_target_value_style" />
+    </LinearLayout>
+    <com.ido.life.module.view.imageview.ThemeColorMainImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/home_arrow_right" />
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

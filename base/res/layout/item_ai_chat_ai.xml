@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/item_ai_chat_ai_0" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:lineSpacingExtra="@dimen/sw_dp_4" />
+    <com.ido.life.module.home.aichat.view.AiLoadingDotsView android:id="@id/tv_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/lay_feedback" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8">
+        <ImageView android:id="@id/iv_like" android:padding="@dimen/sw_dp_2" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/ic_ai_chat_like" />
+        <ImageView android:id="@id/iv_dislike" android:padding="@dimen/sw_dp_2" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/ic_ai_chat_dislike" android:layout_marginStart="@dimen/sw_dp_12" />
+    </LinearLayout>
+</LinearLayout>

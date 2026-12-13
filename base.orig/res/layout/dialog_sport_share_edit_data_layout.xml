@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:tag="layout/dialog_sport_share_edit_data_layout_0" android:background="@drawable/shape_rectangle_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_picker_title" layout="@layout/layout_picker_title" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_sport_name" android:text="@string/key_113718" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_distance" android:text="@string/key_295" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_heart_rate" android:text="@string/key_779" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_duration" android:text="@string/key_869" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_pace" android:text="@string/key_440" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_speed" android:text="@string/key_2667" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_calorie" android:text="@string/key_302" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <com.ido.life.module.view.ThemeColorCheckBox android:id="@id/rcb_track" android:text="@string/key_6365" style="@style/style_week_select_check_box" />
+    <include layout="@layout/divider_ebeef4_start_24" />
+    <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_14" />
+    <include android:id="@id/app_widget_pick_title_bar" layout="@layout/app_widget_pick_title_bar" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/sport_blur_root" android:tag="layout/fragment_sport_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.base.CustomViewPager android:id="@id/sport_viewpager" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_40" android:layout_marginTop="@dimen/sw_dp_79" app:layout_constraintTop_toTopOf="parent" />
+    <eightbitlab.com.blurview.BlurView android:id="@id/blur_view" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="@id/ll_top_parent" app:layout_constraintTop_toTopOf="@id/ll_top_parent" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_top_parent" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+        <View android:id="@id/status_bar" android:layout_width="match_parent" android:layout_height="@dimen/status_bar_height" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_44" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size24sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="start" android:id="@id/tv_sport" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_1550" android:layout_weight="1.0" android:fontFamily="@font/metrictest_semibold" style="@style/text_normal_black" />
+            <ImageView android:id="@id/img_more" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/btn_nav_more" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

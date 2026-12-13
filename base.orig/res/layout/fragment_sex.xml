@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.IdoCompatTextView android:gravity="center_horizontal" android:id="@id/tv_title_gender" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_790" style="@style/text_large_big_black_36" />
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginTop="@dimen/sw_dp_78">
+        <androidx.cardview.widget.CardView android:id="@id/cv_man" android:padding="@dimen/sw_dp_2" android:layout_width="@dimen/sw_dp_98" android:layout_height="@dimen/sw_dp_98" android:layout_marginTop="1.0dp" app:cardCornerRadius="5.0dp" app:cardElevation="4.0dp">
+            <com.ido.common.view.IdoCompatTextView android:textSize="11.0sp" android:textColor="@color/color_text_user_sex" android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:id="@id/tv_man" android:paddingTop="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="match_parent" android:text="@string/key_385" android:drawableTop="@mipmap/ic_men" />
+        </androidx.cardview.widget.CardView>
+        <androidx.cardview.widget.CardView android:id="@id/cv_woman" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_30" app:cardCornerRadius="5.0dp" app:cardElevation="4.0dp">
+            <com.ido.common.view.IdoCompatTextView android:textSize="11.0sp" android:gravity="center_horizontal" android:layout_gravity="center_vertical" android:id="@id/tv_woman" android:paddingTop="@dimen/sw_dp_22" android:layout_width="@dimen/sw_dp_98" android:layout_height="@dimen/sw_dp_98" android:text="@string/key_431" android:drawableTop="@mipmap/ic_woman" />
+        </androidx.cardview.widget.CardView>
+    </LinearLayout>
+    <ImageButton android:enabled="false" android:layout_gravity="end|bottom" android:id="@id/iv_forward" android:background="@drawable/selector_user_forward_btn" android:visibility="visible" android:layout_width="@dimen/sw_dp_48" android:layout_height="@dimen/sw_dp_48" android:layout_marginBottom="@dimen/sw_dp_28" android:layout_marginEnd="@dimen/sw_dp_28" />
+    <ImageButton android:enabled="false" android:layout_gravity="start|bottom" android:id="@id/iv_back_forward" android:background="@mipmap/ic_user_data_backward" android:visibility="visible" android:layout_width="@dimen/sw_dp_48" android:layout_height="@dimen/sw_dp_48" android:layout_marginBottom="@dimen/sw_dp_28" android:contentDescription="@null" android:layout_marginStart="@dimen/sw_dp_28" />
+</FrameLayout>

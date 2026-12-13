@@ -1,0 +1,46 @@
+.class public final synthetic Lcom/ido/life/data/cache/AbsDataCacheManager$$ExternalSyntheticLambda0;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function1;
+
+
+# instance fields
+.field public final synthetic f$0:Lcom/ido/life/data/cache/AbsDataCacheManager;
+
+.field public final synthetic f$1:Lcom/ido/life/base/BaseMessage;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lcom/ido/life/data/cache/AbsDataCacheManager;Lcom/ido/life/base/BaseMessage;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lcom/ido/life/data/cache/AbsDataCacheManager$$ExternalSyntheticLambda0;->f$0:Lcom/ido/life/data/cache/AbsDataCacheManager;
+
+    iput-object p2, p0, Lcom/ido/life/data/cache/AbsDataCacheManager$$ExternalSyntheticLambda0;->f$1:Lcom/ido/life/base/BaseMessage;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final invoke(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 2
+
+    .line 0
+    iget-object v0, p0, Lcom/ido/life/data/cache/AbsDataCacheManager$$ExternalSyntheticLambda0;->f$0:Lcom/ido/life/data/cache/AbsDataCacheManager;
+
+    iget-object v1, p0, Lcom/ido/life/data/cache/AbsDataCacheManager$$ExternalSyntheticLambda0;->f$1:Lcom/ido/life/base/BaseMessage;
+
+    check-cast p1, Lcom/ido/life/util/GlobalEventBusSender$DevWrapper;
+
+    invoke-static {v0, v1, p1}, Lcom/ido/life/data/cache/AbsDataCacheManager;->$r8$lambda$-fB7MzHe47oh9_3C3_umVWv9u6s(Lcom/ido/life/data/cache/AbsDataCacheManager;Lcom/ido/life/base/BaseMessage;Lcom/ido/life/util/GlobalEventBusSender$DevWrapper;)Lkotlin/Unit;
+
+    move-result-object p1
+
+    return-object p1
+.end method

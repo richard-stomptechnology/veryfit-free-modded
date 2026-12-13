@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="@dimen/sw_dp_75" android:layout_height="@dimen/sw_dp_78" android:layout_marginStart="@dimen/sw_dp_6" android:layout_marginEnd="@dimen/sw_dp_6" layout="@layout/item_white_noise_skeleton" />
+    <include android:layout_width="@dimen/sw_dp_75" android:layout_height="@dimen/sw_dp_78" android:layout_marginStart="@dimen/sw_dp_6" android:layout_marginEnd="@dimen/sw_dp_6" layout="@layout/item_white_noise_skeleton" />
+    <include android:layout_width="@dimen/sw_dp_75" android:layout_height="@dimen/sw_dp_78" android:layout_marginStart="@dimen/sw_dp_6" android:layout_marginEnd="@dimen/sw_dp_6" layout="@layout/item_white_noise_skeleton" />
+    <include android:layout_width="@dimen/sw_dp_75" android:layout_height="@dimen/sw_dp_78" android:layout_marginStart="@dimen/sw_dp_6" android:layout_marginEnd="@dimen/sw_dp_6" layout="@layout/item_white_noise_skeleton" />
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/lay_sport_type" android:tag="layout/item_sport_type_selected_layout_0" android:paddingTop="@dimen/sw_dp_14" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <ImageView android:id="@id/img_checked" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/sport_type_checked_normal" />
+    </LinearLayout>
+    <ImageView android:id="@id/v1" android:background="@color/color_F2F4F7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginTop="@dimen/sw_dp_13" />
+</LinearLayout>

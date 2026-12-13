@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center|bottom" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.cardview.widget.CardView android:layout_width="wrap_content" android:layout_height="wrap_content" app:cardCornerRadius="@dimen/sw_dp_12" app:cardElevation="@dimen/sw_dp_4" app:cardPreventCornerOverlap="true" app:cardUseCompatPadding="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_alexa_menu" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@color/white">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:id="@id/mtv_one" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4590" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:id="@id/mtv_two" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:text="@string/key_4599" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:id="@id/mtv_three" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:text="@string/key_2764" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:id="@id/mtv_four" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:text="@string/key_2480" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_292C2F" android:id="@id/mtv_five" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:text="@string/key_2069" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

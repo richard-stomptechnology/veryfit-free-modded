@@ -1,0 +1,37 @@
+.class public final Lcom/ido/life/module/sport/SportRunManager$ISportRunCallBack$DefaultImpls;
+.super Ljava/lang/Object;
+.source "SportRunManager.kt"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = Lcom/ido/life/module/sport/SportRunManager$ISportRunCallBack;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "DefaultImpls"
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    k = 0x3
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# direct methods
+.method public static sportDurationTick(Lcom/ido/life/module/sport/SportRunManager$ISportRunCallBack;I)V
+    .locals 0
+    .annotation runtime Ljava/lang/Deprecated;
+    .end annotation
+
+    .line 640
+    invoke-static {p0, p1}, Lcom/ido/life/module/sport/SportRunManager$ISportRunCallBack;->access$sportDurationTick$jd(Lcom/ido/life/module/sport/SportRunManager$ISportRunCallBack;I)V
+
+    return-void
+.end method

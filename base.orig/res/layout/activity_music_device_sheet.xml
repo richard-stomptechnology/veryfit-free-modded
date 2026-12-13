@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_music_device_sheet_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:orientation="vertical" android:id="@id/ll_update_progress" android:background="@drawable/bg_white_16_corner" android:padding="@dimen/sw_dp_16" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginBottom="@dimen/sw_dp_12" android:minHeight="@dimen/sw_dp_120" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_30">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/sw_dp_15" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_add_music_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_4" android:text="@string/key_2655" android:layout_alignParentLeft="true" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_131825" android:id="@id/tvProgress" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/device_music_progress" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_131825" android:gravity="right" android:id="@id/tv_music_size_sheet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+        </RelativeLayout>
+        <ProgressBar android:id="@id/progress_music_sheet" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_6" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_8" android:max="100" android:progress="0" android:progressDrawable="@drawable/progressbar_color_ff4a00" style="?android:progressBarStyleHorizontal" />
+        <RelativeLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_music_memory_sheet" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+            <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_4F6EB9" android:id="@id/tv_sheet_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2656" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_FE0E2D" android:id="@id/tv_cancel_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4117" android:layout_centerVertical="true" android:layout_alignParentEnd="true" />
+    </LinearLayout>
+    <RelativeLayout android:id="@id/rv_music_list" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.life.customview.LoadingLayout android:id="@id/loadLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:defaultLayout="loading" app:llEmptyImage="@mipmap/empty_music" app:llEmptyText="@string/key_2445" app:showHeader="false">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131825" android:id="@id/tv_music_total" android:background="@drawable/bg_white_16_top_corner" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+                <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/rv_device_music" android:background="@drawable/bg_white_16_bottom_corner" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.GridLayoutManager" />
+                        <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_150" />
+                    </LinearLayout>
+                </androidx.core.widget.NestedScrollView>
+            </LinearLayout>
+        </com.ido.life.customview.LoadingLayout>
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:gravity="center" android:id="@id/tv_no_data" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2445" android:drawableTop="@mipmap/pic_no_music_data" android:layout_centerInParent="true" android:layout_centerHorizontal="true" />
+        <LinearLayout android:gravity="center" android:id="@id/ll_add_phone_music" android:background="@drawable/shape_rectangle_bg_black_12_corner" android:visibility="visible" android:layout_width="@dimen/sw_dp_210" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_30" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true">
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_music_add" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2444" android:drawablePadding="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </RelativeLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

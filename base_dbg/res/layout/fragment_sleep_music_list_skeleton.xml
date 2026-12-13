@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_110" android:layout_marginBottom="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/item_sleep_music_list_skeleton" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_110" android:layout_marginBottom="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/item_sleep_music_list_skeleton" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_110" android:layout_marginBottom="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/item_sleep_music_list_skeleton" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_110" android:layout_marginBottom="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/item_sleep_music_list_skeleton" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_110" android:layout_marginBottom="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/item_sleep_music_list_skeleton" />
+    <include android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_110" android:layout_marginBottom="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" layout="@layout/item_sleep_music_list_skeleton" />
+</com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgLinearLayout>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/sw_dp_4">
+                <TextView android:textSize="@dimen/size24sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.00" android:maxLines="1" />
+                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_distance_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/size20sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_time_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_608" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/sw_dp_4">
+                <TextView android:textSize="@dimen/size20sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_calorie" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_calorie_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5125" android:maxLines="1" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="@dimen/size20sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_pace" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" />
+                <TextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_pace_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_440" android:maxLines="1" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <ImageView android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/ic_launcher" android:layout_marginStart="@dimen/sw_dp_4" android:layout_marginEnd="@dimen/sw_dp_4" />
+</LinearLayout>

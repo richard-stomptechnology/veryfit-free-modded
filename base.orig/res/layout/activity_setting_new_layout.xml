@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/activity_setting_ll" android:tag="layout/activity_setting_new_layout_0" android:background="@color/color_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_account_manager" android:visibility="gone" android:layout_marginBottom="@dimen/sw_dp_12" android:onClick="onClick" app:optionStartText="@string/key_9281" style="@style/style_setting_item" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_my_target" android:visibility="gone" android:onClick="onClick" app:optionStartText="@string/key_736" style="@style/style_setting_item" />
+            <View android:id="@id/line_one" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_theme" android:onClick="onClick" app:optionStartText="@string/key_9295" style="@style/style_setting_item" />
+            <View android:id="@id/line_three" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_push_notification" android:onClick="onClick" app:optionStartText="@string/key_9368" style="@style/style_setting_item" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_private" android:background="@drawable/selector_item_top_corner_bg" android:visibility="gone" android:layout_marginTop="@dimen/sw_dp_12" android:onClick="onClick" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_835" style="@style/style_setting_item" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line1" style="@style/user_center_divider_theme" />
+            <View android:id="@id/spaceOne" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_12" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_third_protocal" android:background="@drawable/selector_item_bottom_corner_bg" android:visibility="gone" android:onClick="onClick" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_1615" style="@style/style_setting_item" />
+            <LinearLayout android:gravity="center_vertical" android:id="@id/ll_sync_data" android:background="@drawable/selector_item_top_corner_bg" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_sync_data" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:text="@string/key_1259" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:ellipsize="end" android:id="@id/tv_last_sync_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3" android:maxLines="1" android:singleLine="true" android:layout_marginStart="@dimen/sw_dp_16" />
+                </LinearLayout>
+                <RelativeLayout android:tag="binding_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_15">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:layout_gravity="center_vertical" android:id="@id/manual_sync" android:layout_marginRight="@dimen/sw_dp_6" android:text="@string/key_1278" android:onClick="onClick" style="@style/SetManualSync" />
+                    <include android:id="@id/layout_sync_data" android:visibility="gone" layout="@layout/layout_sync_data" />
+                </RelativeLayout>
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/sync_devider_line" style="@style/user_center_divider_theme" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_history_sync" android:background="@drawable/selector_item_bottom_corner_bg" android:paddingLeft="@dimen/sw_dp_20" android:paddingTop="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                <FrameLayout android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22">
+                    <ImageView android:id="@id/img_history_sync_state" android:layout_width="match_parent" android:layout_height="match_parent" />
+                    <ImageView android:layout_gravity="center" android:id="@id/img_history_syncing" android:visibility="gone" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:src="@mipmap/member_syncing_progress" />
+                </FrameLayout>
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_333333" android:id="@id/tv_history_sync_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_8" android:maxWidth="@dimen/sw_dp_200" />
+                <ImageView android:id="@id/iv_sync_state_fail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/me_history_reload" android:layout_marginStart="@dimen/sw_dp_3" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_sync_pro_data" android:background="@drawable/selector_function_item_corner_bg" android:layout_marginTop="@dimen/sw_dp_12" android:onClick="onClick" style="@style/style_setting_item">
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:ellipsize="end" android:id="@id/option_start_text_sys" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_2992" android:maxLines="2" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_9" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_end" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <ImageView android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" android:src="@mipmap/ic_sync_pro_data" />
+                    <ImageView android:id="@id/img_new_pro_data" android:background="@drawable/circle_dot" android:visibility="gone" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_8" android:backgroundTint="@color/color_FF183F" />
+                    <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/btn_list_arrow" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_5" />
+                </LinearLayout>
+            </LinearLayout>
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_map" android:background="@drawable/selector_function_item_corner_bg" android:visibility="gone" android:layout_marginTop="@dimen/sw_dp_12" android:onClick="onClick" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_165" style="@style/style_setting_item" />
+            <View android:id="@id/v_divider_for_account" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_12" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_update_huawei" android:background="@drawable/selector_item_16_corner_bg" android:visibility="gone" android:layout_marginTop="@dimen/sw_dp_3" android:onClick="onClick" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_9708" style="@style/style_setting_item" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_clear_cache" android:background="@drawable/selector_item_top_corner_bg" android:layout_marginTop="@dimen/sw_dp_12" android:onClick="onClick" app:optionArrowVisible="false" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_466" app:optionStartTextBold="false" app:optionStartTextColor="@color/color_4F6EB9" style="@style/style_setting_item" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line3" style="@style/user_center_divider_theme" />
+            <com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_logout" android:visibility="gone" android:onClick="onClick" app:optionArrowVisible="false" app:optionDeviderLineVisible="false" app:optionStartText="@string/key_705" app:optionStartTextBold="false" app:optionStartTextColor="@color/color_4F6EB9" style="@style/style_setting_item" />
+        </LinearLayout>
+    </ScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

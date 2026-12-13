@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_78787A" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Mon" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_6" android:src="@mipmap/icon_shortcut_app_weather_rain" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_F0F0F2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="19" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_78787A" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tue" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_6" android:src="@mipmap/icon_shortcut_app_weather_rain" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_F0F0F2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="19" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_78787A" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Wed" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_6" android:src="@mipmap/icon_shortcut_app_weather" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_F0F0F2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="19" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_78787A" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Thur" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_6" android:src="@mipmap/icon_shortcut_app_weather" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_F0F0F2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="19" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_78787A" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Fri" />
+        <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_6" android:src="@mipmap/icon_shortcut_app_weather" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="12.0sp" android:textColor="@color/color_F0F0F2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="19" />
+    </LinearLayout>
+</LinearLayout>

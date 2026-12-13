@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_oxygen_about_layout" android:tag="layout/dialog_oxygen_about_0" android:background="@drawable/shape_rectangle_line_gray_bg_white_10_corner" android:padding="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.NumberTextMainView android:textStyle="bold" android:textColor="#ff171a20" android:gravity="center" android:text="@string/key_2210" android:layout_centerInParent="true" style="@style/comm_rtv_text_style" />
+        <ImageButton android:layout_gravity="right|center" android:id="@id/ib_oxygen_close" android:background="@mipmap/icon_oxygen_close" android:layout_width="@dimen/sw_dp_25" android:layout_height="@dimen/sw_dp_25" android:layout_alignParentRight="true" android:paddingStart="7.5dp" android:paddingEnd="20.0dp" />
+    </RelativeLayout>
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="#ffabacb8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_2211" android:singleLine="false" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="#ff3b4049" android:id="@id/rtv_oxygen_age" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/ll_Oxygen_progress_about" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_50" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginBottom="20.0dp" />
+</LinearLayout>

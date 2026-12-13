@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorConstraintLayout android:id="@id/ll_parent" android:tag="layout/dialog_show_dial_big_image_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:id="@id/ll_big_image_parent" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <RelativeLayout android:layout_gravity="center_horizontal" android:id="@id/device_rl" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_device_img" android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/icon_item_device" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <ImageView android:id="@id/image_close" android:visibility="gone" android:layout_width="@dimen/sw_dp_28" android:layout_height="@dimen/sw_dp_28" android:layout_marginBottom="@dimen/sw_dp_71" android:src="@mipmap/dialog_close_icon" android:layout_marginEnd="@dimen/sw_dp_32" app:layout_constraintBottom_toTopOf="@id/ll_big_image_parent" app:layout_constraintEnd_toEndOf="parent" />
+</com.ido.common.view.layout.ThemeBgColorConstraintLayout>

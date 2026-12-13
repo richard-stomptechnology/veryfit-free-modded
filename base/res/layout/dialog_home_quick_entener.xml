@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_content" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_500" android:paddingEnd="@dimen/dp_10">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll1" android:background="@drawable/bg_white_16_corner" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <HorizontalScrollView android:id="@id/home_quick_horizontalScrollview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:layout_marginEnd="@dimen/sw_dp_12" app:layout_constraintTop_toTopOf="parent">
+                <LinearLayout android:orientation="horizontal" android:id="@id/layout_quick_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/sw_dp_15" />
+            </HorizontalScrollView>
+        </LinearLayout>
+        <ImageView android:id="@id/iv1" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:src="@mipmap/home_quick_arrow" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ll1" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll2" android:background="@drawable/sleep_music_tag_bg" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="@dimen/sw_dp_315" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/iv1">
+            <TextView android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9841" />
+        </LinearLayout>
+        <TextView android:textSize="@dimen/size15sp" android:textColor="@color/white" android:id="@id/tv_confirm" android:padding="@dimen/sw_dp_16" android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_70" android:layout_marginTop="@dimen/sw_dp_35" android:text="@string/key_4486" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ll2" />
+        <TextView android:textSize="@dimen/size15sp" android:padding="@dimen/sw_dp_16" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_60" android:layout_marginTop="@dimen/sw_dp_45" />
+    </LinearLayout>
+</LinearLayout>

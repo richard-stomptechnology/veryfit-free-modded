@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size10sp" android:textColor="@color/color_131825" android:gravity="center" android:id="@id/tv_title" android:background="@drawable/shape_rectangle_bg_ff131825_12_corner" android:paddingTop="@dimen/sw_dp_3" android:paddingBottom="@dimen/sw_dp_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_14" android:paddingEnd="@dimen/sw_dp_14" />
+    <Space android:id="@id/space" android:layout_width="@dimen/sw_dp_12" android:layout_height="match_parent" />
+</LinearLayout>

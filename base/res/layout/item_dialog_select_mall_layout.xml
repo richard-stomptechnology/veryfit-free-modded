@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textColor="@color/black" android:gravity="center" android:id="@id/tv_title" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="所有日志" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/select_state" android:background="@mipmap/save" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

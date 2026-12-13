@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:tag="layout/activity_lf_device_abort_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <ImageView android:id="@id/iv_device_pic" android:layout_width="@dimen/sw_dp_220" android:layout_height="@dimen/sw_dp_220" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_10" android:src="@mipmap/ic_body_scale8_device" android:scaleType="fitCenter" />
+            <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_323" android:layout_weight="1.0" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:id="@id/tv_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorLineView style="@style/user_center_divider_theme" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_5033" android:layout_weight="1.0" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:id="@id/tv_device_mac" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorLineView style="@style/user_center_divider_theme" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_2479" android:layout_weight="1.0" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:id="@id/tv_device_firm_version" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorLineView style="@style/user_center_divider_theme" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_11081" android:layout_weight="1.0" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:id="@id/tv_device_hardware_version" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorLineView style="@style/user_center_divider_theme" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_567" android:layout_weight="1.0" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:id="@id/tv_data_sync_time" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

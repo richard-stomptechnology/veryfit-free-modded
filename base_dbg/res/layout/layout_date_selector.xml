@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_3"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_previous" android:padding="@dimen/sw_dp_10" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@mipmap/triangle_left" android:layout_marginEnd="@dimen/sw_dp_32" />
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_333333" android:gravity="center" android:id="@id/mtv_date" android:background="@drawable/shape_rectangle_bg_gray_15_corner" android:layout_width="@dimen/sw_dp_132" android:layout_height="@dimen/sw_dp_31" android:text="@string/key_287" />
+    <ImageView android:id="@id/iv_next" android:padding="@dimen/sw_dp_10" android:layout_width="@dimen/sw_dp_32" android:layout_height="@dimen/sw_dp_32" android:src="@drawable/selector_next_date" android:layout_marginStart="@dimen/sw_dp_32" />
+</LinearLayout>

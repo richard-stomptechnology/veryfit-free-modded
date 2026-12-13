@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/view_custom_number_keyboard_0" android:paddingTop="@dimen/sw_dp_4" android:paddingBottom="@dimen/sw_dp_4" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn1" android:text="1" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn2" android:text="2" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn3" android:text="3" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4">
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn4" android:text="4" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn5" android:text="5" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn6" android:text="6" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4">
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn7" android:text="7" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn8" android:text="8" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn9" android:text="9" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4">
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btnDot" android:text="·" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btn0" android:text="0" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleOne" />
+        <com.ido.common.view.button.ThemeColorBtnNumberTextView android:id="@id/btnDelete" android:text="@string/key_542" android:layout_marginStart="@dimen/sw_dp_4" style="@style/numberKeyboardStyleTwo" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

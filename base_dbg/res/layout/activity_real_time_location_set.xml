@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:id="@id/layoutRoot" android:tag="layout/activity_real_time_location_set_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_114319" android:layout_marginHorizontal="@dimen/sw_dp_32" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/clAllDayLocation" android:background="@drawable/bg_white_12_corner" android:visibility="visible" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginHorizontal="@dimen/sw_dp_16" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_114320" style="@style/style_function_item.v2" />
+    <LinearLayout android:orientation="vertical" android:id="@id/llRealTimeLocationParent" android:background="@drawable/bg_white_12_corner" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginHorizontal="@dimen/sw_dp_16">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/clRealTimeLocationSwitch" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_114321" style="@style/style_function_item.v2" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layReminderSet" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:alpha="0.3">
+            <include layout="@layout/line_h_health" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_25" android:layout_marginBottom="@dimen/sw_dp_12" android:text="@string/key_3016" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_15" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/itemStartTime" android:paddingStart="@dimen/sw_dp_9" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_310" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/itemEndTime" android:paddingStart="@dimen/sw_dp_9" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_282" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+        </LinearLayout>
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

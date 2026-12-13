@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center|bottom" android:orientation="vertical" android:background="@drawable/shape_bg_white_30_corner" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:id="@id/titleLayout" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_58">
+        <ImageView android:layout_gravity="center" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:layout_marginStart="@dimen/sw_dp_24" />
+        <TextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:gravity="center" android:layout_gravity="center" android:id="@id/titleTv" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="什么是血氧饱和度" android:layout_weight="1.0" />
+        <ImageView android:layout_gravity="center" android:id="@id/closeImg" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/icon_input_delete" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_24" />
+    </LinearLayout>
+    <com.github.lzyzsd.jsbridge.BridgeWebView android:id="@id/web_view" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/titleLayout" android:overScrollMode="never" />
+    <include layout="@layout/layout_common_network_error" />
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+</RelativeLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_20"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size17sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_overload_title" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+    <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_545657" android:gravity="center" android:id="@id/tv_overload_message" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" />
+    <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:id="@id/tv_overload_tip" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_17" />
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8">
+        <TextView android:textSize="@dimen/size16sp" android:textStyle="normal" android:textColor="@color/color_FF4A00" android:gravity="center" android:id="@id/tv_action_delay" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+        <TextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_FF4A00" android:gravity="center" android:id="@id/tv_action_continue" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

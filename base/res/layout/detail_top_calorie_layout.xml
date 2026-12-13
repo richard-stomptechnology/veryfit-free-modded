@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/lay_top" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/lay_data_no_data" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_10" layout="@layout/include_health_data_detail_date_nodata_layout" />
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_has_data" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/lay_total" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_40">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_title_total" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_956" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4">
+                    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size36sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_total_calorie" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_total_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5125" android:layout_marginStart="@dimen/sw_dp_4" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/lay_avg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_title_avg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_442" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4">
+                    <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size36sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_avg_calorie" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_avg_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5125" android:layout_marginStart="@dimen/sw_dp_4" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_date" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" app:layout_constraintLeft_toLeftOf="@id/tv_total_calorie" app:layout_constraintTop_toBottomOf="@id/tv_total_calorie" />
+    </LinearLayout>
+</LinearLayout>

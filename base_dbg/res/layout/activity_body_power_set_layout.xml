@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_body_power_set_layout_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_20">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_switch" android:background="@drawable/bg_white_16_corner" android:layout_marginTop="@dimen/sw_dp_14" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:title="@string/key_6827" style="@style/style_function_item_with_icon" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_body_power_tip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_9269" android:layout_marginStart="@dimen/sw_dp_12" app:layout_constraintTop_toBottomOf="@id/item_switch" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_body_power_tip_two" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_4380" android:layout_marginStart="@dimen/sw_dp_12" app:layout_constraintTop_toBottomOf="@id/tv_body_power_tip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

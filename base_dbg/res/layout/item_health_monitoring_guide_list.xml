@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:padding="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/ivFuncIcon" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tvFuncName" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/dp_10" android:layout_toStartOf="@id/allToggle" android:layout_toEndOf="@id/ivFuncIcon" />
+    <com.ido.life.customview.CustomToggleButton android:id="@id/allToggle" android:layout_width="@dimen/sw_dp_51" android:layout_height="@dimen/sw_dp_31" android:layout_alignParentRight="true" android:layout_marginEnd="@dimen/sw_dp_16" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/remindTimeTip" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:layout_below="@id/tvFuncName" android:layout_marginEnd="@dimen/sw_dp_20" android:layout_alignStart="@id/tvFuncName">
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:ellipsize="end" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_2123" android:maxLines="1" android:layout_marginEnd="@dimen/sw_dp_3" app:layout_constraintEnd_toStartOf="@id/remindTimeTv" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:ellipsize="end" android:id="@id/remindTimeTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2123" android:maxLines="1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</RelativeLayout>

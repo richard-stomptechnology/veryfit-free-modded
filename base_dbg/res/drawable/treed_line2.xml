@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="line"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <stroke android:width="@dimen/sw_dp_1" android:color="@color/color_979797" android:dashWidth="@dimen/sw_dp_dot5" android:dashGap="@dimen/sw_dp_1" />
+</shape>

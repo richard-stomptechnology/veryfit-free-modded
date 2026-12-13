@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_health_operation_0" android:fitsSystemWindows="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:background="@color/white" android:layout_width="match_parent" android:layout_height="@dimen/common_tittle_height" android:baselineAligned="false">
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_back" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/health_icon_back" android:layout_marginStart="@dimen/sw_dp_16" />
+        <TextView android:textSize="@dimen/size18sp" android:textColor="#ff131825" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/health_connect_operation" />
+    </FrameLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/health_op1_1" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff131825" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_40" android:text="@string/health_image1_sync" android:paddingStart="@dimen/sw_dp_50" android:paddingEnd="@dimen/sw_dp_50" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff131825" android:layout_gravity="center|bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/health_image1_use" android:paddingStart="@dimen/sw_dp_50" android:paddingEnd="@dimen/sw_dp_50" />
+            </FrameLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_32">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:src="@mipmap/health_index1" android:layout_marginEnd="@dimen/sw_dp_5" />
+                <TextView android:textSize="@dimen/size15sp" android:textColor="#ff454d5a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/health_title_op_des1" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/health_op2" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff131825" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/health_image2_after" android:paddingStart="@dimen/sw_dp_50" android:paddingEnd="@dimen/sw_dp_50" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff131825" android:layout_gravity="end|bottom" android:id="@id/tv_show_set" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_70" />
+            </FrameLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_32">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:src="@mipmap/health_index2" android:layout_marginEnd="@dimen/sw_dp_5" />
+                <TextView android:textSize="@dimen/size15sp" android:textColor="#ff454d5a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/health_title_op_des2" />
+            </LinearLayout>
+            <FrameLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <ImageView android:layout_width="match_parent" android:layout_height="wrap_content" android:src="@mipmap/health_op3" android:scaleType="centerCrop" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff131825" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_40" android:text="Health Connect" android:paddingStart="@dimen/sw_dp_50" android:paddingEnd="@dimen/sw_dp_50" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff939496" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_53" android:text="@string/health_image3_permission_data" android:paddingStart="@dimen/sw_dp_70" android:paddingEnd="@dimen/sw_dp_50" />
+                <TextView android:textSize="@dimen/size11sp" android:textColor="#ff131825" android:layout_gravity="bottom" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/health_image3_access_permission" android:paddingStart="@dimen/sw_dp_70" android:paddingEnd="@dimen/sw_dp_50" />
+            </FrameLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_32">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" android:src="@mipmap/health_index3" android:layout_marginEnd="@dimen/sw_dp_5" />
+                <TextView android:textSize="@dimen/size15sp" android:textColor="#ff454d5a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/health_title_op_des3" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

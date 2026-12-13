@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.widget.viewgroup.FlowLayout android:gravity="center_vertical" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/lay_emotion_fl" android:tag="layout/include_emotion_type_indicator_layout_0" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_sleep_analyze_awake" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_sleep_analyze_awake" android:layout_width="@dimen/sw_dp_6" android:layout_height="@dimen/sw_dp_6" android:src="@drawable/circle_dot" app:tint="@color/color_F8B332" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_sleep_analyze_awake_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113771" android:layout_marginStart="@dimen/sw_dp_4" android:layout_marginEnd="@dimen/sw_dp_10" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_sleep_analyze_light" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_sleep_analyze_light" android:layout_width="@dimen/sw_dp_6" android:layout_height="@dimen/sw_dp_6" android:src="@drawable/circle_dot" app:tint="@color/color_5DBFC7" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_sleep_analyze_light_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113770" android:layout_marginStart="@dimen/sw_dp_4" android:layout_marginEnd="@dimen/sw_dp_10" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_sleep_analyze_deep_sleep" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageView android:id="@id/img_sleep_analyze_deep_sleep" android:layout_width="@dimen/sw_dp_6" android:layout_height="@dimen/sw_dp_6" android:src="@drawable/circle_dot" app:tint="@color/color_C292FF" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_sleep_analyze_deep_sleep_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113769" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+</com.ido.common.widget.viewgroup.FlowLayout>

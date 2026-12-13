@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_25"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <View android:background="@drawable/shape_rectangle_bg_left_corner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_7" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_triangle_1" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/icon_triangle" android:tint="@color/color_67DAEC" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <View android:background="@color/color_4A9AEF" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_7" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_triangle_2" android:background="@mipmap/icon_triangle" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:tint="@color/color_4A9AEF" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <View android:background="@color/color_FE9C5E" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_7" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_triangle_3" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/icon_triangle" android:tint="@color/color_FE9C5E" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <View android:background="@drawable/shape_rectangle_bg_right_corner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_7" />
+        <ImageView android:layout_gravity="center_horizontal" android:id="@id/iv_triangle_4" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/icon_triangle" android:tint="@color/color_FC5D68" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_alarm_reminder_param_setting_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <RadioGroup android:orientation="vertical" android:id="@id/radio_group" android:layout_width="match_parent" android:layout_height="wrap_content" android:divider="@color/color_E9E9EA" android:showDividers="middle|end">
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_item_1" android:textAllCaps="false" style="@style/comm_radio_button_style" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_item_2" android:textAllCaps="false" style="@style/comm_radio_button_style" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_item_3" android:textAllCaps="false" style="@style/comm_radio_button_style" />
+        <com.ido.life.customview.MediumRadioButton android:id="@id/mrb_item_4" android:textAllCaps="false" style="@style/comm_radio_button_style" />
+    </RadioGroup>
+    <include android:id="@id/divider_bottom" layout="@layout/widget_divider" />
+</LinearLayout>

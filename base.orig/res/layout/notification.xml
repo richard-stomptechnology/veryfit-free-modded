@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_album_cover" android:layout_width="64.0dp" android:layout_height="64.0dp" android:src="@mipmap/icon_notification_default" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_64" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_6">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="14.0sp" android:textColor="@color/black" android:ellipsize="marquee" android:id="@id/tv_notification_song_name" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="歌曲名" android:singleLine="true" android:marqueeRepeatLimit="marquee_forever" />
+            <TextView android:textSize="@dimen/sw_dp_12" android:id="@id/tv_notification_singer" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="歌手名" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_12" />
+            <ImageButton android:id="@id/btn_notification_close" android:background="@color/translate" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@drawable/close_gray" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/dp_4">
+            <ImageButton android:id="@id/btn_notification_previous" android:background="@null" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:src="@drawable/previous_black" android:scaleType="fitCenter" />
+            <ImageButton android:id="@id/btn_notification_play" android:background="@null" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:src="@drawable/play_black" android:scaleType="fitCenter" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30" />
+            <ImageButton android:id="@id/btn_notification_next" android:background="@null" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:src="@drawable/next_black" android:scaleType="fitCenter" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

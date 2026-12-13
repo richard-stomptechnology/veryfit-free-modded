@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:tag="layout/dialog_offline_map_edit_name_0" android:padding="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:src="@mipmap/icon_offline" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center_vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:text="@string/key_114101" android:maxLines="1" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8" />
+        <ImageView android:id="@id/imageClose" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/dialog_close_icon" />
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_114102" android:layout_marginHorizontal="@dimen/sw_dp_13" />
+    <EditText android:textSize="@dimen/size15sp" android:id="@id/etMapName" android:background="@drawable/bg_offline_map_edit" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_20" android:singleLine="true" android:textCursorDrawable="@drawable/shape_rectangle_bg_black" />
+    <com.ido.common.view.button.ThemeColorDialogBtnMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tvSure" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_46" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_521" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

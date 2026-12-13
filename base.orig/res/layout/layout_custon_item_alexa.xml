@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <View android:id="@id/view_point" android:background="@drawable/bg_454d5a_corners_2dp" android:layout_width="@dimen/dp_4" android:layout_height="@dimen/dp_4" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginStart="@dimen/sw_dp_24" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_454D5A" android:id="@id/tv_content" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_24" />
+</LinearLayout>

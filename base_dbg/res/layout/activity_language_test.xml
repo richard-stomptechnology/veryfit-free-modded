@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.OptionView android:id="@id/opt_sport_heart_rate" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_100" android:layout_marginStart="@dimen/sw_dp_10" app:optionArrowVisible="true" app:optionEndText="180 次/分" app:optionEndTextColor="@color/com_color_text_54" app:optionEndTextSize="14.0sp" app:optionEndTextVisible="true" app:optionStartImageVisible="false" app:optionStartText="@string/key_1255" app:optionStartTextColor="@color/com_color_black_text" app:optionTextSize="@dimen/com_text_large" />
+</LinearLayout>

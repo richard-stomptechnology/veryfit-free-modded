@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:orientation="vertical" android:id="@id/lay_health_data_item" android:tag="layout/item_health_data_list_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/constraintLayout" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+            <LinearLayout android:id="@id/lay_content" android:layout_width="0.0dp" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/home_health_data_lay_step_style">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ImageView android:id="@id/iv_ivon" android:padding="@dimen/sw_dp_4" android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" android:src="@mipmap/home_step_icon" />
+                    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_step_main" android:layout_gravity="center" android:id="@id/tv_title" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_132" android:layout_marginStart="@dimen/sw_dp_4" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_10">
+                        <com.ido.common.widget.textview.NumberTextView android:id="@id/tv_first_value" android:visibility="gone" android:text="199" style="@style/home_health_data_value_style" />
+                        <com.ido.common.widget.textview.NumberTextView android:id="@id/tv_first_unit" android:visibility="gone" android:text="@string/key_5146" style="@style/home_health_data_unit_style" />
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_first_value2" android:visibility="gone" android:text="199" android:layout_marginStart="@dimen/sw_dp_2" style="@style/home_health_data_value_style" />
+                        <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_first_unit2" android:visibility="gone" android:text="@string/key_5146" style="@style/home_health_data_unit_style" />
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:id="@id/tv_no_data" android:text="@string/key_2242" style="@style/home_health_data_value_style" />
+                        <ImageView android:id="@id/home_iv_step_ranking_bg" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/home_step_ranking_unbg" android:layout_marginStart="@dimen/sw_dp_10" />
+                    </LinearLayout>
+                </LinearLayout>
+                <com.ido.common.view.IdoCompatTextView android:id="@id/tv_time_desc" style="@style/home_health_data_state_style" />
+                <ImageView style="@style/home_health_data_arrow_style" />
+            </LinearLayout>
+            <ViewStub android:id="@id/view_stub" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_10" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/lay_content" />
+            <View android:id="@id/line_fitness" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" style="@style/home_health_data_line_style" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

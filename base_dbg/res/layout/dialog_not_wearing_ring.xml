@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_not_wearing_ring_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:orientation="vertical" android:padding="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_113619" />
+        <ImageView android:layout_gravity="center_horizontal" android:layout_width="@dimen/sw_dp_144" android:layout_height="@dimen/sw_dp_144" android:layout_marginTop="@dimen/sw_dp_16" android:src="@mipmap/ic_smart_ring_empty_big" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_113700" />
+    </com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>
+    <ImageView android:layout_gravity="center_horizontal" android:id="@id/image_close" android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_35" android:layout_marginTop="@dimen/sw_dp_17" android:src="@mipmap/dialog_close_icon_style_two" />
+</LinearLayout>

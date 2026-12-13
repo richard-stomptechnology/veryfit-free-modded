@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_alexa_help_0" android:background="@color/translate" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:id="@id/sv_alexa" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:tag="binding_1" android:paddingBottom="@dimen/sw_dp_50" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <include android:id="@id/layout_alexa_head_help" layout="@layout/layout_alexa_head_help" />
+            <include android:id="@id/layout_center_alexa_login" layout="@layout/layout_center_alexa_login" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size28sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_26" android:text="@string/key_4588" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4589" style="@style/alexa_subtitle" />
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/alexa_device_line" />
+            <include android:id="@id/layout_alexa_search_information" layout="@layout/layout_alexa_search_information" />
+            <include android:id="@id/layout_alexa_search_reminder" layout="@layout/layout_alexa_search_reminder" />
+            <include android:id="@id/layout_alexa_start_a_movement" layout="@layout/layout_alexa_start_a_movement" />
+            <include android:id="@id/layout_alexa_device_management" layout="@layout/layout_alexa_device_management" />
+            <include android:id="@id/layout_alexa_smart_device" layout="@layout/layout_alexa_smart_device" />
+            <include android:id="@id/layout_alexa_how_to_use" layout="@layout/layout_alexa_how_to_use" />
+        </LinearLayout>
+    </ScrollView>
+    <RelativeLayout android:id="@id/rl_title" android:background="@color/translate" android:paddingTop="@dimen/sw_dp_30" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/image_back" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_44" android:src="@mipmap/btn_nav_back_dark" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_5A7BCC" android:gravity="center_vertical" android:id="@id/rtv_skip" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_44" android:text="@string/key_689" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+    <com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_top_login" android:background="@drawable/bg_alexa_help_top_login" android:paddingBottom="@dimen/sw_dp_7" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/rl_title" android:animateLayoutChanges="true">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_marginBottom="@dimen/sw_dp_15" android:text="@string/key_1714" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_24" />
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size13sp" android:textColor="@color/white" android:gravity="center" android:id="@id/rtv_login_top" android:background="@drawable/bg_131825_corners_8dp" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_333" android:paddingStart="@dimen/sw_dp_18" android:paddingEnd="@dimen/sw_dp_18" android:layout_marginEnd="@dimen/sw_dp_24" />
+    </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

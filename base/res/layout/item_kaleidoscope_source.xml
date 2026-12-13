@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_dial_img" android:padding="@dimen/sw_dp_7" android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_80" android:layout_marginEnd="@dimen/sw_dp_9"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_source_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+    <com.ido.life.customview.CircleImageView android:id="@id/iv_source_circle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <TextView android:id="@id/tv_source_add" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:importantForAccessibility="no" />
+    <androidx.appcompat.widget.AppCompatImageView android:layout_gravity="center" android:id="@id/iv_source_add" android:visibility="gone" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@drawable/ic_kaleidoscope_add" android:scaleType="centerInside" android:contentDescription="@string/key_3370" />
+</FrameLayout>

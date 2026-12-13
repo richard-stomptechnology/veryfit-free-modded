@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/ll_parent" android:tag="layout/activity_pay_settlement_loading_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="@dimen/sw_dp_190" android:layout_height="@dimen/sw_dp_190" android:layout_marginTop="@dimen/sw_dp_132">
+        <ImageView android:id="@id/image_gif" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size42sp" android:textStyle="bold" android:id="@id/tv_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" android:fontFamily="@font/veryfitnum_regular" />
+    </RelativeLayout>
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_8996" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_113710" />
+</LinearLayout>

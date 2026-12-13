@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/lay_data_load_failed" android:tag="layout/chart_detail_load_failed_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <TextView android:textSize="@dimen/size14sp" android:textColor="@color/color_131825" android:id="@id/tv_load_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1367" />
+        <TextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_data_failed" android:background="@drawable/shape_rectangle_bg_gray_6_corner" android:paddingTop="@dimen/sw_dp_6" android:paddingBottom="@dimen/sw_dp_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_926" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" android:backgroundTint="@color/color_F1F2F6" />
+    </LinearLayout>
+</LinearLayout>

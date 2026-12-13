@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:id="@id/lay_body_power" style="@style/home_health_data_lay_style">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <ImageView android:src="@mipmap/icon_health_body_power" style="@style/home_health_data_icon_style" />
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_11B658" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_6748" android:layout_marginStart="@dimen/dp_4" />
+            </LinearLayout>
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3">
+                <com.ido.common.widget.textview.NumberTextView android:id="@id/tv_body_power_value" style="@style/home_health_data_value_style" />
+                <com.ido.common.view.IdoCompatTextView android:id="@id/tv_body_power_unit" style="@style/home_health_data_unit_style" />
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size16sp" android:id="@id/tv_body_power_no_data" android:text="@string/key_2242" style="@style/home_health_data_value_style" />
+            </LinearLayout>
+        </LinearLayout>
+        <com.ido.common.view.IdoCompatTextView android:id="@id/tv_body_power_state" android:text="" style="@style/home_health_data_state_style" />
+        <ImageView style="@style/home_health_data_arrow_style" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>

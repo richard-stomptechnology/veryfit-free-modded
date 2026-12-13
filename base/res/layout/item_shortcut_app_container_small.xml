@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:background="@drawable/bg_shortcut_app_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginRight="@dimen/sw_dp_25">
+        <include layout="@layout/layout_shortcut_app_icon_name" />
+        <ViewStub android:id="@id/vsContainer" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <ImageView android:layout_gravity="right|top" android:id="@id/ivDeleteShortcutApp" android:background="@color/translate" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_15" android:src="@mipmap/icon_shorcut_app_delete" />
+</FrameLayout>

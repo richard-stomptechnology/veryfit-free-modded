@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/sw_dp_20" android:width="@dimen/sw_dp_20">
+        <shape>
+            <solid android:color="@color/black" />
+            <corners android:radius="@dimen/sw_dp_10" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/sw_dp_16" android:width="@dimen/sw_dp_16">
+        <shape>
+            <solid android:color="@color/white" />
+            <corners android:radius="@dimen/sw_dp_10" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/sw_dp_2" android:width="@dimen/sw_dp_12">
+        <shape>
+            <solid android:color="@color/black" />
+            <corners android:radius="@dimen/sw_dp_1" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/sw_dp_12" android:width="@dimen/sw_dp_2">
+        <shape>
+            <solid android:color="@color/black" />
+            <corners android:radius="@dimen/sw_dp_1" />
+        </shape>
+    </item>
+</layer-list>

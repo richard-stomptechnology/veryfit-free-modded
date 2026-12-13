@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_fitness" android:paddingTop="@dimen/sw_dp_22" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_88" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <com.ido.life.customview.FitnessCircleView2 android:layout_gravity="center_vertical" android:id="@id/fitness_circle_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:rotation="237.0" android:layout_marginEnd="@dimen/sw_dp_10" app:fitness_out_circle_radius="@dimen/sw_dp_16" app:fitness_out_circle_space_angle="0" app:fitness_out_circle_stroke_width="@dimen/sw_dp_6" app:fitness_out_top_animation_duration="1500" app:fitness_out_top_circle_bg_end_color="#66f8d449" app:fitness_out_top_circle_bg_start_color="#66f8d449" app:fitness_out_top_circle_end_color="#fed20d" app:fitness_out_top_circle_start_color="#f99e0f" app:fitness_out_top_progress="10" app:layout_constraintEnd_toEndOf="@id/fitness_circle_view" app:layout_constraintTop_toTopOf="@id/fitness_circle_view" />
+        <com.ido.life.customview.FitnessCircleView2 android:layout_gravity="center_vertical" android:id="@id/fitness_circle_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:rotation="122.0" android:layout_marginStart="@dimen/sw_dp_10" app:fitness_out_circle_radius="@dimen/sw_dp_16" app:fitness_out_circle_space_angle="0" app:fitness_out_circle_stroke_width="@dimen/sw_dp_6" app:fitness_out_top_animation_duration="1500" app:fitness_out_top_circle_bg_end_color="#6652acec" app:fitness_out_top_circle_bg_start_color="#6652acec" app:fitness_out_top_circle_end_color="#14b6f2" app:fitness_out_top_circle_start_color="#5451e1" app:fitness_out_top_progress="0" app:layout_constraintStart_toStartOf="@id/fitness_circle_view" app:layout_constraintTop_toTopOf="@id/fitness_circle_view" />
+        <com.ido.life.customview.FitnessCircleView2 android:layout_gravity="center_vertical" android:id="@id/fitness_circle_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fitness_out_circle_radius="@dimen/sw_dp_16" app:fitness_out_circle_space_angle="0" app:fitness_out_circle_stroke_width="@dimen/sw_dp_6" app:fitness_out_top_animation_duration="1500" app:fitness_out_top_circle_bg_end_color="#66fc463d" app:fitness_out_top_circle_bg_start_color="#66fc463d" app:fitness_out_top_circle_end_color="#ff802d" app:fitness_out_top_circle_start_color="#ff4f4f" app:fitness_out_top_progress="0" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_calorie" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_10">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/home_calorie_icon" />
+            <com.ido.common.widget.textview.NumberTextView android:id="@id/tv_calorie" android:text="0" style="@style/home_fitness_value_style" />
+        </LinearLayout>
+        <TextView android:textColor="@color/color_FC463D" android:id="@id/tv_calorie_target" style="@style/home_fitness_target_style" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_exercise" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_17">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/home_exercise_icon" />
+            <com.ido.common.widget.textview.NumberTextView android:textColor="@color/color_F8D449" android:id="@id/tv_exercise" android:text="0" style="@style/home_fitness_value_style" />
+        </LinearLayout>
+        <TextView android:textColor="@color/color_F8D449" android:id="@id/tv_exercise_target" style="@style/home_fitness_target_style" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_walk" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_17">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/home_walk_icon" />
+            <com.ido.common.widget.textview.NumberTextView android:textColor="@color/color_52ACEC" android:id="@id/tv_walk" android:text="0" style="@style/home_fitness_value_style" />
+        </LinearLayout>
+        <TextView android:textColor="@color/color_66BDEC" android:id="@id/tv_walk_target" style="@style/home_fitness_target_style" />
+    </LinearLayout>
+    <ImageView android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/home_arrow_right" />
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

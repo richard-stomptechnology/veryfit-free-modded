@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorFrameLayout android:id="@id/title_bar" android:tag="layout/widget_title_sport_bar_new_0" android:background="@color/com_color_transparent" android:paddingTop="@dimen/sw_dp_40" android:paddingBottom="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.life.module.view.imageview.ThemeMainColorFilterImageView android:layout_gravity="start|center" android:id="@id/title_leftBtn" android:background="@color/translate" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/arrow_left" android:paddingStart="@dimen/sw_dp_21" android:paddingEnd="20.0dp" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:layout_gravity="center" android:id="@id/title_text" android:layout_marginStart="100.0dp" android:layout_marginEnd="100.0dp" style="@style/text_max_black" />
+    <com.ido.life.module.view.imageview.ThemeMainColorFilterImageView android:layout_gravity="end|center" android:id="@id/iv_share" android:visibility="gone" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/share" android:layout_marginEnd="@dimen/size50dp" />
+    <com.ido.life.module.view.imageview.ThemeMainColorFilterImageView android:layout_gravity="end|center" android:id="@id/title_rightBtn" android:paddingLeft="10.0dp" android:paddingRight="@dimen/sw_dp_10" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_sport_black_more" />
+</com.ido.common.view.layout.ThemeBgColorFrameLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_root" android:paddingTop="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/black" android:id="@id/mtv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.6" />
+    <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_3">
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size32sp" android:textColor="@color/black" android:id="@id/mtv_value_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/black" android:id="@id/mtv_unit_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.6" android:layout_marginStart="@dimen/sw_dp_3" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size32sp" android:textColor="@color/black" android:id="@id/mtv_value_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="--" android:layout_marginStart="@dimen/sw_dp_3" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/black" android:id="@id/mtv_unit_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:alpha="0.6" android:layout_marginStart="@dimen/sw_dp_3" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:tag="layout/item_dial_time_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_82868F" android:gravity="center_vertical" android:id="@id/rtv_time" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_54" android:layout_marginStart="@dimen/sw_dp_24" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/rb_select_icon" android:background="@mipmap/icon_checkbox_unchecked" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_24" app:layout_constraintBottom_toBottomOf="@id/rtv_time" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="@id/rtv_time" />
+    <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginStart="@dimen/sw_dp_24" app:layout_constraintTop_toBottomOf="@id/rtv_time" />
+</androidx.constraintlayout.widget.ConstraintLayout>

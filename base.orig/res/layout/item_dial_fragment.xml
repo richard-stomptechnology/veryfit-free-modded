@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_dial_item_parent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_type" android:layout_height="@dimen/sw_dp_30" android:layout_marginBottom="@dimen/sw_dp_5" app:has_bottom_divider="false" app:has_left_icon="false" app:has_right_icon="true" app:is_title_bold="true" app:title="最新上线" style="@style/style_function_item" />
+    <HorizontalScrollView android:id="@id/dial_horizontalScrollview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:overScrollMode="never">
+        <LinearLayout android:orientation="horizontal" android:id="@id/layout_dial_img" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingEnd="@dimen/sw_dp_15" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_12" />
+    </HorizontalScrollView>
+</LinearLayout>

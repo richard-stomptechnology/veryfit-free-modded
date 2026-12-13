@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TableLayout android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:padding="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:stretchColumns="0,1,2"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TableRow>
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:text="@string/key_132" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:text="@string/key_302" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:gravity="center" android:text="@string/key_779" />
+    </TableRow>
+    <TableRow android:gravity="center">
+        <com.ido.life.customview.viewgroup.CustomValueUnitView android:gravity="center" android:id="@id/item_step" app:unit_text="@string/key_5146" app:value_text="--" />
+        <com.ido.life.customview.viewgroup.CustomValueUnitView android:gravity="center" android:id="@id/item_calorie" app:unit_text="@string/key_5125" app:value_text="--" />
+        <com.ido.life.customview.viewgroup.CustomValueUnitView android:gravity="center" android:id="@id/item_heart_rate" app:unit_text="@string/device_heart_rate_unit" app:value_text="--" />
+    </TableRow>
+</TableLayout>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_AAAFB9" android:id="@id/tvGroupTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_8" />
+    <RelativeLayout android:id="@id/rlContent" android:paddingLeft="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_66">
+        <ImageView android:id="@id/ivMotionIcon" android:background="@drawable/bg_131825_corners_30dp" android:padding="@dimen/sw_dp_2" android:visibility="visible" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:layout_marginRight="@dimen/sw_dp_10" android:src="@mipmap/icon_sport_type_home_detail_4" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:tint="@color/color_B0FF50" />
+        <TextView android:textSize="@dimen/size16sp" android:textColor="@color/selector_black_cfd0d3_text" android:ellipsize="end" android:id="@id/tvMotionName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:maxLines="1" android:layout_toLeftOf="@id/ivOptIcon" android:layout_toRightOf="@id/ivMotionIcon" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivOptIcon" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/icon_motion_type_add" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+        <View android:id="@id/vDivider" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginRight="@dimen/sw_dp_16" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

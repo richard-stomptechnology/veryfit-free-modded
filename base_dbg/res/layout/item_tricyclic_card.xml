@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_item" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:id="@id/card_out" android:layout_marginLeft="@dimen/sw_dp_10" android:layout_marginRight="@dimen/sw_dp_10" app:cardBackgroundColor="@color/white" style="@style/style_home_card">
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_17" android:layout_marginRight="@dimen/sw_dp_20">
+            <com.ido.life.customview.maincard.MainTriCyclicView android:layout_gravity="center_vertical" android:id="@id/tricyclic_progress_circle" android:layout_width="@dimen/sw_dp_90" android:layout_height="@dimen/sw_dp_90" android:layout_alignParentRight="true" android:layout_centerVertical="true" app:tricyclic_background_color="@color/color_000000" app:tricyclic_calorieprogress_background_color="@color/color_1FE60012" app:tricyclic_calorieprogress_end_color="@color/color_FF7E4B" app:tricyclic_calorieprogress_start_color="@color/color_FD3C18" app:tricyclic_center_img="@mipmap/home_steps" app:tricyclic_icon_padding_bottom="@dimen/sw_dp_0" app:tricyclic_icon_padding_left="@dimen/sw_dp_0" app:tricyclic_icon_padding_right="@dimen/sw_dp_0" app:tricyclic_icon_padding_top="@dimen/sw_dp_0" app:tricyclic_progress="0" app:tricyclic_progress_indeterminate_width="@dimen/sw_dp_10" app:tricyclic_progress_max="100" app:tricyclic_progress_shader_enable="true" app:tricyclic_progress_width="@dimen/sw_dp_0" app:tricyclic_timeprogress="0" app:tricyclic_timeprogress_background_color="@color/color_1F14DA0B" app:tricyclic_timeprogress_end_color="@color/color_9DFF55" app:tricyclic_timeprogress_start_color="@color/color_00BE47" app:tricyclic_walkprogress="0" app:tricyclic_walkprogress_background_color="@color/color_1F00C7FF" app:tricyclic_walkprogress_end_color="@color/color_3AE5FF" app:tricyclic_walkprogress_start_color="@color/color_079BEC" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:layout_marginBottom="@dimen/sw_dp_18">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_42">
+                    <ImageView android:background="@mipmap/home_calorie_icon" android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" />
+                    <TextView android:textSize="@dimen/size30sp" android:textColor="@color/color_E83D1D" android:id="@id/calorie_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_13" android:text="110" />
+                    <RelativeLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_2" android:layout_marginBottom="@dimen/sw_dp_2">
+                        <TextView android:textSize="@dimen/size10sp" android:textColor="@color/color_FBBAAE" android:id="@id/calorie_add_num" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+453" />
+                        <TextView android:textSize="@dimen/size18sp" android:textColor="@color/color_E83D1D" android:id="@id/calorie_target_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/453" android:layout_below="@id/calorie_add_num" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_42">
+                    <ImageView android:background="@mipmap/home_time_icon" android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" />
+                    <TextView android:textSize="@dimen/size30sp" android:textColor="@color/color_00BE47" android:id="@id/sport_time_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_13" android:text="0" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_2" android:layout_marginBottom="@dimen/sw_dp_2">
+                        <TextView android:textSize="@dimen/size10sp" android:textColor="@color/color_00BE47" android:id="@id/sport_time_add_num" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+453" />
+                        <TextView android:textSize="@dimen/size18sp" android:textColor="@color/color_00BE47" android:id="@id/sport_target_time_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/453" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_42">
+                    <ImageView android:background="@mipmap/home_walk_icon" android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" />
+                    <TextView android:textSize="@dimen/size30sp" android:textColor="@color/color_079BEC" android:id="@id/sport_walk_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_13" android:text="0" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_2" android:layout_marginBottom="@dimen/sw_dp_2">
+                        <TextView android:textSize="@dimen/size10sp" android:textColor="@color/color_079BEC" android:id="@id/sport_walk_add_num" android:visibility="invisible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="+453" />
+                        <TextView android:textSize="@dimen/size18sp" android:textColor="@color/color_079BEC" android:id="@id/sport_target_walk_num" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/453" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </RelativeLayout>
+    </com.ido.life.customview.cardview.CustomCardView>
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_breathing_training_set_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_9866" android:layout_marginStart="@dimen/sw_dp_15" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_breathing_pattern" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_breathing_rhythm" app:has_bottom_divider="false" app:has_bottom_divider_two="true" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_9867" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_breathing_time_long" android:visibility="gone" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_9870" style="@style/style_function_item" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_2477" android:layout_marginStart="@dimen/sw_dp_15" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_more_setting" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_breath_sound" app:has_bottom_divider="false" app:has_bottom_divider_two="true" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_9871" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_breathing_vibration" android:visibility="gone" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_9872" style="@style/style_function_item" />
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_music" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_bg_music" app:has_bottom_divider="false" app:has_bottom_divider_two="true" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_9873" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_music" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_2776" style="@style/style_function_item" />
+            </LinearLayout>
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_steady_on_screen" android:layout_marginTop="@dimen/sw_dp_12" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_9874" style="@style/style_function_item" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

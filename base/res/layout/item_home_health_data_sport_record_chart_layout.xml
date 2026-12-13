@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="left|center" android:orientation="horizontal" android:id="@id/lay_sport_record" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/img_sport_record" android:padding="@dimen/sw_dp_4" android:visibility="gone" android:layout_width="@dimen/sw_dp_42" android:layout_height="@dimen/sw_dp_42" app:tint="@color/color_2AC318" />
+    <TextView android:textColor="@color/color_2AC318" android:ellipsize="end" android:id="@id/tv_sport_record" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" />
+</LinearLayout>

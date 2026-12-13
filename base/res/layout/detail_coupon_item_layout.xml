@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:id="@id/ll_coupon_message" android:tag="layout/detail_coupon_item_layout_0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/ll_coupon_parent" android:background="@drawable/bg_1aff4a00_corners_8dp" android:paddingTop="@dimen/sw_dp_2" android:paddingBottom="@dimen/sw_dp_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_4">
+        <TextView android:textSize="@dimen/size10sp" android:textStyle="bold" android:textColor="@color/color_FF4A00" android:id="@id/tv_post_coupon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_10630" />
+        <TextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_FF4A00" android:id="@id/tv_with_coupon_state" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorRedTextView android:textSize="@dimen/size15sp" android:id="@id/mtvPoints" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_4" />
+    <androidx.legacy.widget.Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <ImageView android:id="@id/image_coupon_tips" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/icon_body_power_tip" />
+</LinearLayout>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_device_wallpaper_market" android:tag="layout/fragment_device_wallpaper_market_entrance_0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_72" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/sw_dp_100" android:text="@string/key_113471" />
+    <ImageView android:id="@id/image_device_wallpaper_new" android:visibility="gone" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/icon_device_upgrade_new" android:layout_marginStart="@dimen/sw_dp_4" />
+    <androidx.legacy.widget.Space android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/layout_device_wallpaper" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="@dimen/sw_dp_42" android:layout_height="wrap_content">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_device_wallpaper_one" android:padding="@dimen/sw_dp_2" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_48" android:layout_marginTop="@dimen/sw_dp_7" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_device_wallpaper_one" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/device_wallpaper_pb_one" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_one" android:visibility="gone" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_15" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="@dimen/sw_dp_42" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_device_wallpaper_two" android:padding="@dimen/sw_dp_2" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_48" android:layout_marginTop="@dimen/sw_dp_7" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_device_wallpaper_two" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/device_wallpaper_pb_two" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_two" android:visibility="gone" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_15" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="@dimen/sw_dp_42" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4">
+            <FrameLayout android:orientation="vertical" android:id="@id/lay_wallpaper_watch_three" android:padding="@dimen/sw_dp_2" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_48" android:layout_marginTop="@dimen/sw_dp_7" app:layout_constraintTop_toTopOf="parent">
+                <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_device_wallpaper_three" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:adjustViewBounds="true" />
+                <ProgressBar android:layout_gravity="center" android:id="@id/device_wallpaper_pb_three" android:visibility="gone" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:indeterminateDrawable="@drawable/shape_dial_progress" android:alpha="0.7" />
+            </FrameLayout>
+            <ImageView android:id="@id/image_vip_three" android:visibility="gone" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_15" android:src="@mipmap/icon_vip" android:layout_marginEnd="@dimen/sw_dp_1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </LinearLayout>
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/device_arrow_right_grey" android:layout_marginStart="@dimen/sw_dp_11" />
+</LinearLayout>

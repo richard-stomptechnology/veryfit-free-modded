@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/fragment_version_ipgrade_dialog_0" android:background="@color/translate" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ViewStub android:id="@id/vs_new_version" android:layout="@layout/item_vs_new_version_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/vs_new_version_logo" android:layout="@layout/item_vs_new_version_logo_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/vs_new_version_theme_exchange" android:layout="@layout/item_vs_new_version_theme_exchange_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/vs_new_version_operating_experience" android:layout="@layout/item_vs_new_version_operating_experience_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+        <ViewStub android:id="@id/vs_new_version_layout_optimization" android:layout="@layout/item_vs_new_version_layout_optimization_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </RelativeLayout>
+    <ImageView android:id="@id/image_close" android:layout_width="@dimen/sw_dp_26" android:layout_height="@dimen/sw_dp_26" android:layout_marginTop="@dimen/sw_dp_19" android:src="@mipmap/icon_dialog_close_new" />
+</LinearLayout>

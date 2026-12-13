@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/lay_tip_bottom" android:layout_width="wrap_content" android:layout_height="0.0dp" android:layout_weight="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_top" android:background="@color/color_E1E4EB" android:layout_width="@dimen/sw_dp_1" android:layout_height="0.0dp" android:layout_weight="1.0" />
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_middle" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_bottom" android:background="@color/color_E1E4EB" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+</LinearLayout>

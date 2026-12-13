@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/layout_pic_edit" android:tag="layout/layout_wallpaper_dial_edit_0" android:layout_width="@dimen/sw_dp_130" android:layout_height="@dimen/sw_dp_146"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.ido.life.customview.CircleImageView android:id="@id/iv_dial_circle_edit" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_wallpaper_dial_edit" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" android:layout_centerVertical="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_wallpaper_dial_bg_edit" android:background="@drawable/shape_watch_wallpaper_black_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_dial_widget_edit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_10" android:layout_alignEnd="@id/iv_wallpaper_dial_bg_edit">
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_time_edit" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_2" />
+            <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_dial_function_edit" android:background="@drawable/bg_dial_function_dash" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_10" android:paddingEnd="@dimen/sw_dp_10" />
+        </LinearLayout>
+    </RelativeLayout>
+</FrameLayout>

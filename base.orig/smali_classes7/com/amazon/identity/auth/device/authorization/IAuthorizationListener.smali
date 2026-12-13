@@ -1,0 +1,46 @@
+.class public interface abstract Lcom/amazon/identity/auth/device/authorization/IAuthorizationListener;
+.super Ljava/lang/Object;
+.source "IAuthorizationListener.java"
+
+# interfaces
+.implements Landroid/os/IInterface;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/amazon/identity/auth/device/authorization/IAuthorizationListener$_Parcel;,
+        Lcom/amazon/identity/auth/device/authorization/IAuthorizationListener$Stub;,
+        Lcom/amazon/identity/auth/device/authorization/IAuthorizationListener$Default;
+    }
+.end annotation
+
+
+# static fields
+.field public static final DESCRIPTOR:Ljava/lang/String; = "com.amazon.identity.auth.device.authorization.IAuthorizationListener"
+
+
+# virtual methods
+.method public abstract onCancel(Landroid/os/Bundle;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract onError(Lcom/amazon/identity/auth/device/IAuthError;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method
+
+.method public abstract onSuccess(Landroid/os/Bundle;)V
+    .annotation system Ldalvik/annotation/Throws;
+        value = {
+            Landroid/os/RemoteException;
+        }
+    .end annotation
+.end method

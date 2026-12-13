@@ -1,0 +1,72 @@
+.class public final Lcom/google/android/exoplayer2/effect/RgbAdjustment;
+.super Ljava/lang/Object;
+.source "RgbAdjustment.java"
+
+# interfaces
+.implements Lcom/google/android/exoplayer2/effect/RgbMatrix;
+
+
+# annotations
+.annotation system Ldalvik/annotation/MemberClasses;
+    value = {
+        Lcom/google/android/exoplayer2/effect/RgbAdjustment$Builder;
+    }
+.end annotation
+
+.annotation runtime Ljava/lang/Deprecated;
+.end annotation
+
+
+# instance fields
+.field private final rgbMatrix:[F
+
+
+# direct methods
+.method private constructor <init>([F)V
+    .locals 0
+
+    .line 102
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    .line 103
+    iput-object p1, p0, Lcom/google/android/exoplayer2/effect/RgbAdjustment;->rgbMatrix:[F
+
+    return-void
+.end method
+
+.method synthetic constructor <init>([FLcom/google/android/exoplayer2/effect/RgbAdjustment$1;)V
+    .locals 0
+
+    .line 36
+    invoke-direct {p0, p1}, Lcom/google/android/exoplayer2/effect/RgbAdjustment;-><init>([F)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public getMatrix(JZ)[F
+    .locals 0
+
+    .line 108
+    iget-object p1, p0, Lcom/google/android/exoplayer2/effect/RgbAdjustment;->rgbMatrix:[F
+
+    return-object p1
+.end method
+
+.method public isNoOp(II)Z
+    .locals 0
+
+    .line 113
+    iget-object p1, p0, Lcom/google/android/exoplayer2/effect/RgbAdjustment;->rgbMatrix:[F
+
+    invoke-static {}, Lcom/google/android/exoplayer2/util/GlUtil;->create4x4IdentityMatrix()[F
+
+    move-result-object p2
+
+    invoke-static {p1, p2}, Ljava/util/Arrays;->equals([F[F)Z
+
+    move-result p1
+
+    return p1
+.end method

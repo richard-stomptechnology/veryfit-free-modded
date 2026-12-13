@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorFrameLayout android:orientation="vertical" android:tag="layout/activity_world_time_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:layout_below="@id/layout_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:paddingLeft="@dimen/sw_dp_16" android:paddingTop="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_16" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:nestedScrollingEnabled="false" />
+                <com.ido.common.view.textview.ThemeColorFourTextView android:textSize="13.0sp" android:textColor="@color/color_A9ABAC" android:id="@id/tvMaxCity" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginRight="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_120" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <include android:id="@id/layout_load_failed" layout="@layout/layout_load_failed" />
+        <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" app:loadingText="@string/key_1485" />
+    </RelativeLayout>
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/white" android:gravity="center" android:layout_gravity="center|bottom" android:id="@id/tvAdd" android:visibility="visible" android:layout_width="@dimen/sw_dp_200" android:layout_height="@dimen/sw_dp_50" android:layout_marginTop="@dimen/sw_dp_38" android:layout_marginBottom="@dimen/sw_dp_46" android:text="@string/key_1110" />
+</com.ido.common.view.layout.ThemeBgColorFrameLayout>

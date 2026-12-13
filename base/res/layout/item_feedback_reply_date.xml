@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <View android:background="@color/color_C3C3D2" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/divider_height" android:layout_marginEnd="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="@id/tv_date" app:layout_constraintEnd_toStartOf="@id/tv_date" app:layout_constraintTop_toTopOf="@id/tv_date" />
+    <View android:background="@color/color_C3C3D2" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/divider_height" android:layout_marginStart="@dimen/dp_10" app:layout_constraintBottom_toBottomOf="@id/tv_date" app:layout_constraintStart_toEndOf="@id/tv_date" app:layout_constraintTop_toTopOf="@id/tv_date" />
+</androidx.constraintlayout.widget.ConstraintLayout>

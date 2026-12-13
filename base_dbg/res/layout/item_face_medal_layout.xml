@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_medal" android:paddingBottom="@dimen/sw_dp_3" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_medal" android:layout_width="@dimen/sw_dp_65" android:layout_height="@dimen/sw_dp_65" />
+    <TextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:textColor="@color/white" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="@dimen/sw_dp_55" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" />
+    <TextView android:id="@id/tv_state" android:background="@drawable/shape_rectangle_white_4_corner" android:layout_width="@dimen/sw_dp_8" android:layout_height="@dimen/sw_dp_4" android:layout_marginTop="@dimen/sw_dp_3" />
+</LinearLayout>

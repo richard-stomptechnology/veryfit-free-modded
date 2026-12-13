@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/activity_search_bpm_0" android:paddingBottom="@dimen/sw_dp_30" android:layout_width="match_parent" android:layout_height="match_parent" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_44" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_back" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/arrow_left" android:tint="@color/color_4E4F59" android:layout_centerVertical="true" android:backgroundTint="@color/white" />
+        <com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size14sp" android:gravity="center" android:id="@id/device_scan_qr" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:drawableStart="@mipmap/icon_scan_qr" android:layout_alignParentEnd="true" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_FF131825" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_85" />
+        </LinearLayout>
+    </RelativeLayout>
+    <RelativeLayout android:id="@id/layout_search" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_232" android:layout_marginTop="@dimen/sw_dp_12">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_searching" android:layout_width="@dimen/sw_dp_222" android:layout_height="@dimen/sw_dp_222" android:scaleType="fitXY" android:layout_centerInParent="true" />
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_research" android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_82" android:src="@mipmap/icon_research" android:layout_centerInParent="true" />
+        <com.ido.common.view.textview.ThemeColorFourTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A8A9B5" android:id="@id/tv_research" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1720" android:layout_below="@id/iv_research" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_FF131825" android:id="@id/tv_state" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_1721" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_20" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="#82868f" android:id="@id/tv_tip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_9780" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_20" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginTop="@dimen/sw_dp_15" android:layout_weight="1.0">
+        <androidx.core.widget.NestedScrollView android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+            <include android:id="@id/include_bpm_search_failed_tip" layout="@layout/include_bpm_search_failed_tip" />
+        </androidx.core.widget.NestedScrollView>
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_device" android:paddingBottom="@dimen/sw_dp_3" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:overScrollMode="never" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_20" />
+        <View android:id="@id/view_mask_layer_top" android:background="@drawable/shape_device_search_mask_layer_bg" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_21" />
+        <View android:id="@id/view_mask_layer_bottom" android:background="@drawable/shape_device_search_mask_layer_bg" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_21" android:layout_alignParentBottom="true" android:rotation="180.0" />
+    </RelativeLayout>
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_FF131825" android:id="@id/tv_not_bind" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1717" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

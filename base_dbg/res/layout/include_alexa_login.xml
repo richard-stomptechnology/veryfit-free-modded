@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/loginedLayout" android:tag="layout/include_alexa_login_0" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/languageLayout" android:background="@drawable/shape_spinner_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10" android:layout_marginBottom="@dimen/sw_dp_20">
+        <com.ido.life.module.alexa.SpinnerTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/black" android:gravity="center_vertical" android:id="@id/languageSpinner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/sw_dp_200" android:minHeight="@dimen/sw_dp_44" android:drawablePadding="@dimen/sw_dp_5" android:paddingStart="@dimen/sw_dp_14" />
+        <ImageView android:layout_gravity="center_vertical" android:id="@id/arrowImg" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/arrow_down" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+    </LinearLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:id="@id/audioTipLayout" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_545657" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4112" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:src="@mipmap/ic_amzon_alexa" />
+                <com.ido.life.module.alexa.AlexaTextView android:id="@id/timerTipsTv" android:text="@string/key_4114" style="@style/alexa_tips_style" />
+                <com.ido.life.module.alexa.AlexaTextView android:id="@id/alarmTipsTv" android:text="@string/key_1453" style="@style/alexa_tips_style" />
+                <com.ido.life.module.alexa.AlexaTextView android:id="@id/HRTipsTv" android:visibility="gone" android:text="@string/alexa_voice_op_step_3" style="@style/alexa_tips_style" />
+                <com.ido.life.module.alexa.AlexaTextView android:id="@id/sportTipsTv" android:visibility="gone" android:text="@string/alexa_voice_op_step_4" style="@style/alexa_tips_style" />
+                <com.ido.life.module.alexa.AlexaTextView android:id="@id/shoppingListTipsTv" android:text="@string/key_4115" style="@style/alexa_tips_style" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_545657" android:id="@id/alexaSmartHomeTipTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_2421" android:lineSpacingExtra="@dimen/sw_dp_2" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_545657" android:id="@id/alexaAppTipTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_4113" android:lineSpacingExtra="@dimen/sw_dp_2" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/widget_left_middle_right_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true">
+        <com.ido.common.widget.textview.RegularTextView android:gravity="left" android:id="@id/option_start_text" android:text="@string/key_988" style="@style/style_left_middle_right" />
+        <com.ido.common.widget.textview.RegularTextView android:id="@id/option_middle_text" android:text="@string/key_988" style="@style/style_left_middle_right" />
+        <com.ido.common.widget.textview.RegularTextView android:gravity="right" android:id="@id/option_end_text" android:text="@string/key_988" style="@style/style_left_middle_right" />
+    </LinearLayout>
+</RelativeLayout>

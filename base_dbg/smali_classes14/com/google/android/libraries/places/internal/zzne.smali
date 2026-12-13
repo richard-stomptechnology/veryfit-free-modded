@@ -1,0 +1,13 @@
+.class final Lcom/google/android/libraries/places/internal/zzne;
+.super Lcom/google/android/libraries/places/internal/zznf;
+.source "com.google.android.libraries.places:places@@3.5.0"
+
+
+# direct methods
+.method constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Lcom/google/android/libraries/places/internal/zznf;-><init>()V
+
+    return-void
+.end method

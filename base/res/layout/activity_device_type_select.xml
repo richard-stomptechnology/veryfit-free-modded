@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_device_type_select_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:tag="binding_1" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent">
+            <include layout="@layout/layout_common_title" />
+            <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="32.0dp" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_113609" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+                <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:id="@id/goWatchLayout" android:padding="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <ImageView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_60" android:src="@mipmap/ic_watch_type" />
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_gravity="center_vertical" android:id="@id/goWatch" android:tag="0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9741" android:layout_marginStart="@dimen/sw_dp_22" />
+                </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+                <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:id="@id/goPulseBandLayout" android:padding="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <ImageView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_60" android:src="@mipmap/ic_smart_pulse_type" />
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_gravity="center_vertical" android:id="@id/goPulseBand" android:tag="0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_114774" android:layout_marginStart="@dimen/sw_dp_22" />
+                </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+                <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:id="@id/goSmartRingLayout" android:padding="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <ImageView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_60" android:src="@mipmap/ic_smart_ring_type" />
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_gravity="center_vertical" android:id="@id/goSmartRing" android:tag="0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113610" android:layout_marginStart="@dimen/sw_dp_22" />
+                </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_274" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+                <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:id="@id/goWeighingScaleLayout" android:padding="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <ImageView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_60" android:src="@mipmap/ic_ws_type" />
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_gravity="center_vertical" android:id="@id/goWeighingScale" android:tag="1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9742" android:layout_marginStart="@dimen/sw_dp_22" />
+                </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+                <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:id="@id/goBPMLayout" android:padding="@dimen/sw_dp_22" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <ImageView android:layout_width="@dimen/sw_dp_60" android:layout_height="@dimen/sw_dp_60" android:src="@mipmap/ic_bpm_device_list" />
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_gravity="center_vertical" android:id="@id/goBPM" android:tag="2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9743" android:layout_marginStart="@dimen/sw_dp_22" />
+                </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+                <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_FF131825" android:layout_gravity="center_horizontal" android:id="@id/mTvNotBind" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_50" android:text="@string/key_1717" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

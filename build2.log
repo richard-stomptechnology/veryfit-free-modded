@@ -1,0 +1,23 @@
+I: Using Apktool 3.0.1 on com.watch.life.apk with 8 threads
+I: smali_classes10 has not changed.
+I: smali_classes15 has not changed.
+I: smali_classes17 has not changed.
+I: smali_classes14 has not changed.
+I: smali_classes12 has not changed.
+I: smali has not changed.
+I: smali_classes13 has not changed.
+I: smali_classes11 has not changed.
+I: smali_classes3 has not changed.
+I: smali_classes16 has not changed.
+I: smali_classes2 has not changed.
+I: smali_classes4 has not changed.
+I: smali_classes7 has not changed.
+I: smali_classes5 has not changed.
+I: smali_classes8 has not changed.
+I: smali_classes6 has not changed.
+I: smali_classes9 has not changed.
+I: Building resources with aapt2...
+I: Building apk file...
+I: Importing assets...
+I: Importing unknown files...
+I: Built apk into: build/com.watch.life.unsigned.apk

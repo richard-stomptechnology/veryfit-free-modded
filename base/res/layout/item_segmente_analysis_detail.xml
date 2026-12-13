@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/llSegmentedDetailRow" android:background="@drawable/bg_14ff4826_9_conner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_18" android:layout_marginTop="@dimen/sw_dp_6"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:gravity="center" android:id="@id/tvCircle" android:text="--" android:textAlignment="center" style="@style/style_sa_sport_detail_item_content" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:gravity="center" android:id="@id/timeLongValue" android:text="--" android:textAlignment="center" style="@style/style_sa_sport_detail_item_content" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/llDetailDynamicValueSlots" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="4.0" />
+</LinearLayout>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list android:opacity="transparent" android:autoMirrored="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background" android:height="@dimen/sw_dp_6" android:width="@dimen/sw_dp_59" android:left="@dimen/sw_dp_0">
+        <shape>
+            <corners android:topLeftRadius="@dimen/sw_dp_3" android:bottomLeftRadius="@dimen/sw_dp_3" />
+            <solid android:color="@color/color_9AE4F4" />
+        </shape>
+    </item>
+    <item android:id="@android:id/background" android:height="@dimen/sw_dp_6" android:width="@dimen/sw_dp_59" android:left="@dimen/sw_dp_60">
+        <shape>
+            <solid android:color="@color/color_67DAF4" />
+        </shape>
+    </item>
+    <item android:id="@android:id/background" android:height="@dimen/sw_dp_6" android:width="@dimen/sw_dp_59" android:left="@dimen/sw_dp_120">
+        <shape>
+            <solid android:color="@color/color_3DB6F1" />
+        </shape>
+    </item>
+    <item android:id="@android:id/background" android:height="@dimen/sw_dp_6" android:width="@dimen/sw_dp_59" android:left="@dimen/sw_dp_180">
+        <shape>
+            <corners android:topRightRadius="@dimen/sw_dp_3" android:bottomRightRadius="@dimen/sw_dp_3" />
+            <solid android:color="@color/color_079BEC" />
+        </shape>
+    </item>
+</layer-list>

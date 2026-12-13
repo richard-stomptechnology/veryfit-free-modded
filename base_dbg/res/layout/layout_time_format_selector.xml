@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/radio_group" android:padding="@dimen/sw_dp_3" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.RegularRadioButton android:textColor="@color/selector_detail_tab_color" android:id="@id/rrb_day" android:padding="@dimen/sw_dp_6" android:checked="true" android:text="@string/key_6630" android:textAllCaps="false" style="@style/tab_style" />
+        <com.ido.life.customview.RegularRadioButton android:textSize="@dimen/size15sp" android:textColor="@color/selector_detail_tab_color" android:id="@id/rrb_week" android:padding="@dimen/sw_dp_6" android:text="@string/key_931" android:textAllCaps="false" style="@style/tab_style" />
+        <com.ido.life.customview.RegularRadioButton android:textSize="@dimen/size15sp" android:textColor="@color/selector_detail_tab_color" android:id="@id/rrb_month" android:padding="@dimen/sw_dp_6" android:text="@string/key_858" android:textAllCaps="false" style="@style/tab_style" />
+        <com.ido.life.customview.RegularRadioButton android:textSize="@dimen/size15sp" android:textColor="@color/selector_detail_tab_color" android:id="@id/rrb_year" android:padding="@dimen/sw_dp_6" android:text="@string/key_396" android:textAllCaps="false" style="@style/tab_style" />
+    </RadioGroup>
+    <View android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginTop="@dimen/sw_dp_5" android:layout_below="@id/radio_group" />
+</RelativeLayout>

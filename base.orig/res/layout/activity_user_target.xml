@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:tag="layout/activity_user_target_0" android:background="@color/com_color_white" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/widget_title_bar" layout="@layout/widget_title_bar" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_4E4F59" android:id="@id/tv_set_goal_tip" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_14" android:text="@string/key_1769" android:layout_below="@id/title_bar" />
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_20" android:layout_marginTop="@dimen/sw_dp_53" android:layout_marginRight="@dimen/sw_dp_20" android:layout_below="@id/tv_set_goal_tip">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_steps_goal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_132" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_7">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size30sp" android:textStyle="bold" android:textColor="@color/com_color_black_text" android:id="@id/tv_step" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_step_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_5" android:text="@string/key_5146" android:layout_alignBottom="@id/tv_step" android:layout_marginStart="@dimen/sw_dp_4" android:layout_toEndOf="@id/tv_step" style="@style/text_normal_black" />
+        </RelativeLayout>
+        <androidx.appcompat.widget.AppCompatSeekBar android:id="@id/seekBar_step_number" android:layout_marginTop="@dimen/sw_dp_20" android:max="100" android:splitTrack="false" style="@style/style_setting_target" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:id="@id/tv_sport_time_last" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_115" android:text="@string/key_680" />
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_7">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size30sp" android:textStyle="bold" android:textColor="@color/com_color_black_text" android:id="@id/tv_weight" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_weight_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_5" android:text="@string/key_9020" android:layout_alignBottom="@id/tv_weight" android:layout_marginStart="@dimen/sw_dp_4" android:layout_toEndOf="@id/tv_weight" style="@style/text_normal_black" />
+        </RelativeLayout>
+        <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <ImageView android:layout_gravity="center_vertical" android:id="@id/iv_minus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/set_goal_minus" android:layout_alignParentStart="true" />
+            <androidx.appcompat.widget.AppCompatSeekBar android:id="@id/seekBar_weight_goal" android:max="100" android:layout_centerVertical="true" android:paddingEnd="@dimen/sw_dp_10" android:layout_toStartOf="@id/iv_add" android:layout_toEndOf="@id/iv_minus" android:splitTrack="false" android:progressTint="@color/color_00CFFF" style="@style/style_setting_target" />
+            <ImageView android:id="@id/iv_add" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/set_goal_add" android:layout_alignParentEnd="true" />
+        </RelativeLayout>
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

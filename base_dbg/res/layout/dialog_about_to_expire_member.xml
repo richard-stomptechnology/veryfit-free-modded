@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center" android:orientation="vertical" android:paddingTop="@dimen/sw_dp_30" android:paddingBottom="@dimen/sw_dp_30" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:background="@mipmap/dialog_about_to_expire_member_bg" android:layout_width="@dimen/sw_dp_315" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_90" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+        <TextView android:textSize="@dimen/size20sp" android:textStyle="bold" android:textColor="#3e0c69" android:gravity="center" android:id="@id/tv1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_9925" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_9E7434" android:gravity="center" android:id="@id/tv2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:text="@string/key_9881" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv1" />
+        <androidx.constraintlayout.widget.Guideline android:orientation="vertical" android:id="@id/guideline_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintGuide_percent="0.5" />
+        <LinearLayout android:id="@id/ll1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_19" android:layout_marginEnd="@dimen/sw_dp_19" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv2">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/iv1" android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/icon_equity_dial" />
+                <TextView android:gravity="center" android:id="@id/tv_name1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9969" android:maxLines="2" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/iv2" android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/icon_equity_sleep_music" />
+                <TextView android:gravity="center" android:id="@id/tv_name2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9960" android:maxLines="2" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/iv3" android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/icon_equity_breathing" />
+                <TextView android:gravity="center" android:id="@id/tv_name3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_238" android:maxLines="2" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:id="@id/iv4" android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/icon_equity_buddy" />
+                <TextView android:gravity="center" android:id="@id/tv_name4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9633" android:maxLines="2" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <ImageView android:layout_width="@dimen/sw_dp_35" android:layout_height="@dimen/sw_dp_40" android:src="@mipmap/icon_equity_more" />
+                <TextView android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9878" android:maxLines="2" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:id="@id/ll_auto_info" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/ll1">
+            <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size11sp" android:textColor="@color/color_744716" android:gravity="left" android:id="@id/tvMemberDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/sw_dp_240" android:text="@string/key_114164" />
+            <ImageView android:id="@id/iv_auto_tip" android:layout_width="@dimen/sw_dp_18" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/icon_body_power_tip" android:layout_marginStart="@dimen/sw_dp_15" />
+        </LinearLayout>
+        <LinearLayout android:id="@id/lay_item_quick" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" app:layout_constraintTop_toBottomOf="@id/ll_auto_info" app:layout_goneMarginTop="@dimen/sw_dp_22">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/vip_package_list" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" />
+        </LinearLayout>
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorDialogBtnMainTextView android:textColor="@color/white" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_open_membership_price" android:background="@drawable/bg_1e2027_10_conner" android:layout_width="@dimen/sw_dp_210" android:layout_height="46.0dp" android:layout_marginTop="@dimen/sw_dp_23" android:text="@string/key_9898" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/lay_item_quick" />
+        <LinearLayout android:gravity="center" android:id="@id/ll_protocol_policy" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginHorizontal="@dimen/sw_dp_16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_open_membership_price">
+            <CheckBox android:textSize="@dimen/size12sp" android:id="@id/rb_protocol_policy" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:button="@null" android:text="" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_7" />
+            <TextView android:id="@id/tv_protocol_policy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9899" />
+        </LinearLayout>
+        <TextView android:layout_width="match_parent" android:layout_height="@dimen/dp_40" app:layout_constraintTop_toBottomOf="@id/ll_protocol_policy" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_top_expire_bg" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <ImageView android:id="@id/iv_close" android:background="@mipmap/dialog_close_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

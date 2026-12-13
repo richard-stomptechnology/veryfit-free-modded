@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_choose_avatar_new_0" android:background="@drawable/shape_rectangle_white_30_corner" android:paddingTop="@dimen/sw_dp_24" android:paddingBottom="@dimen/sw_dp_42" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_gravity="center_horizontal" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_24" android:layout_marginRight="@dimen/sw_dp_24" android:text="@string/key_2835" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_camera" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_24" android:layout_marginTop="@dimen/sw_dp_24">
+        <ImageView android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/setting_avatar_camera" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_8" android:text="@string/key_433" />
+    </LinearLayout>
+    <View android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginLeft="@dimen/sw_dp_24" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_photo" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_24">
+        <ImageView android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/setting_avatar_photo" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_8" android:text="@string/key_2839" />
+    </LinearLayout>
+</LinearLayout>

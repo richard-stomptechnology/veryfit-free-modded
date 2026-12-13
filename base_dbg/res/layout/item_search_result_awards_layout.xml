@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_medal" android:paddingTop="@dimen/sw_dp_18" android:paddingBottom="@dimen/sw_dp_18" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_101922" android:id="@id/tv_title_medal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_3599" android:singleLine="true" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:id="@id/tv_medal_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:singleLine="true" />
+    </LinearLayout>
+    <LinearLayout android:gravity="end|center" android:orientation="horizontal" android:id="@id/lay_medal_list" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <FrameLayout android:id="@id/lay_medal_one" android:layout_width="@dimen/sw_dp_55" android:layout_height="@dimen/sw_dp_56" android:layout_marginStart="@dimen/sw_dp_6">
+            <ImageView android:layout_gravity="start|bottom" android:id="@id/img_medal_one" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" />
+            <ImageView android:layout_gravity="end|top" android:id="@id/img_medal_one_new" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/icon_medal_mew" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/lay_medal_two" android:layout_width="@dimen/sw_dp_55" android:layout_height="@dimen/sw_dp_56" android:layout_marginStart="@dimen/sw_dp_6">
+            <ImageView android:layout_gravity="start|bottom" android:id="@id/img_medal_two" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" />
+            <ImageView android:layout_gravity="end|top" android:id="@id/img_medal_two_new" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/icon_medal_mew" />
+        </FrameLayout>
+        <FrameLayout android:id="@id/lay_medal_three" android:layout_width="@dimen/sw_dp_55" android:layout_height="@dimen/sw_dp_56" android:layout_marginStart="@dimen/sw_dp_6">
+            <ImageView android:layout_gravity="start|bottom" android:id="@id/img_medal_three" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" />
+            <ImageView android:layout_gravity="end|top" android:id="@id/img_medal_three_new" android:visibility="gone" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_18" android:src="@mipmap/icon_medal_mew" />
+        </FrameLayout>
+    </LinearLayout>
+    <com.ido.life.module.view.imageview.ThemeColorMainImageView style="@style/home_health_data_arrow_style" />
+</com.ido.common.view.layout.ThemeBgSixeenColorLinearLayout>

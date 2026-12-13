@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/lay_item" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:id="@id/card_out" style="@style/style_home_card">
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/home_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/lay_out" style="@style/style_home_card_lay">
+                <LinearLayout style="@style/home_card_title_layout_style">
+                    <TextView android:gravity="center_vertical" android:id="@id/tv_title" android:text="@string/key_862" style="@style/home_card_title_style" />
+                    <com.ido.life.customview.HomeIconAnimView android:id="@id/anim_view" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/lay_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                    <ImageView android:layout_gravity="right|bottom" android:id="@id/img_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/main_lifecycle" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+                    <com.ido.life.customview.LifeCycleProgressView android:layout_gravity="center" android:id="@id/progress_cycle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_12" android:minWidth="@dimen/sw_dp_58" android:minHeight="@dimen/sw_dp_58" app:life_cycle_centerImg="@mipmap/home_life_cycle" app:life_cycle_centerImg_height="@dimen/sw_dp_30" app:life_cycle_centerImg_width="@dimen/sw_dp_30" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/lay_bottom" android:padding="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A8A9B5" android:ellipsize="end" android:id="@id/tv_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.ido.life.customview.cardview.CustomCardView>
+</LinearLayout>

@@ -1,0 +1,178 @@
+.class Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/amazon/device/ads/DTBAdCallback;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;->loadInitializedAd(Landroid/content/Context;Ljava/lang/String;Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x0
+    name = null
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;
+
+.field final synthetic val$callback:Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;
+
+.field final synthetic val$context:Landroid/content/Context;
+
+
+# direct methods
+.method constructor <init>(Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;Landroid/content/Context;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "()V"
+        }
+    .end annotation
+
+    .line 1
+    iput-object p1, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->this$0:Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;
+
+    iput-object p2, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->val$callback:Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;
+
+    iput-object p3, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->val$context:Landroid/content/Context;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method synthetic lambda$onFailure$0$com-unad-sdk-core-adn-amazon-AmazonInterstitialAdapter$1(Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;Lcom/amazon/device/ads/AdError;Ljava/lang/String;)V
+    .locals 1
+
+    .line 1
+    iget-object v0, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->this$0:Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;
+
+    invoke-static {v0, p2, p3}, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;->-$$Nest$mconvertError(Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;Lcom/amazon/device/ads/AdError;Ljava/lang/String;)Lcom/unad/sdk/dto/AdError;
+
+    move-result-object p2
+
+    invoke-interface {p1, p2}, Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;->onAdFailed(Ljava/lang/Object;)V
+
+    return-void
+.end method
+
+.method public onFailure(Lcom/amazon/device/ads/AdError;)V
+    .locals 3
+
+    if-eqz p1, :cond_0
+
+    .line 3
+    invoke-virtual {p1}, Lcom/amazon/device/ads/AdError;->getMessage()Ljava/lang/String;
+
+    move-result-object v0
+
+    goto :goto_0
+
+    .line 1
+    :cond_0
+    const-string v0, "amazon unknown error"
+
+    .line 5
+    :goto_0
+    new-instance v1, Ljava/lang/StringBuilder;
+
+    const-string v2, "amazon interstitial load failed: "
+
+    invoke-direct {v1, v2}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v1, v0}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {v1}, Lcom/unad/sdk/util/Lg;->e(Ljava/lang/String;)V
+
+    .line 6
+    iget-object v1, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->this$0:Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;
+
+    invoke-static {v1}, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;->access$000(Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;)V
+
+    .line 7
+    iget-object v1, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->val$callback:Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;
+
+    if-eqz v1, :cond_1
+
+    .line 9
+    new-instance v2, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1$$ExternalSyntheticLambda0;
+
+    invoke-direct {v2, p0, v1, p1, v0}, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1$$ExternalSyntheticLambda0;-><init>(Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;Lcom/amazon/device/ads/AdError;Ljava/lang/String;)V
+
+    invoke-static {v2}, Lcom/unad/sdk/util/e;->a(Ljava/lang/Runnable;)V
+
+    :cond_1
+    return-void
+.end method
+
+.method public onSuccess(Lcom/amazon/device/ads/DTBAdResponse;)V
+    .locals 5
+
+    const/4 v0, 0x1
+
+    .line 1
+    :try_start_0
+    new-array v0, v0, [Lcom/amazon/device/ads/DTBAdInterstitial;
+
+    .line 2
+    new-instance v1, Lcom/amazon/device/ads/DTBAdInterstitial;
+
+    iget-object v2, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->val$context:Landroid/content/Context;
+
+    iget-object v3, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->this$0:Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;
+
+    iget-object v4, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->val$callback:Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;
+
+    invoke-static {v3, v0, v4}, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;->-$$Nest$mbindEventCallback(Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;[Lcom/amazon/device/ads/DTBAdInterstitial;Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;)Lcom/amazon/device/ads/DTBAdInterstitialListener;
+
+    move-result-object v3
+
+    invoke-direct {v1, v2, v3}, Lcom/amazon/device/ads/DTBAdInterstitial;-><init>(Landroid/content/Context;Lcom/amazon/device/ads/DTBAdInterstitialListener;)V
+
+    const/4 v2, 0x0
+
+    .line 3
+    aput-object v1, v0, v2
+
+    .line 4
+    invoke-virtual {p1}, Lcom/amazon/device/ads/DTBAdResponse;->getRenderingBundle()Landroid/os/Bundle;
+
+    move-result-object p1
+
+    .line 5
+    invoke-virtual {v1, p1}, Lcom/amazon/device/ads/DTBAdInterstitial;->fetchAd(Landroid/os/Bundle;)V
+    :try_end_0
+    .catch Ljava/lang/Exception; {:try_start_0 .. :try_end_0} :catch_0
+
+    goto :goto_0
+
+    :catch_0
+    move-exception p1
+
+    .line 7
+    iget-object v0, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->this$0:Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;
+
+    iget-object v1, p0, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter$1;->val$callback:Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;
+
+    invoke-virtual {p1}, Ljava/lang/Throwable;->getMessage()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {v0, v1, p1}, Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;->-$$Nest$mnotifyLoadFailed(Lcom/unad/sdk/core/adn/amazon/AmazonInterstitialAdapter;Lcom/unad/sdk/core/adn/base/AdnInterstitialCallback;Ljava/lang/String;)V
+
+    :goto_0
+    return-void
+.end method

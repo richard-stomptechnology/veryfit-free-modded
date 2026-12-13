@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:id="@id/rl_parent" android:tag="layout/activity_falling_detection_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_falling_detection" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_114646" style="@style/style_function_item" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_falling_tip" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_114297" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" style="@style/tip_text_style" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_falling_tip2" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_114298" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" style="@style/tip_text_style" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_emergency_contact" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:has_bottom_divider="false" app:has_left_icon="false" app:has_right_icon="true" app:title="@string/key_6574" app:value="@string/key_10332" style="@style/style_function_item" />
+        <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_falling_tip3" android:layout_marginTop="@dimen/sw_dp_10" android:text="@string/key_114647" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" style="@style/tip_text_style" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

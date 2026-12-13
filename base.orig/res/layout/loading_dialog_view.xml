@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/loading_dialog_view_0" android:paddingTop="@dimen/sw_dp_25" android:paddingBottom="@dimen/sw_dp_25" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_50" android:paddingEnd="@dimen/sw_dp_50"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateDrawable="@drawable/indeterminate_drawable" android:indeterminateDuration="1800" />
+    <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:id="@id/tvcontent" android:paddingLeft="10.0dp" android:paddingRight="10.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:text="加载中" />
+</LinearLayout>

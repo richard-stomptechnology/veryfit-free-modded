@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorFrameLayout android:orientation="vertical" android:tag="layout/activity_health_data_layout_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_common_title" layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_70">
+        <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+            <androidx.recyclerview.widget.RecyclerView android:orientation="vertical" android:id="@id/recycler_view" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:layoutManager="com.ido.life.customview.recyclerview.BaseLinearLayoutManager" />
+            <LinearLayout android:orientation="vertical" android:id="@id/lay_treed" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <androidx.constraintlayout.widget.ConstraintLayout android:orientation="horizontal" android:id="@id/lay_treed_no_data" android:background="@drawable/shape_rectangle_white_16_corner" android:paddingTop="@dimen/sw_dp_20" android:paddingBottom="@dimen/sw_dp_23" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_20" android:paddingStart="@dimen/sw_dp_14" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_10" app:layout_constraintEnd_toStartOf="@id/imageTreedIcon" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_6359" />
+                        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size16sp" android:ellipsize="end" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_9312" android:maxLines="2" />
+                    </LinearLayout>
+                    <ImageView android:id="@id/imageTreedIcon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_home_trend" android:layout_marginEnd="@dimen/sw_dp_20" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/lay_treed_content" android:background="@drawable/shape_rectangle_white_16_corner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_6359" android:layout_marginStart="@dimen/sw_dp_20" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/lay_treed_chart" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+        </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorFrameLayout>

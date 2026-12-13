@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_00" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_01" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_02" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_03" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_04" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_05" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_06" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_07" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_08" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_09" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_10" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_11" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_12" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_13" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_14" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_15" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_16" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_17" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_18" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_19" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_20" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_21" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_22" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_23" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_24" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_25" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_26" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_27" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_28" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_29" />
+    <item android:duration="20" android:drawable="@drawable/ido_sport_indoor_cycle_30" />
+</animation-list>

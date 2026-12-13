@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.widget.textview.MediumTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_545657" android:id="@id/mtv_bottom_tip" android:background="@drawable/shape_detail_rectangle_bg_white_10_corner" android:padding="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:text="@string/key_135" android:lineSpacingExtra="@dimen/sw_dp_3" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" android:letterSpacing="0.06"
+  xmlns:android="http://schemas.android.com/apk/res/android" />

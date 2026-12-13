@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_ai_chat_popup_bg" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/sw_dp_163" android:elevation="@dimen/sw_dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_rename" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_44" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_24">
+        <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/ic_ai_chat_rename" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/black" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2967" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+    <View android:background="@color/color_F5F5F5" android:layout_width="match_parent" android:layout_height="1.0dp" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_delete" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_44" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_24">
+        <ImageView android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/ic_ai_chat_delete_red" />
+        <androidx.appcompat.widget.AppCompatTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:textColor="@color/color_FF4343" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_542" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+</LinearLayout>

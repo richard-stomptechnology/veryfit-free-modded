@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:paddingTop="@dimen/sw_dp_22" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_22">
+        <ImageView android:id="@id/img_icon" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:singleLine="true" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_8" android:layout_marginEnd="@dimen/sw_dp_8" />
+        <ImageView android:id="@id/img_checked" android:background="@drawable/modify_home_card_selector" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" />
+    </LinearLayout>
+    <View android:id="@id/line" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" />
+</LinearLayout>

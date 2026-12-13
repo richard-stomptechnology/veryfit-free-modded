@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.view.ThemeBgColorLoadingLayout android:tag="layout/activity_quick_reply_msg_edit_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:id="@id/ll_parent" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_edit_top" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_marginStart="@dimen/sw_dp_16" />
+            <EditText android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/color_171A20" android:textColorHint="@color/selector_quick_reply_et" android:gravity="center_vertical" android:id="@id/etAddMsg" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:hint="@string/key_2139" android:singleLine="true" android:maxLength="64" android:inputType="text" android:imeOptions="actionDone" android:textCursorDrawable="@drawable/shape_rectangle_bg_black" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.life.module.view.ThemeBgColorLoadingLayout>

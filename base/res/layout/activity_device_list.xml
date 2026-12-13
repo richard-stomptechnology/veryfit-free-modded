@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorFrameLayout android:tag="layout/activity_device_list_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:id="@id/lay_header" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_all_view" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_25">
+        <include layout="@layout/layout_common_title" />
+        <FrameLayout android:id="@id/mainFragment" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorFrameLayout>

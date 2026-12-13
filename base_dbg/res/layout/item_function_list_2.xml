@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_device_upgrade" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:item_background="@drawable/selector_item_top_corner_bg" app:title="@string/key_1378" app:value_color="@color/color_545657" app:value_size="@dimen/size14sp" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_problems_and_suggestions" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:item_background="@drawable/selector_item_bg" app:title="@string/key_569" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_about" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_bottom_divider="false" app:has_left_icon="false" app:item_background="@drawable/selector_item_bottom_corner_bg" app:title="@string/key_225" />
+</LinearLayout>

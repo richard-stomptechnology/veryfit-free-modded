@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:height="@dimen/sw_dp_16" android:width="@dimen/sw_dp_16">
+        <shape>
+            <corners android:radius="@dimen/sw_dp_16" />
+            <solid android:color="#00c15a" />
+            <stroke android:width="@dimen/sw_dp_1" android:color="@color/white" />
+        </shape>
+    </item>
+    <item android:gravity="center" android:height="@dimen/sw_dp_12" android:width="@dimen/sw_dp_12">
+        <bitmap android:src="@drawable/loading" />
+    </item>
+</layer-list>

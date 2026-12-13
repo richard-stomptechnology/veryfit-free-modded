@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/ll_sport_run" android:tag="layout/widget_sport_run_0" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_26"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RadioGroup android:orientation="horizontal" android:id="@id/rg_sport_run_tab" android:background="@drawable/shape_detail_rectangle_bg_white_10_corner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:divider="@color/black" android:layout_alignParentTop="true" android:layout_centerVertical="true" android:showDividers="middle" android:dividerPadding="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_28" android:layout_marginEnd="@dimen/sw_dp_28">
+        <RadioButton android:id="@id/rb_sport_run_outdoor" android:checked="true" android:text="@string/key_240" style="@style/SportRunTabStyle" />
+        <RadioButton android:id="@id/rb_sport_run_indoor" android:text="@string/key_616" style="@style/SportRunTabStyle" />
+    </RadioGroup>
+</LinearLayout>

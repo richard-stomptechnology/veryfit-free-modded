@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:paddingTop="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_6" android:paddingEnd="@dimen/sw_dp_6">
+        <include layout="@layout/item_white_noise_skeleton_row" />
+        <include layout="@layout/item_white_noise_skeleton_row" />
+        <include layout="@layout/item_white_noise_skeleton_row" />
+        <include layout="@layout/item_white_noise_skeleton_row" />
+        <include layout="@layout/item_white_noise_skeleton_row" />
+        <include layout="@layout/item_white_noise_skeleton_row" />
+    </LinearLayout>
+</com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgConstraintLayout>

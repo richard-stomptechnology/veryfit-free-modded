@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/lay_sleep_type" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Space android:id="@id/lay_space_left" android:visibility="gone" android:layout_width="@dimen/sw_dp_12" android:layout_height="match_parent" />
+    <com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout android:orientation="vertical" android:id="@id/lay_content" android:background="@drawable/shape_rectangle_bg_white_10_corner" android:padding="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="@dimen/sw_dp_114">
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4">
+            <com.ido.common.view.textview.NumberTextSecondView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_454D5A" android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_454D5A" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+                <ImageView android:id="@id/img_info" android:layout_width="@dimen/sw_dp_12" android:layout_height="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.ido.common.view.layout.ThemeBgTwelveColorLinearLayout>
+    <Space android:id="@id/lay_space_right" android:visibility="gone" android:layout_width="@dimen/sw_dp_12" android:layout_height="match_parent" />
+</LinearLayout>

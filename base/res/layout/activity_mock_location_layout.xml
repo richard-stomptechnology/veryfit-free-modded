@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_mock_location_layout_0" android:background="@color/color_131825" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include layout="@layout/layout_common_title" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_16">
+        <TextView android:textSize="@dimen/size20sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="经度" />
+        <EditText android:textSize="@dimen/size20sp" android:id="@id/et_lat" android:background="@drawable/shape_rectangle_bg_white_20_corner" android:paddingTop="@dimen/sw_dp_2" android:paddingBottom="@dimen/sw_dp_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="请输入经度" android:inputType="numberDecimal" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_8" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_16">
+        <TextView android:textSize="@dimen/size20sp" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="纬度" />
+        <EditText android:textSize="@dimen/size20sp" android:id="@id/et_long" android:background="@drawable/shape_rectangle_bg_white_20_corner" android:paddingTop="@dimen/sw_dp_2" android:paddingBottom="@dimen/sw_dp_2" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="请输入纬度" android:inputType="numberDecimal" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_8" />
+    </LinearLayout>
+    <Button android:textSize="@dimen/size22sp" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_confirm" android:background="@drawable/shape_rectangle_bg_white_20_corner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_516" />
+    <Button android:textSize="@dimen/size22sp" android:textColor="@color/black" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_clear" android:background="@drawable/shape_rectangle_bg_white_20_corner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="清空经纬度" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_4" />
+</LinearLayout>

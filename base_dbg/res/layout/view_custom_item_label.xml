@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_root" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_54" android:paddingStart="@dimen/sw_dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/iv_left_icon" android:layout_width="@dimen/sw_dp_27" android:layout_height="@dimen/sw_dp_27" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_11" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_item" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_58" android:layout_marginEnd="@dimen/sw_dp_16" android:layout_toEndOf="@id/iv_left_icon">
+        <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginEnd="@dimen/sw_dp_10">
+            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_282C2F" android:ellipsize="end" android:id="@id/rtv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" />
+                <ImageView android:id="@id/img_title_right_icon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_notice_tip" android:layout_marginStart="@dimen/dp_4" />
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tvIconAndText" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_4" android:paddingHorizontal="@dimen/sw_dp_7" />
+            </LinearLayout>
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:ellipsize="end" android:id="@id/rtv_subtitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:maxLines="1" />
+        </LinearLayout>
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:ellipsize="end" android:id="@id/rtv_label" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxWidth="@dimen/sw_dp_150" android:maxLines="1" android:drawablePadding="@dimen/sw_dp_4" android:layout_marginEnd="@dimen/sw_dp_3" />
+        <ImageView android:id="@id/iv_right_icon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/device_arrow_right_grey" android:scaleType="fitXY" />
+        <com.ido.life.customview.CustomToggleButton android:id="@id/toggle" android:layout_width="@dimen/sw_dp_51" android:layout_height="@dimen/sw_dp_31" />
+    </LinearLayout>
+    <View android:id="@id/divider" android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_below="@id/layout_item" android:layout_marginEnd="@dimen/sw_dp_16" android:layout_toEndOf="@id/iv_left_icon" />
+    <View android:id="@id/divider_two" android:background="@color/color_EBEEF4" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_below="@id/layout_item" />
+</RelativeLayout>

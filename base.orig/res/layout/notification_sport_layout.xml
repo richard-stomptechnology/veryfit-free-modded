@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_content" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:id="@id/tv_distance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0.00" />
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/tv_distance_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5128" android:layout_marginStart="@dimen/sw_dp_2" />
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_sport_time" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="00:00:00" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_12" />
+    </LinearLayout>
+    <ImageView android:id="@id/img_state" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_30" android:src="@mipmap/notification_sport_start" android:adjustViewBounds="true" android:backgroundTint="@color/translate" />
+</LinearLayout>

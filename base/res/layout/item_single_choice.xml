@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:paddingLeft="@dimen/sw_dp_24" android:paddingRight="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size15sp" android:textColor="@color/color_131825" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" />
+    <CheckBox android:enabled="false" android:id="@id/cbRemind" android:layout_width="wrap_content" android:layout_height="wrap_content" android:button="@drawable/selector_check_box_heart_rate_reminder" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+</RelativeLayout>

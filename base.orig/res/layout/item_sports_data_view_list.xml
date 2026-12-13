@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.IdoCompatTextView android:textSize="13.0sp" android:textColor="#ff82868f" android:gravity="left" android:id="@id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginRight="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_2844" />
+    <RelativeLayout android:orientation="vertical" android:id="@id/lay_content" android:paddingLeft="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_66">
+        <ImageView android:id="@id/ivMotionIcon" android:background="@drawable/bg_131825_corners_30dp" android:padding="@dimen/sw_dp_2" android:visibility="visible" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:layout_marginRight="@dimen/sw_dp_10" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:tint="@color/color_B0FF50" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tvMotionName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_toLeftOf="@id/ivOptIcon" android:layout_toRightOf="@id/ivMotionIcon" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivOptIcon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/sports_data_view_list_arrow" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</LinearLayout>

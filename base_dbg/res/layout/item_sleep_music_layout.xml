@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/cl_training" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_124">
+        <ImageView android:id="@id/image_preview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12" />
+        <ImageView android:id="@id/image_icon" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_21" android:src="@mipmap/icon_vip" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size11sp" android:ellipsize="end" android:gravity="center" android:id="@id/tv_name" android:layout_width="@dimen/sw_dp_80" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:maxLines="1" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+</LinearLayout>

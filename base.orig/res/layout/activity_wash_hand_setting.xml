@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:tag="layout/activity_wash_hand_setting_0" android:background="@color/white" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_wash_hand_switch" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_1951" style="@style/style_function_item" />
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:has_right_icon="false" app:title="@string/key_2123" app:title_color="@color/color_545657" app:title_size="@dimen/size14sp" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_start_time" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_310" style="@style/style_function_item_with_bg" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_end_time" app:has_left_icon="false" app:title="@string/key_282" style="@style/style_function_item_with_bg" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_reminder_interval" app:has_left_icon="false" app:title="@string/key_676" style="@style/style_function_item_with_bg" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_repetition_period" app:has_left_icon="false" app:title="@string/key_920" style="@style/style_function_item_with_bg" />
+        </LinearLayout>
+    </LinearLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</RelativeLayout>

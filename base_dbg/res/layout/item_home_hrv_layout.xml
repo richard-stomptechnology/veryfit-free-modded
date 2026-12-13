@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:id="@id/lay_item" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.cardview.CustomCardView android:id="@id/card_out" style="@style/style_home_card">
+        <LinearLayout android:orientation="horizontal" android:background="@drawable/home_card_bg" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:id="@id/lay_out" style="@style/style_home_card_lay">
+                <LinearLayout style="@style/home_card_title_layout_style">
+                    <TextView android:gravity="center_vertical" android:id="@id/tv_title" android:text="@string/key_6413" style="@style/home_card_title_style" />
+                </LinearLayout>
+                <TextView android:id="@id/tv_sub_title" android:layout_marginLeft="@dimen/sw_dp_12" android:layout_marginTop="@dimen/sw_dp_2" style="@style/home_card_date_style" />
+                <LinearLayout android:orientation="vertical" android:id="@id/lay_content" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                    <com.ido.life.customview.charter.FloatBarChartBar android:id="@id/chart_hrv_rate" android:paddingBottom="@dimen/sw_dp_4" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="@dimen/sw_dp_8" android:layout_marginRight="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_3" app:float_bar_radius="@dimen/sw_dp_4" app:float_bar_radius_enabled="true" app:float_bar_width="@dimen/sw_dp_6" app:linechar_x_grid_line_enabled="true" app:linechar_y_grid_line_enabled="false" app:linechart_bottom_label_color="@color/white" app:linechart_bottom_label_enabled="false" app:linechart_bottom_label_line_distance="@dimen/sw_dp_0" app:linechart_bottom_label_size="@dimen/size10sp" app:linechart_bottom_line_enabled="false" app:linechart_bottom_line_height="@dimen/sw_dp_dot5" app:linechart_circle_radius="@dimen/sw_dp_2" app:linechart_circle_style="solid" app:linechart_goal_line_color="@color/color_82868F" app:linechart_goal_line_width="@dimen/sw_dp_4" app:linechart_left_label_color="@color/color_82868F" app:linechart_left_label_enabled="false" app:linechart_left_label_line_distance="@dimen/sw_dp_4" app:linechart_left_label_size="@dimen/size10sp" app:linechart_left_line_enabled="false" app:linechart_line_color="#ffd41e1e" app:linechart_x_grid_line_visual="false" app:linechart_x_grid_line_width="@dimen/sw_dp_dot5" app:linechart_x_mamxinvalue_auto="false" app:linechart_y_maxinvalue_auto="false" app:linechat_grid_bottom_line_distance="@dimen/sw_dp_0" />
+                    <ImageView android:layout_gravity="right|bottom" android:id="@id/img_empty" android:layout_width="wrap_content" android:layout_height="wrap_content" android:scaleType="fitCenter" android:adjustViewBounds="true" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/lay_bottom" android:paddingLeft="@dimen/sw_dp_12" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.widget.textview.MediumTextView android:id="@id/tv_rate" style="@style/style_home_card_item_value" />
+                    <TextView android:id="@id/tv_run_plan_unit" android:text="@string/key_6424" style="@style/style_home_card_item_unit" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </com.ido.life.customview.cardview.CustomCardView>
+</LinearLayout>

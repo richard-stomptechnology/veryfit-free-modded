@@ -1,0 +1,36 @@
+.class public final synthetic Lio/runtime/mcumgr/ble/McuMgrBleTransport$$ExternalSyntheticLambda1;
+.super Ljava/lang/Object;
+.source "D8$$SyntheticClass"
+
+# interfaces
+.implements Lno/nordicsemi/android/ble/callback/FailCallback;
+
+
+# instance fields
+.field public final synthetic f$0:Lio/runtime/mcumgr/ble/McuMgrBleTransport;
+
+
+# direct methods
+.method public synthetic constructor <init>(Lio/runtime/mcumgr/ble/McuMgrBleTransport;)V
+    .locals 0
+
+    .line 0
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, Lio/runtime/mcumgr/ble/McuMgrBleTransport$$ExternalSyntheticLambda1;->f$0:Lio/runtime/mcumgr/ble/McuMgrBleTransport;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final onRequestFailed(Landroid/bluetooth/BluetoothDevice;I)V
+    .locals 1
+
+    .line 0
+    iget-object v0, p0, Lio/runtime/mcumgr/ble/McuMgrBleTransport$$ExternalSyntheticLambda1;->f$0:Lio/runtime/mcumgr/ble/McuMgrBleTransport;
+
+    invoke-virtual {v0, p1, p2}, Lio/runtime/mcumgr/ble/McuMgrBleTransport;->lambda$initialize$6$io-runtime-mcumgr-ble-McuMgrBleTransport(Landroid/bluetooth/BluetoothDevice;I)V
+
+    return-void
+.end method

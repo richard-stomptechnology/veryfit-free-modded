@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <com.ido.life.module.view.ThemeHealthDetailTipLinearLayout android:orientation="vertical" android:id="@id/lay_tip_top" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_title_avg" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+            <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.NumberTextMainView android:textSize="@dimen/size24sp" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_avg_value" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_unit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_8" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </com.ido.life.module.view.ThemeHealthDetailTipLinearLayout>
+        <include layout="@layout/common_chart_bottom" />
+    </LinearLayout>
+</FrameLayout>

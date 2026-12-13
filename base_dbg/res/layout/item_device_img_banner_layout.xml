@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:gravity="center" android:layout_gravity="center" android:id="@id/device_rl" android:layout_width="@dimen/sw_dp_220" android:layout_height="@dimen/sw_dp_220">
+        <ImageView android:layout_gravity="center" android:id="@id/iv_device_img" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_220" android:src="@mipmap/icon_type_watch_big_dark" android:scaleType="fitCenter" />
+    </RelativeLayout>
+</LinearLayout>

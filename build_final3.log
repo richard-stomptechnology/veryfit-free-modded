@@ -1,0 +1,29 @@
+I: Using Apktool 3.0.1 on com.watch.life.apk with 8 threads
+I: smali_classes10 has not changed.
+I: smali has not changed.
+I: smali_classes17 has not changed.
+I: smali_classes12 has not changed.
+I: smali_classes15 has not changed.
+I: smali_classes14 has not changed.
+I: smali_classes16 has not changed.
+I: smali_classes2 has not changed.
+I: smali_classes3 has not changed.
+I: smali_classes11 has not changed.
+I: smali_classes13 has not changed.
+I: smali_classes5 has not changed.
+I: smali_classes4 has not changed.
+I: smali_classes8 has not changed.
+I: smali_classes7 has not changed.
+I: smali_classes6 has not changed.
+I: Building resources with aapt2...
+I: smali_classes9 has not changed.
+W: 12-12 01:01:29.080 1707793 1707793 W ziparchive: Unable to open '/home/richard/.local/share/apktool/framework/1.apk': Permission denied
+W: error: failed to open APK: I/O error.
+Exception in thread "main" brut.androlib.exceptions.AndrolibException: brut.common.BrutException: Execution failed (exit code = 1): [/tmp/aapt2_44297518476058517195259639823978096467.tmp, link, -o, /tmp/APKTOOL12126567978232003400.tmp, --manifest, base/AndroidManifest.xml, --min-sdk-version, 26, --target-sdk-version, 36, --version-code, 354, --version-name, 3.7.1, --package-id, 127, --no-auto-version, --no-version-vectors, --no-version-transitions, --no-resource-deduping, --no-compile-sdk-metadata, --warn-manifest-validation, -I, /home/richard/.local/share/apktool/framework/1.apk, base/build/resources.zip]
+	at brut.androlib.res.AaptInvoker.invoke(SourceFile:185)
+	at brut.androlib.ApkBuilder.buildResources(SourceFile:357)
+	at brut.apktool.Main.main(SourceFile:92)
+Caused by: brut.common.BrutException: Execution failed (exit code = 1): [/tmp/aapt2_44297518476058517195259639823978096467.tmp, link, -o, /tmp/APKTOOL12126567978232003400.tmp, --manifest, base/AndroidManifest.xml, --min-sdk-version, 26, --target-sdk-version, 36, --version-code, 354, --version-name, 3.7.1, --package-id, 127, --no-auto-version, --no-version-vectors, --no-version-transitions, --no-resource-deduping, --no-compile-sdk-metadata, --warn-manifest-validation, -I, /home/richard/.local/share/apktool/framework/1.apk, base/build/resources.zip]
+	at brut.util.OS.exec(SourceFile:147)
+	at brut.androlib.res.AaptInvoker.invoke(SourceFile:182)
+	... 2 more

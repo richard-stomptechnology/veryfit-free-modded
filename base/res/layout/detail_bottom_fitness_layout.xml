@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/detail_bottom_fitness_ll" android:background="@color/color_F2F2F6" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_goal_setting" android:background="@drawable/shape_rectangle_white_16_corner" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_14" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_20" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_16">
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title_goal" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_target_calorie" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.common.view.IdoCompatTextView android:textColor="@color/color_FC463D" android:id="@id/tv_target_calorie_value" android:text="0" style="@style/fitness_target_value_style" />
+            <com.ido.common.view.IdoCompatTextView android:textColor="@color/color_FC463D" android:id="@id/tv_target_calorie_unit" style="@style/fitness_target_value_style" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_D0D2D5" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_8" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_target_exercise" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.common.view.IdoCompatTextView android:textColor="@color/color_F8D449" android:id="@id/tv_target_exercise_value" android:text="0" style="@style/fitness_target_value_style" />
+            <com.ido.common.view.IdoCompatTextView android:textColor="@color/color_F8D449" android:id="@id/tv_target_exercise_unit" style="@style/fitness_target_value_style" />
+        </LinearLayout>
+        <com.ido.common.view.textview.ThemeColorLineView android:id="@id/detail_bottom_fitness_v" android:background="@color/color_D0D2D5" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_8" />
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_target_walk" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+            <com.ido.common.view.IdoCompatTextView android:textColor="@color/color_1AA5F0" android:id="@id/tv_target_walk_value" android:text="0" style="@style/fitness_target_value_style" />
+            <com.ido.common.view.IdoCompatTextView android:textColor="@color/color_1AA5F0" android:id="@id/tv_target_walk_unit" style="@style/fitness_target_value_style" />
+        </LinearLayout>
+        <ImageView android:id="@id/detail_bottom_fitness_iv" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/home_arrow_right" />
+    </LinearLayout>
+    <androidx.fragment.app.FragmentContainerView android:name="com.ido.life.module.home.aihealth.aihealthreportdecode.fragment.entry.AIHealthReportBannerFragment" android:id="@id/lay_ai_health" android:tag="AIHealthReportBannerFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.fragment.app.FragmentContainerView android:name="com.ido.life.module.home.fitness.recenttrend.RecentTrendDetailFragment" android:id="@id/recentTrendDetailFragment" android:tag="RecentTrendDetailFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <androidx.fragment.app.FragmentContainerView android:name="com.ido.life.module.home.fitness.weektrend.WeekTrendDetailFragment" android:id="@id/weekTrendDetailFragment" android:tag="WeekTrendDetailFragment" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_225" />
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_what_fitness" android:background="@drawable/shape_rectangle_white_16_corner" android:padding="@dimen/sw_dp_16" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_fitness_title" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_6116" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_fitness_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_1847" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/lay_what_fitness2" android:background="@drawable/shape_rectangle_white_16_corner" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_fitness_title2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_1831" android:drawableRight="@mipmap/btn_list_arrow" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_fitness_desc2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_1832" />
+    </LinearLayout>
+    <com.ido.common.view.textview.ThemeColorMainDrawableTextView android:id="@id/tv_show_all_data" android:text="@string/key_6436" style="@style/detail_show_all_data_style" />
+    <Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_24" />
+</LinearLayout>

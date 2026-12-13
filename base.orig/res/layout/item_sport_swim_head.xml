@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/com_color_transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_sport_parent" android:background="@drawable/bg_white_16_top_corner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_44">
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/sw_dp_17" android:textStyle="bold" android:textColor="@color/black" android:id="@id/tv_type" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_centerVertical="true" style="@style/text_normal_black" />
+        <ImageView android:id="@id/iv_expand" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_sport_expand_down" android:layout_alignParentRight="true" android:layout_centerInParent="true" android:layout_marginEnd="@dimen/sw_dp_15" />
+    </RelativeLayout>
+</LinearLayout>

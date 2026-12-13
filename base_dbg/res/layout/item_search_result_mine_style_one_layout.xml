@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.viewgroup.OptionView android:id="@id/lay_setting" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_54" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:optionArrowSrc="@mipmap/btn_list_arrow" app:optionEndTextSize="@dimen/size12sp" app:optionStartText="@string/key_581" app:optionStartTextBold="true" app:optionTextSize="@dimen/size15sp"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" />

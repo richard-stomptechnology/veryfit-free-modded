@@ -1,0 +1,24 @@
+.class public abstract Lcom/ido/ble/bluetooth/connect/baseScan/acorn;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public abstract acorn()V
+.end method
+
+.method public abstract acorn(Landroid/bluetooth/BluetoothDevice;I[B)V
+.end method
+
+.method public abstract basilisk()V
+.end method

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:tag="layout/home_icon_anim_layout_0" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_anim_bg" android:background="@mipmap/home_anim_bg" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <ImageView android:layout_gravity="center" android:id="@id/img_anim_icon" android:background="@mipmap/home_heart_rate_anim_icon" android:layout_width="@dimen/sw_dp_12" android:layout_height="@dimen/sw_dp_12" />
+</FrameLayout>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_five" android:tag="layout/layout_alexa_smart_device_0" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_2069" style="@style/alexa_title" />
+    <ImageView android:tag="layout/layout_alexa_smart_device_1" android:src="@mipmap/alexa_help_guide_five" style="@style/alexa_image" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_smart_device_2" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_1436" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:tag="layout/layout_alexa_smart_device_3" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4609" style="@style/alexa_content" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_4F6EB9" android:layout_gravity="center_horizontal" android:id="@id/rtv_five" android:tag="layout/layout_alexa_smart_device_4" android:background="@drawable/bg_f1f2f6_corners_8dp" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/alexa_set_tip_child_str" android:paddingStart="@dimen/sw_dp_14" android:paddingEnd="@dimen/sw_dp_14" />
+    <com.ido.common.view.textview.ThemeColorLineView android:tag="layout/layout_alexa_smart_device_5" style="@style/alexa_device_line" />
+</merge>

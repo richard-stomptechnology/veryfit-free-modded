@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.recyclerview.SwipeItemLayout android:orientation="horizontal" android:id="@id/layout" android:tag="layout/item_motion_type_0" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_66"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:paddingLeft="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent">
+        <ImageView android:id="@id/ivMotionIcon" android:background="@drawable/bg_131825_corners_30dp" android:padding="@dimen/sw_dp_2" android:visibility="visible" android:layout_width="@dimen/sw_dp_34" android:layout_height="@dimen/sw_dp_34" android:layout_marginRight="@dimen/sw_dp_10" android:src="@mipmap/icon_sport_type_home_detail_4" android:layout_alignParentLeft="true" android:layout_centerVertical="true" app:tint="@color/color_B0FF50" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/tvMotionName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:layout_toLeftOf="@id/ivOptIcon" android:layout_toRightOf="@id/ivMotionIcon" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivOptIcon" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/icon_drag" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/flDelete" android:background="@drawable/selector_red_disable" android:visibility="visible" android:layout_width="@dimen/sw_dp_80" android:layout_height="match_parent">
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:layout_width="@dimen/sw_dp_80" android:layout_height="wrap_content" android:text="@string/key_2405" />
+    </FrameLayout>
+</com.ido.life.customview.recyclerview.SwipeItemLayout>

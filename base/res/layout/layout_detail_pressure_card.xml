@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:background="@drawable/shape_detail_rectangle_bg_white_10_corner" android:paddingTop="@dimen/sw_dp_25" android:paddingBottom="@dimen/sw_dp_25" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_182" android:paddingStart="@dimen/sw_dp_20" android:paddingEnd="@dimen/sw_dp_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.module.sport.view.SportPieChart android:id="@id/spc_pressure" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" app:CenterRadius="56" app:CenterText="@string/key_802" app:CenterTextSize="12" app:OuterRadius="66" app:isOpenCheckStatus="false" app:isShowCenterCircle="true" app:isShowPercentage="false" />
+    <LinearLayout android:orientation="vertical" android:layout_width="@dimen/sw_dp_0" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_26">
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_9" android:drawablePadding="@dimen/sw_dp_5" android:layout_weight="1.0" android:drawableStart="@drawable/shape_dot_light_blue" />
+            <com.ido.common.widget.textview.NumberTextView android:textSize="@dimen/size24sp" android:textColor="@color/color_292C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="1-29" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_282C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="%" android:layout_marginStart="@dimen/sw_dp_3" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_4748" android:drawablePadding="@dimen/sw_dp_5" android:layout_weight="1.0" android:drawableStart="@drawable/shape_dot_dark_blue" />
+            <com.ido.common.widget.textview.NumberTextView android:textSize="@dimen/size24sp" android:textColor="@color/color_292C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="30-59" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_282C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="%" android:layout_marginStart="@dimen/sw_dp_3" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_4749" android:drawablePadding="@dimen/sw_dp_5" android:layout_weight="1.0" android:drawableStart="@drawable/shape_dot_orange" />
+            <com.ido.common.widget.textview.NumberTextView android:textSize="@dimen/size24sp" android:textColor="@color/color_292C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="60-79" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_282C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="%" android:layout_marginStart="@dimen/sw_dp_3" />
+        </LinearLayout>
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/key_4750" android:drawableLeft="@drawable/shape_dot_red_menstrual" android:drawablePadding="@dimen/sw_dp_5" android:layout_weight="1.0" />
+            <com.ido.common.widget.textview.NumberTextView android:textSize="@dimen/size24sp" android:textColor="@color/color_292C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="80-99" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_282C2F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="%" android:layout_marginStart="@dimen/sw_dp_3" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

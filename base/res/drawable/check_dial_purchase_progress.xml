@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_checked="false">
+        <shape android:shape="oval">
+            <size android:height="@dimen/sw_dp_20" android:width="@dimen/sw_dp_20" />
+            <solid android:color="@color/color_F8B387" />
+        </shape>
+    </item>
+    <item android:state_checked="true" android:drawable="@drawable/check_dial_purchase_progress_checked" />
+</selector>

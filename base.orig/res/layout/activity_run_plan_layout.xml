@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/color_F2F3F6" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.github.lzyzsd.jsbridge.BridgeWebView android:id="@id/wv_h5" android:layout_width="match_parent" android:layout_height="match_parent" />
+    <LinearLayout android:orientation="horizontal" android:id="@id/rv_qr_code_ll" android:background="@color/color_F2F2F6" android:padding="@dimen/sw_dp_20" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.IdoCompatTextView android:gravity="end" android:id="@id/tv_qr_down" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginRight="@dimen/sw_dp_8" android:text="@string/sport_share_qr_text" android:layout_weight="1.0" />
+        <ImageView android:id="@id/iv_qr_code" android:background="@mipmap/ic_qr_code" android:layout_width="@dimen/sw_dp_50" android:layout_height="@dimen/sw_dp_50" />
+    </LinearLayout>
+</LinearLayout>

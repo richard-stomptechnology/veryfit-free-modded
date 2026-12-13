@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:backgroundTint="#b3000000"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_top" android:layout_width="match_parent" android:layout_height="@dimen/common_tittle_height" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <LinearLayout android:gravity="center" android:layout_gravity="start" android:orientation="horizontal" android:id="@id/layout_left" android:layout_width="wrap_content" android:layout_height="match_parent" android:minWidth="@dimen/sw_dp_48">
+            <ImageView android:id="@id/img_back" android:background="@mipmap/medal_btn_back" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:id="@id/scroll_content" android:background="@drawable/shape_rectangle_bg_white_20_corner" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/common_tittle_height" android:layout_above="@id/lay_continue" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" android:layout_alignParentStart="true" android:backgroundTint="@color/color_181D24">
+        <LinearLayout android:orientation="vertical" android:id="@id/lay_share_content" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_28">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/lay_share_top" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_50" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/my_medal_left" />
+                <TextView android:textSize="@dimen/size26sp" android:textStyle="bold" android:textColor="@color/white" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_3601" />
+                <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/my_medal_right" />
+            </LinearLayout>
+            <TextView android:textSize="@dimen/size13sp" android:textColor="@color/color_8D8D92" android:gravity="center_horizontal" android:id="@id/tv_has_get_count" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+            <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/lay_user_info" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+                <ImageView android:id="@id/img_avatar" android:layout_width="@dimen/sw_dp_28" android:layout_height="@dimen/sw_dp_28" />
+                <TextView android:textSize="@dimen/size13sp" android:textColor="@color/white" android:id="@id/tv_user_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recycler" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <View android:id="@id/line_logo" android:background="@color/color_333333" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_marginTop="@dimen/sw_dp_44" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+            <ImageView android:id="@id/img_share_logo" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_18" android:layout_marginBottom="@dimen/sw_dp_10" android:src="@mipmap/share_logo_dark" android:adjustViewBounds="true" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_continue" android:paddingTop="@dimen/sw_dp_32" android:paddingBottom="@dimen/sw_dp_40" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@id/tv_continue" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:paddingTop="@dimen/sw_dp_16" android:paddingBottom="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_1451" android:layout_marginStart="@dimen/sw_dp_42" android:layout_marginEnd="@dimen/sw_dp_42" android:backgroundTint="@color/color_FF4826" />
+    </LinearLayout>
+</RelativeLayout>

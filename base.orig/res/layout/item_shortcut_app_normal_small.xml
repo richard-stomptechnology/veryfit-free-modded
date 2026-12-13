@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_15" android:paddingTop="@dimen/sw_dp_8" android:paddingRight="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size26sp" android:textColor="@color/color_F0F0F2" android:ellipsize="end" android:id="@id/tvContent" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_alignParentBottom="true" android:autoSizeTextType="uniform" android:autoSizeMinTextSize="@dimen/size10sp" android:autoSizeMaxTextSize="@dimen/size26sp" />
+    <com.ido.common.view.IdoCompatTextView android:textSize="15.0sp" android:textColor="@color/color_78787A" android:textColorHint="@color/com_color_transparent" android:id="@id/tvDesc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:hint="00" android:maxLength="1" android:layout_toRightOf="@id/tvContent" android:layout_alignBaseline="@id/tvContent" />
+</RelativeLayout>

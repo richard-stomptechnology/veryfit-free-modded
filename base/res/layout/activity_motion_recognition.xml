@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:tag="layout/activity_motion_recognition_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_below="@id/layout_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_15" android:paddingEnd="@dimen/sw_dp_15">
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:id="@id/item_motion_intelligent_recognition" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_2483" android:layout_marginStart="@dimen/sw_dp_15" android:layout_marginEnd="@dimen/sw_dp_15" style="@style/style_function_item" />
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_recognition_type_parent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_all_sport" android:paddingTop="@dimen/sw_dp_5" android:paddingBottom="@dimen/sw_dp_5" android:visibility="gone" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_115078" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_run" app:has_bottom_divider="true" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_438" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_walk" app:has_bottom_divider="true" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_136" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_bicycle" android:visibility="gone" app:has_bottom_divider="true" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_241" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_elliptical" android:visibility="gone" app:has_bottom_divider="true" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_707" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_rowing_machine" android:visibility="gone" app:has_bottom_divider="true" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_246" style="@style/style_function_item" />
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_pool_swimming" android:visibility="gone" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_246" style="@style/style_function_item" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_motion_intelligent_recognition_tip" android:visibility="gone" android:text="@string/key_876" style="@style/tip_text_style" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_motion_intelligent_recognition_pro" android:layout_marginBottom="@dimen/sw_dp_32" style="@style/tip_text_style" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_recognition_pause" android:visibility="gone" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_2077" style="@style/style_function_item" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_motion_intelligent_recognition_pause_tip" android:visibility="gone" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_32" android:text="@string/key_4858" style="@style/tip_text_style" />
+            <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_recognition_stop" android:visibility="gone" app:has_bottom_divider="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_2079" style="@style/style_function_item" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_motion_intelligent_recognition_stop_tip" android:visibility="gone" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_32" android:text="@string/key_4859" style="@style/tip_text_style" />
+        </LinearLayout>
+    </ScrollView>
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

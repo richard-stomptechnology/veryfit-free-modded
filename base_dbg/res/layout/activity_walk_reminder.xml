@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:tag="layout/activity_walk_reminder_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_walk_reminder_switch" android:background="@drawable/bg_white_12_top_corner" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_961" style="@style/style_function_item.v2" />
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:background="@drawable/bg_white_12_bottom_corner" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_12" android:text="@string/key_2123" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_15" />
+                    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_start_time" android:paddingStart="@dimen/sw_dp_9" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_310" style="@style/style_function_item.select" />
+                    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_end_time" android:paddingStart="@dimen/sw_dp_9" app:has_left_icon="false" app:title="@string/key_282" style="@style/style_function_item.select" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_do_not_disturb" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_A9ABAC" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginBottom="@dimen/sw_dp_12" android:text="@string/key_3598" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_15" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_do_not_disturb_start_time" android:paddingStart="@dimen/sw_dp_9" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_310" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_do_not_disturb_end_time" android:paddingStart="@dimen/sw_dp_9" app:has_left_icon="false" app:title="@string/key_282" style="@style/style_function_item.select" />
+                    </LinearLayout>
+                    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_hour_goal_steps" android:paddingStart="@dimen/sw_dp_9" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_360" style="@style/style_function_item.select" />
+                    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_repetition_period" android:paddingStart="@dimen/sw_dp_9" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_920" style="@style/style_function_item.select" />
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/rtv_walk_reminder_tip" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_530" style="@style/tip_text_style.v2" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

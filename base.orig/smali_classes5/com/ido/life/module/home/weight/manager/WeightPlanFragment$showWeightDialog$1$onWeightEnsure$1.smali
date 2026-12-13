@@ -1,0 +1,318 @@
+.class final Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;
+.super Lkotlin/coroutines/jvm/internal/SuspendLambda;
+.source "WeightPlanFragment.kt"
+
+# interfaces
+.implements Lkotlin/jvm/functions/Function2;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1;->onWeightEnsure(FI)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x18
+    name = null
+.end annotation
+
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "Lkotlin/coroutines/jvm/internal/SuspendLambda;",
+        "Lkotlin/jvm/functions/Function2<",
+        "Lkotlinx/coroutines/CoroutineScope;",
+        "Lkotlin/coroutines/Continuation<",
+        "-",
+        "Lkotlin/Unit;",
+        ">;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\n\n\u0000\n\u0002\u0010\u0002\n\u0002\u0018\u0002\u0010\u0000\u001a\u00020\u0001*\u00020\u0002H\n"
+    }
+    d2 = {
+        "<anonymous>",
+        "",
+        "Lkotlinx/coroutines/CoroutineScope;"
+    }
+    k = 0x3
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+.annotation runtime Lkotlin/coroutines/jvm/internal/DebugMetadata;
+    c = "com.ido.life.module.home.weight.manager.WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1"
+    f = "WeightPlanFragment.kt"
+    i = {}
+    l = {
+        0xa8
+    }
+    m = "invokeSuspend"
+    n = {}
+    nl = {
+        0xa9
+    }
+    s = {}
+    v = 0x2
+.end annotation
+
+
+# instance fields
+.field final synthetic $chooseValue:F
+
+.field final synthetic $unitType:I
+
+.field final synthetic $weight:F
+
+.field label:I
+
+.field final synthetic this$0:Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;
+
+
+# direct methods
+.method constructor <init>(FILcom/ido/life/module/home/weight/manager/WeightPlanFragment;FLkotlin/coroutines/Continuation;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(FI",
+            "Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;",
+            "F",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;",
+            ">;)V"
+        }
+    .end annotation
+
+    iput p1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$weight:F
+
+    iput p2, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$unitType:I
+
+    iput-object p3, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->this$0:Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;
+
+    iput p4, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$chooseValue:F
+
+    const/4 p1, 0x2
+
+    invoke-direct {p0, p1, p5}, Lkotlin/coroutines/jvm/internal/SuspendLambda;-><init>(ILkotlin/coroutines/Continuation;)V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public final create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+    .locals 6
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Ljava/lang/Object;",
+            "Lkotlin/coroutines/Continuation<",
+            "*>;)",
+            "Lkotlin/coroutines/Continuation<",
+            "Lkotlin/Unit;",
+            ">;"
+        }
+    .end annotation
+
+    new-instance p1, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;
+
+    iget v1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$weight:F
+
+    iget v2, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$unitType:I
+
+    iget-object v3, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->this$0:Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;
+
+    iget v4, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$chooseValue:F
+
+    move-object v0, p1
+
+    move-object v5, p2
+
+    invoke-direct/range {v0 .. v5}, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;-><init>(FILcom/ido/life/module/home/weight/manager/WeightPlanFragment;FLkotlin/coroutines/Continuation;)V
+
+    check-cast p1, Lkotlin/coroutines/Continuation;
+
+    return-object p1
+.end method
+
+.method public bridge synthetic invoke(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 0
+
+    check-cast p1, Lkotlinx/coroutines/CoroutineScope;
+
+    check-cast p2, Lkotlin/coroutines/Continuation;
+
+    invoke-virtual {p0, p1, p2}, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invoke(Lkotlinx/coroutines/CoroutineScope;Lkotlin/coroutines/Continuation;)Ljava/lang/Object;
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "Lkotlinx/coroutines/CoroutineScope;",
+            "Lkotlin/coroutines/Continuation<",
+            "-",
+            "Lkotlin/Unit;",
+            ">;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    invoke-virtual {p0, p1, p2}, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->create(Ljava/lang/Object;Lkotlin/coroutines/Continuation;)Lkotlin/coroutines/Continuation;
+
+    move-result-object p1
+
+    check-cast p1, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;
+
+    sget-object p2, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    invoke-virtual {p1, p2}, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    return-object p1
+.end method
+
+.method public final invokeSuspend(Ljava/lang/Object;)Ljava/lang/Object;
+    .locals 5
+
+    invoke-static {}, Lkotlin/coroutines/intrinsics/IntrinsicsKt;->getCOROUTINE_SUSPENDED()Ljava/lang/Object;
+
+    move-result-object v0
+
+    .line 166
+    iget v1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->label:I
+
+    const/4 v2, 0x1
+
+    if-eqz v1, :cond_1
+
+    if-ne v1, v2, :cond_0
+
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance p1, Ljava/lang/IllegalStateException;
+
+    const-string v0, "call to \'resume\' before \'invoke\' with coroutine"
+
+    invoke-direct {p1, v0}, Ljava/lang/IllegalStateException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+
+    :cond_1
+    invoke-static {p1}, Lkotlin/ResultKt;->throwOnFailure(Ljava/lang/Object;)V
+
+    .line 167
+    iget p1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$weight:F
+
+    iget v1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$unitType:I
+
+    new-instance v3, Ljava/lang/StringBuilder;
+
+    const-string v4, "onWeightEnsure weight = "
+
+    invoke-direct {v3, v4}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v3, p1}, Ljava/lang/StringBuilder;->append(F)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    const-string v3, ",unitType = "
+
+    invoke-virtual {p1, v3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1, v1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object v1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->this$0:Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;
+
+    invoke-static {v1}, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;->access$getTAG$p(Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;)Ljava/lang/String;
+
+    move-result-object v1
+
+    invoke-static {p1, v1}, Lcom/tencent/mars/xlog/LogHelperKt;->log(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 168
+    iget-object p1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->this$0:Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;
+
+    iget v1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$weight:F
+
+    iget v3, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$unitType:I
+
+    move-object v4, p0
+
+    check-cast v4, Lkotlin/coroutines/Continuation;
+
+    iput v2, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->label:I
+
+    invoke-virtual {p1, v1, v3, v4}, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment;->updateWeight(FILkotlin/coroutines/Continuation;)Ljava/lang/Object;
+
+    move-result-object p1
+
+    if-ne p1, v0, :cond_2
+
+    return-object v0
+
+    .line 169
+    :cond_2
+    :goto_0
+    iget p1, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$chooseValue:F
+
+    iget v0, p0, Lcom/ido/life/module/home/weight/manager/WeightPlanFragment$showWeightDialog$1$onWeightEnsure$1;->$weight:F
+
+    cmpg-float p1, p1, v0
+
+    if-nez p1, :cond_3
+
+    goto :goto_1
+
+    .line 170
+    :cond_3
+    sget-object p1, Lcom/ido/life/util/InterfaceDurationHelper;->Companion:Lcom/ido/life/util/InterfaceDurationHelper$Companion;
+
+    invoke-virtual {p1}, Lcom/ido/life/util/InterfaceDurationHelper$Companion;->getInstance()Lcom/ido/life/util/InterfaceDurationHelper;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Lcom/ido/life/util/InterfaceDurationHelper;->temporaryRequestByWeightPlan()V
+
+    .line 171
+    sget-object p1, Lcom/ido/life/enums/EventBusEnum;->EVENT_UPLOAD_USER_INFO:Lcom/ido/life/enums/EventBusEnum;
+
+    invoke-static {p1}, Lcom/ido/life/util/eventbus/EventBusHelper;->post(Lcom/ido/life/enums/EventBusEnum;)V
+
+    .line 173
+    sget-object p1, Lcom/ido/life/enums/EventBusEnum;->WEIGHT_PLAN_UPDATE_WEIGHT:Lcom/ido/life/enums/EventBusEnum;
+
+    invoke-static {p1}, Lcom/ido/life/util/eventbus/EventBusHelper;->post(Lcom/ido/life/enums/EventBusEnum;)V
+
+    .line 175
+    :goto_1
+    sget-object p1, Lkotlin/Unit;->INSTANCE:Lkotlin/Unit;
+
+    return-object p1
+.end method

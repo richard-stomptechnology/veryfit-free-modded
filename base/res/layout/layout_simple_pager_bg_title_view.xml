@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/ll_sport_type_parent" android:layout_width="wrap_content" android:layout_height="@dimen/sw_dp_34" android:paddingStart="@dimen/sw_dp_4" android:paddingEnd="@dimen/sw_dp_12">
+        <ImageView android:id="@id/iv_motion_icon" android:background="@drawable/bg_131825_corners_30dp" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:src="@mipmap/icon_sport_type_home_detail_4" app:tint="@color/color_B0FF50" />
+        <TextView android:textSize="@dimen/size13sp" android:textStyle="bold" android:ellipsize="end" android:gravity="center_vertical" android:id="@id/tv_sport_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="1" android:layout_marginStart="@dimen/sw_dp_8" />
+    </LinearLayout>
+    <ImageView android:id="@id/image_inverted_triangle" android:background="@mipmap/icon_inverted_triangle" android:visibility="invisible" android:layout_width="@dimen/sw_dp_13" android:layout_height="@dimen/sw_dp_6" />
+</LinearLayout>

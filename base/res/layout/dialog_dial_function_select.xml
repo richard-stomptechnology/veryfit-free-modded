@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/dialog_dial_function_select_0" android:background="@drawable/bg_white_30_corner" android:paddingTop="@dimen/sw_dp_27" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_12">
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size16sp" android:textColor="#ff4f6eb9" android:id="@id/tv_cancel" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_507" android:layout_marginStart="@dimen/sw_dp_8" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1689" android:layout_centerHorizontal="true" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="@id/tv_cancel" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size16sp" android:textColor="#ff4f6eb9" android:id="@id/tv_confirm" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_710" android:layout_marginEnd="@dimen/sw_dp_8" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_switch" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.common.view.IdoCompatTextView android:textSize="13.0sp" android:textColor="#ff82868f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_3383" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+                <com.ido.common.view.IdoCompatTextView android:textSize="15.0sp" android:textColor="#ff131825" android:id="@id/tvFunctionSwitch" android:background="@drawable/selector_f2f2f7_16_conner" android:padding="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_3380" />
+            </LinearLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/recyclerview" android:layout_width="match_parent" android:layout_height="wrap_content" android:nestedScrollingEnabled="false" app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager" />
+            <androidx.legacy.widget.Space android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_20" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

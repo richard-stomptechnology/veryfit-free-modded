@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_my_schedule_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:id="@id/layout_common_title" layout="@layout/layout_common_title" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <com.ido.common.view.layout.ThemeBgColorConstraintLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+                <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/calendar_header" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_28" android:layout_marginEnd="@dimen/sw_dp_32" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent">
+                    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:id="@id/tv_year_month" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+                        <ImageView android:id="@id/iv_previous_month" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/device_arrow_right" android:rotation="180.0" />
+                        <ImageView android:id="@id/iv_next_month" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/device_arrow_right" android:layout_marginStart="@dimen/sw_dp_6" />
+                    </LinearLayout>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+                <com.ido.life.module.sport.course.customview.MonthCalendarView android:id="@id/calendar_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/calendar_header" />
+            </com.ido.common.view.layout.ThemeBgColorConstraintLayout>
+            <com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_16">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:id="@id/tv_schedule_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_113881" android:layout_marginStart="@dimen/sw_dp_12" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_schedule_list" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:nestedScrollingEnabled="false" />
+                <include android:id="@id/loading_layout_empty_to_top" layout="@layout/loading_layout_empty_to_top" />
+            </com.ido.common.view.layout.ThemeBgColorLinearLayout>
+            <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_80" />
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:id="@id/llBottomAddTrain" android:layout_width="@dimen/sw_dp_210" android:layout_height="@dimen/sw_dp_45" android:layout_marginBottom="@dimen/sw_dp_32">
+        <ImageView android:id="@id/imageAdd" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/ic_add_device" />
+        <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:id="@id/btn_add_training" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113885" android:layout_marginStart="@dimen/sw_dp_4" />
+    </LinearLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_music_progress" android:tag="layout/fragment_home_music_layout_0" android:layout_width="match_parent" android:layout_height="match_parent" android:minHeight="@dimen/sw_dp_45" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_29" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_12"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/image_tip_icon" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/home_tip" />
+    <LinearLayout android:gravity="end|center" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginStart="@dimen/sw_dp_10">
+        <TextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:ellipsize="middle" android:gravity="center_horizontal" android:id="@id/tv_music_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:maxLines="2" android:layout_marginEnd="@dimen/sw_dp_4" />
+        <ProgressBar android:layout_gravity="center" android:id="@id/progress_music" android:layout_width="@dimen/sw_dp_104" android:layout_height="@dimen/sw_dp_5" android:max="100" android:progress="0" android:progressDrawable="@drawable/progressbar_color_ff4a00" style="?android:progressBarStyleHorizontal" />
+    </LinearLayout>
+</LinearLayout>

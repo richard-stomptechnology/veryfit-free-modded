@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorConstraintLayout android:tag="layout/fragment_item_route_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/mall_refreshLayout" android:paddingBottom="@dimen/sw_dp_20" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_below="@id/layout_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" app:srlAccentColor="@android:color/white" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="@string/key_756" app:srlTextRefreshing="@string/key_1485" app:srlTextRelease="@string/key_629" />
+        <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+            <RelativeLayout android:id="@id/rl" android:tag="binding_1" android:descendantFocusability="blocksDescendants" android:layout_width="match_parent" android:layout_height="wrap_content" app:layout_constraintTop_toTopOf="parent">
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/route_list" android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never" />
+                <include android:layout_gravity="center" android:id="@id/lay_normal_no_data" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" layout="@layout/layout_route_no_data" />
+            </RelativeLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:id="@id/refresh_footer" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_80" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+</com.ido.common.view.layout.ThemeBgColorConstraintLayout>

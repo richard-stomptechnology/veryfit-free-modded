@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_one" android:tag="layout/layout_alexa_search_information_0" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_4590" style="@style/alexa_title" />
+    <ImageView android:tag="layout/layout_alexa_search_information_1" android:src="@mipmap/alexa_help_guide_one" style="@style/alexa_image" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_search_information_2" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4591" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:tag="layout/layout_alexa_search_information_3" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4592" style="@style/alexa_content" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_information_4" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4884" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_information_5" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4885" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_information_6" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4886" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_information_7" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4887" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_search_information_8" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4597" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_4F6EB9" android:layout_gravity="center_horizontal" android:id="@id/rtv_one" android:tag="layout/layout_alexa_search_information_9" android:background="@drawable/bg_f1f2f6_corners_8dp" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_4598" android:paddingStart="@dimen/sw_dp_14" android:paddingEnd="@dimen/sw_dp_14" />
+    <com.ido.common.view.textview.ThemeColorLineView android:tag="layout/layout_alexa_search_information_10" style="@style/alexa_device_line" />
+</merge>

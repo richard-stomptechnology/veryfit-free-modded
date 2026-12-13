@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:id="@id/title_bar" android:tag="layout/widget_title_bar_0" android:layout_width="match_parent" android:layout_height="?actionBarSize"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageButton android:layout_gravity="start|center" android:id="@id/title_leftBtn" android:background="@color/translate" android:layout_width="wrap_content" android:layout_height="match_parent" android:src="@mipmap/arrow_left" android:paddingStart="7.5dp" android:paddingEnd="20.0dp" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textColor="@color/com_color_black_text" android:layout_gravity="center" android:id="@id/title_text" android:layout_marginStart="100.0dp" android:layout_marginEnd="100.0dp" style="@style/text_max_black" />
+    <Button android:textSize="@dimen/com_text_max_big" android:textColor="@color/com_color_white" android:layout_gravity="end|center" android:id="@id/title_rightBtn" android:paddingLeft="20.0dp" android:paddingRight="20.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" style="@style/text_normal_black_wave" />
+</FrameLayout>

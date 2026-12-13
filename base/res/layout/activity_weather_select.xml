@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_parent" android:tag="layout/activity_weather_select_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_weather_push" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_684" style="@style/style_function_item_with_icon" />
+    <LinearLayout android:orientation="vertical" android:id="@id/weather_select_ll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16">
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_auto_location" app:has_bottom_divider="true" app:has_left_icon="false" app:is_toggle="true" app:title="@string/key_4224" style="@style/style_function_item_no_left" />
+        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_city_name" app:has_bottom_divider="false" app:has_bottom_divider_two="false" app:has_left_icon="false" app:title="@string/key_3369" style="@style/style_function_item_with_icon" />
+    </LinearLayout>
+    <com.ido.common.view.IdoCompatTextView android:id="@id/tv_tips" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_21" android:text="@string/key_4427" android:layout_marginStart="@dimen/sw_dp_32" android:layout_marginEnd="@dimen/sw_dp_32" />
+</LinearLayout>

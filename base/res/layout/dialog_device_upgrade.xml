@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/dialog_device_upgrade_0" android:layout_width="match_parent" android:layout_height="wrap_content" android:keepScreenOn="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/ll_title_parent" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_78">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textColor="#000000" android:id="@id/tv_upgrade_type_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2383" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="#818181" android:id="@id/tv_upgrade_progress" android:paddingTop="@dimen/sw_dp_6" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2384" />
+    </LinearLayout>
+    <include android:id="@id/include_layout_upgrade_type" layout="@layout/include_layout_upgrade_type" />
+    <include android:id="@id/include_layout_upgrade_status_new" layout="@layout/include_layout_upgrade_status_new" />
+    <include android:id="@id/include_layout_upgrade_progress" layout="@layout/include_layout_upgrade_progress" />
+    <include android:id="@id/include_layout_upgrade_result" layout="@layout/include_layout_upgrade_result" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:gravity="center" android:id="@id/tv_device_battery" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_30" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginRight="@dimen/sw_dp_30" android:layout_marginBottom="@dimen/sw_dp_16" android:text="@string/key_2387" />
+</com.ido.common.view.layout.ThemeDialogBgCornerLinearLayout>

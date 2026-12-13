@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/ll_quick_reply" android:tag="layout/include_quick_reply_set_layout_0" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:layout_marginTop="@dimen/sw_dp_54" android:text="@string/key_4396" style="@style/solution_title_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_incoming_call_tip_one" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_11134" style="@style/solution_content_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_incoming_call_tip_two" android:text="@string/key_4423" style="@style/solution_content_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:text="@string/key_4424" style="@style/solution_content_style" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:id="@id/rtv_incoming_call_tip_three" android:layout_marginTop="@dimen/sw_dp_16" android:text="@string/key_11133" style="@style/solution_content_style" />
+</LinearLayout>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:gravity="center_horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/lay_content" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:orientation="horizontal" android:id="@id/lay_tip_top_theme" android:paddingLeft="@dimen/sw_dp_8" android:paddingTop="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <View android:id="@id/view_sample" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="@dimen/sw_dp_65" />
+            <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintTop_toTopOf="parent">
+                <com.ido.life.customview.FitnessCircleView2 android:layout_gravity="center_vertical" android:id="@id/fitness_circle_left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_22" android:rotation="237.0" android:layout_marginEnd="@dimen/sw_dp_12" app:fitness_out_circle_radius="@dimen/sw_dp_24" app:fitness_out_circle_space_angle="0" app:fitness_out_circle_stroke_width="@dimen/sw_dp_8" app:fitness_out_top_animation_duration="1500" app:fitness_out_top_circle_bg_end_color="#66f8d449" app:fitness_out_top_circle_bg_start_color="#66f8d449" app:fitness_out_top_circle_end_color="#fed20d" app:fitness_out_top_circle_start_color="#f99e0f" app:fitness_out_top_progress="0" app:layout_constraintEnd_toEndOf="@id/fitness_circle_view" app:layout_constraintTop_toTopOf="@id/fitness_circle_view" />
+                <com.ido.life.customview.FitnessCircleView2 android:layout_gravity="center_vertical" android:id="@id/fitness_circle_right" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_22" android:rotation="122.0" android:layout_marginStart="@dimen/sw_dp_12" app:fitness_out_circle_radius="@dimen/sw_dp_24" app:fitness_out_circle_space_angle="0" app:fitness_out_circle_stroke_width="@dimen/sw_dp_8" app:fitness_out_top_animation_duration="1500" app:fitness_out_top_circle_bg_end_color="#6652acec" app:fitness_out_top_circle_bg_start_color="#6652acec" app:fitness_out_top_circle_end_color="#14b6f2" app:fitness_out_top_circle_start_color="#5451e1" app:fitness_out_top_progress="0" app:layout_constraintStart_toStartOf="@id/fitness_circle_view" app:layout_constraintTop_toTopOf="@id/fitness_circle_view" />
+                <com.ido.life.customview.FitnessCircleView2 android:layout_gravity="center_vertical" android:id="@id/fitness_circle_view" android:layout_width="wrap_content" android:layout_height="wrap_content" app:fitness_out_circle_radius="@dimen/sw_dp_24" app:fitness_out_circle_space_angle="0" app:fitness_out_circle_stroke_width="@dimen/sw_dp_8" app:fitness_out_top_animation_duration="1500" app:fitness_out_top_circle_bg_end_color="#66fc463d" app:fitness_out_top_circle_bg_start_color="#66fc463d" app:fitness_out_top_circle_end_color="#ff802d" app:fitness_out_top_circle_start_color="#ff4f4f" app:fitness_out_top_progress="0" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_12">
+                <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textColor="@color/color_FC463D" android:id="@id/tv_active_calorie_title" style="@style/style_fitness_detail_top_title" />
+                        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.ido.common.view.textview.NumberTextMainView android:id="@id/tv_active_calorie_value" style="@style/style_fitness_detail_top_value" />
+                            <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_active_calorie_unit" style="@style/style_fitness_detail_top_unit" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_calorie" android:background="@color/color_F0F0F3" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="match_parent" android:layout_marginEnd="@dimen/sw_dp_4" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textColor="@color/color_F8D449" android:id="@id/tv_active_time_title" style="@style/style_fitness_detail_top_title" />
+                        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+                            <com.ido.common.view.textview.NumberTextMainView android:id="@id/tv_actime_time_value" style="@style/style_fitness_detail_top_value" />
+                            <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_active_time_unit" style="@style/style_fitness_detail_top_unit" />
+                        </LinearLayout>
+                    </LinearLayout>
+                    <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_active_time" android:background="@color/color_F0F0F3" android:layout_width="@dimen/sw_dp_dot5" android:layout_height="match_parent" android:layout_marginEnd="@dimen/sw_dp_4" />
+                    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textColor="@color/color_1AA5F0" android:id="@id/tv_walking_title" app:layout_constraintLeft_toLeftOf="parent" app:layout_constraintTop_toTopOf="parent" style="@style/style_fitness_detail_top_title" />
+                        <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_walking_value_default" app:layout_constraintLeft_toLeftOf="@id/tv_walking_title" app:layout_constraintRight_toRightOf="@id/tv_walking_title" app:layout_constraintTop_toBottomOf="@id/tv_walking_title" style="@style/style_fitness_detail_top_value" />
+                        <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:id="@id/lay_walk_value" android:layout_width="wrap_content" android:layout_height="wrap_content" app:layout_constraintLeft_toLeftOf="@id/tv_walking_title" app:layout_constraintTop_toBottomOf="@id/tv_walking_title">
+                            <com.ido.common.view.textview.NumberTextMainView android:id="@id/tv_walking_value" style="@style/style_fitness_detail_top_value" />
+                            <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_walking_unit" style="@style/style_fitness_detail_top_unit" />
+                        </LinearLayout>
+                    </androidx.constraintlayout.widget.ConstraintLayout>
+                </LinearLayout>
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_82868F" android:ellipsize="end" android:gravity="bottom" android:id="@id/tv_date" android:layout_width="wrap_content" android:layout_height="wrap_content" android:singleLine="true" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/lay_tip_bottom" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_one" android:background="@color/color_E1E4EB" android:layout_width="@dimen/sw_dp_1" android:layout_height="0.0dp" android:layout_weight="1.0" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_two" android:background="@color/translate" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_three" android:background="@color/color_E1E4EB" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_four" android:background="@color/translate" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_five" android:background="@color/color_E1E4EB" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+            <com.ido.common.view.textview.ThemeColorLineView android:id="@id/line_sex" android:background="@color/translate" android:layout_width="@dimen/sw_dp_1" android:layout_height="wrap_content" />
+        </LinearLayout>
+    </LinearLayout>
+</FrameLayout>

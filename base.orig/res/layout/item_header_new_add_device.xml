@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView android:tag="layout/item_header_new_add_device_0" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/layout_header_add_device" android:paddingTop="@dimen/sw_dp_70" android:paddingBottom="@dimen/sw_dp_15" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_127" />
+        <ImageView android:id="@id/emptyImg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_watch_empty_big_new" android:scaleType="center" android:layout_centerHorizontal="true" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size16sp" android:textColor="@color/color_8E8E93" android:gravity="center" android:id="@id/emptyDevieTip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2494" android:layout_below="@id/emptyImg" android:layout_centerHorizontal="true" />
+        <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/white" android:gravity="center" android:id="@id/addDeviceTv" android:background="@drawable/shape_rectangle_bg_theme_10_corner" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_32" android:minWidth="@dimen/sw_dp_200" android:minHeight="@dimen/sw_dp_50" android:text="@string/key_688" android:layout_below="@id/emptyDevieTip" android:layout_centerHorizontal="true" />
+        <LinearLayout android:id="@id/help_ll_bg" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_22" android:paddingStart="@dimen/sw_dp_22" android:paddingEnd="@dimen/sw_dp_22">
+            <ImageView android:gravity="center" android:id="@id/helpIv_bg" android:layout_width="@dimen/sw_dp_21" android:layout_height="@dimen/sw_dp_21" />
+            <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_FF531A" android:gravity="center" android:id="@id/helpTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:text="@string/key_2484" android:layout_marginStart="@dimen/sw_dp_4" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

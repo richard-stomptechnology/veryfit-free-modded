@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_connecting_or_binding" android:paddingTop="@dimen/sw_dp_47" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_15"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.appcompat.widget.AppCompatImageView android:id="@id/ivDeviceIcon" android:layout_width="@dimen/sw_dp_70" android:layout_height="@dimen/sw_dp_118" android:src="@mipmap/icon_bind_device_new" android:scaleType="fitXY" />
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_30" android:layout_marginEnd="@dimen/sw_dp_30">
+        <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:src="@mipmap/icon_bluetooth_bind" android:scaleType="fitXY" />
+        <com.ido.life.customview.DotView android:id="@id/dot_view" android:layout_width="@dimen/sw_dp_49" android:layout_height="@dimen/sw_dp_36" app:checked_color="@color/color_008BFF" app:checked_index="1" app:default_color="@color/color_E7E9ED" app:dot_count="3" app:dot_margin="@dimen/sw_dp_12" app:draw_interval="400" app:show_small_dot="true" app:small_dot_color="@color/color_E7E9ED" app:small_dot_count="2" app:small_dot_margin="@dimen/sw_dp_2" />
+    </LinearLayout>
+    <androidx.appcompat.widget.AppCompatImageView android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_139" android:src="@mipmap/icon_bind_phone_new" android:scaleType="fitXY" />
+</LinearLayout>

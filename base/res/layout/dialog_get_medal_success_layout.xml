@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_width="match_parent" android:layout_height="wrap_content" app:cardBackgroundColor="@color/white" app:cardCornerRadius="@dimen/sw_dp_12" app:cardPreventCornerOverlap="true" app:cardUseCompatPadding="true" app:contentPadding="@dimen/sw_dp_20"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_6747" android:maxLines="2" />
+        <ImageView android:id="@id/img_medal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:src="@mipmap/medal_list_default" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size24sp" android:textStyle="bold" android:textColor="@color/black" android:ellipsize="end" android:id="@id/tv_medal_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:maxLines="2" />
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

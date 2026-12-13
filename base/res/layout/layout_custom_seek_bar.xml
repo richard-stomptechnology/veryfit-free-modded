@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/layout_custom_seek_bar_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_666666" android:id="@id/rtv_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_977" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/rtv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_5" />
+    <androidx.appcompat.widget.AppCompatSeekBar android:id="@id/seek_bar" android:paddingTop="@dimen/sw_dp_10" android:paddingBottom="@dimen/sw_dp_10" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_24" android:layout_marginTop="@dimen/sw_dp_20" android:progressDrawable="@drawable/shape_seek_bar_bg" android:thumb="@drawable/shape_seek_bar_thumb" />
+    <RelativeLayout android:id="@id/layout_bottom_label" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_2" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10">
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/rtv_value_min" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size12sp" android:textColor="@color/color_A9ABAC" android:id="@id/rtv_value_max" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentEnd="true" />
+    </RelativeLayout>
+</LinearLayout>

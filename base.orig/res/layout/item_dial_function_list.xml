@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="13.0sp" android:textColor="@color/color_82868F" android:id="@id/tvGroupTitle" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_8" android:text="健康" />
+    <RelativeLayout android:id="@id/layout" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16">
+        <TextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tvTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_16" android:text="健身" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/ivCheck" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/icon_dial_function_check" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_16" android:layout_alignParentEnd="true" />
+        <View android:id="@id/decoration" android:background="@color/color_CED2D5" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_dot5" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

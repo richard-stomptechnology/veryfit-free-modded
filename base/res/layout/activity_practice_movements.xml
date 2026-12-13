@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_practice_movements_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15">
+            <androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/ll_all_action" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_100" android:layout_marginHorizontal="@dimen/sw_dp_20">
+                <ImageView android:id="@id/image_actions_banner" android:layout_width="match_parent" android:layout_height="match_parent" />
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/tv_all_actions" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113859" android:layout_marginStart="@dimen/sw_dp_16" app:layout_constraintBottom_toTopOf="@id/tv_actions_guidance" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" app:layout_constraintVertical_chainStyle="packed" />
+                <com.ido.common.view.IdoCompatTextView android:textSize="@dimen/size12sp" android:textColor="#66ffffff" android:id="@id/tv_actions_guidance" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_113860" android:layout_marginStart="@dimen/sw_dp_16" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toBottomOf="@id/tv_all_actions" app:layout_constraintVertical_chainStyle="packed" />
+            </androidx.constraintlayout.widget.ConstraintLayout>
+            <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_action" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

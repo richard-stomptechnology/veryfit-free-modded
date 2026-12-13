@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/dialog_volume_ll" android:tag="layout/dialog_ambient_volume_level_info_layout_0" android:background="@drawable/shape_rectangle_white_30_corner" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_2F2F36" android:layout_gravity="center_horizontal" android:id="@id/tv_title_volume_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2243" />
+        <LinearLayout android:gravity="center" android:layout_gravity="right|center" android:orientation="horizontal" android:id="@id/lay_close" android:layout_width="@dimen/sw_dp_22" android:layout_height="@dimen/sw_dp_22" android:layout_marginEnd="@dimen/sw_dp_24">
+            <ImageView android:id="@id/img_close" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:src="@mipmap/sleep_dialog_close" />
+        </LinearLayout>
+    </FrameLayout>
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="wrap_content" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_40" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24">
+            <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12">
+                <ImageView android:id="@id/img_state_normal" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/volume_state_normal" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_state_normal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_4142" android:layout_marginStart="@dimen/sw_dp_2" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_state_normal_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:text="@string/key_2244" />
+            <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16">
+                <ImageView android:id="@id/img_state_high" android:layout_width="@dimen/sw_dp_20" android:layout_height="@dimen/sw_dp_20" android:src="@mipmap/volume_state_high" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textColor="@color/color_131825" android:id="@id/tv_state_high" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_2216" android:layout_marginStart="@dimen/sw_dp_2" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_82868F" android:id="@id/tv_state_high_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6" android:text="@string/key_2245" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textStyle="bold" android:textColor="@color/color_131825" android:id="@id/tv_title_expose_level" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_2246" />
+            <LinearLayout style="@style/style_volume_info_dialog_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value_one" style="@style/style_volume_info_dialog_value" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_duration_one" style="@style/style_volume_info_dialog_duration" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/style_volume_info_dialog_line" />
+            <com.ido.common.view.IdoCompatTextView android:text="@string/key_2251" style="@style/style_volume_info_dialog_name" />
+            <LinearLayout style="@style/style_volume_info_dialog_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value_two" style="@style/style_volume_info_dialog_value" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_duration_two" style="@style/style_volume_info_dialog_duration" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/style_volume_info_dialog_line" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:text="@string/key_6620" style="@style/style_volume_info_dialog_name" />
+            <LinearLayout style="@style/style_volume_info_dialog_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value_three" style="@style/style_volume_info_dialog_value" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_duration_three" style="@style/style_volume_info_dialog_duration" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/style_volume_info_dialog_line" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:text="@string/key_2253" style="@style/style_volume_info_dialog_name" />
+            <LinearLayout style="@style/style_volume_info_dialog_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value_four" style="@style/style_volume_info_dialog_value" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_duration_four" style="@style/style_volume_info_dialog_duration" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/style_volume_info_dialog_line" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:text="@string/key_2254" style="@style/style_volume_info_dialog_name" />
+            <LinearLayout style="@style/style_volume_info_dialog_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value_five" style="@style/style_volume_info_dialog_value" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_duration_five" style="@style/style_volume_info_dialog_duration" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/style_volume_info_dialog_line" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:text="@string/key_2255" style="@style/style_volume_info_dialog_name" />
+            <LinearLayout style="@style/style_volume_info_dialog_lay">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value_sex" style="@style/style_volume_info_dialog_value" />
+                <com.ido.common.view.IdoCompatTextView android:id="@id/tv_duration_sex" style="@style/style_volume_info_dialog_duration" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView style="@style/style_volume_info_dialog_line" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:text="@string/key_2256" style="@style/style_volume_info_dialog_name" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size11sp" android:textColor="@color/color_ABACB8" android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_2257" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

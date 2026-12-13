@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/item_how_to_use" android:tag="layout/item_how_to_use_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size20sp" android:textColor="#ff4f6eb9" android:gravity="center" android:id="@id/helpTv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_2484" android:drawablePadding="@dimen/sw_dp_5" android:drawableStart="@mipmap/ic_device_help" />
+</LinearLayout>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list android:oneshot="true"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_0" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_1" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_2" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_3" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_4" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_5" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_6" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_7" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_8" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_9" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_10" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_11" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_12" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_13" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_14" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_15" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_16" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_17" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_18" />
+    <item android:duration="15" android:drawable="@drawable/ido_tabbar_sport_live_origin_19" />
+</animation-list>

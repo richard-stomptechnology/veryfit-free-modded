@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/imageView" android:background="@mipmap/phone_broke" android:paddingTop="@dimen/sw_dp_9" android:paddingBottom="@dimen/sw_dp_11" android:layout_width="match_parent" android:layout_height="wrap_content" android:adjustViewBounds="true" android:paddingStart="@dimen/sw_dp_12" android:paddingEnd="@dimen/sw_dp_11" />
+</LinearLayout>

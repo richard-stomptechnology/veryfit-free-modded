@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/rl_category_parent" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:id="@id/rl_category" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_40" android:paddingVertical="@dimen/sw_dp_10">
+        <View android:id="@id/view_indicator" android:visibility="invisible" android:layout_width="@dimen/sw_dp_4" android:layout_height="@dimen/sw_dp_12" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_2" android:layout_alignParentStart="true" />
+        <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:ellipsize="end" android:gravity="center" android:id="@id/tv_category_name" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_toEndOf="@id/view_indicator" />
+    </RelativeLayout>
+</RelativeLayout>

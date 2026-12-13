@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorRelativeLayout android:orientation="vertical" android:tag="layout/activity_menstrual_cycle_setting_0" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+        <include layout="@layout/layout_common_title" />
+        <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_12" android:overScrollMode="never">
+            <LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_16" android:paddingRight="@dimen/sw_dp_16" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.life.customview.ReminderSelectView android:id="@id/vReminder" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_32" />
+                <LinearLayout android:orientation="vertical" android:id="@id/lay_content" android:tag="binding_2" android:layout_width="match_parent" android:layout_height="wrap_content">
+                    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_menstrual_cycle_switch" android:background="@drawable/bg_white_12_top_corner" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:is_toggle="true" app:title="@string/key_2616" app:title_size="@dimen/size15sp" style="@style/style_function_item.v2" />
+                    <include layout="@layout/line_h_health" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/layout_content" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_menstrual_remind" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_291" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_ovulation_remind" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_436" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_pregnancy_remind" app:has_bottom_divider="true" app:has_left_icon="false" app:title="@string/key_2900" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_reminder_time" app:has_bottom_divider="false" app:has_left_icon="false" app:title="@string/key_679" app:title_size="@dimen/size14sp" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_bottom_divider="false" app:has_left_icon="false" app:has_right_icon="false" app:title="@string/key_581" app:title_color="@color/color_545657" app:title_size="@dimen/size14sp" />
+                    </LinearLayout>
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:id="@id/tv_mens_tips" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginBottom="@dimen/sw_dp_32" android:text="@string/key_673" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="13.0sp" android:textColor="@color/color_82868F" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_8" android:text="@string/key_581" android:layout_marginStart="@dimen/sw_dp_16" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/ll_set_parent" android:layout_width="match_parent" android:layout_height="wrap_content">
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_last_time" android:visibility="gone" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_979" app:title_size="@dimen/size15sp" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_menstrual_length" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_292" app:title_size="@dimen/size15sp" style="@style/style_function_item.select" />
+                        <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_period_length" app:has_bottom_divider="false" app:has_left_icon="false" app:is_title_bold="true" app:title="@string/key_938" app:title_size="@dimen/size15sp" style="@style/style_function_item.select" />
+                    </LinearLayout>
+                    <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/rtv_menstrual_set_tip" android:layout_marginBottom="@dimen/sw_dp_20" android:text="@string/key_2124" style="@style/tip_text_style" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+    </LinearLayout>
+    <com.ido.life.customview.viewgroup.CommLoadingView android:id="@id/comm_loading_view" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+</com.ido.common.view.layout.ThemeBgColorRelativeLayout>

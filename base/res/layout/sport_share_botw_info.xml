@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:tag="layout/sport_share_botw_info_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:layout_gravity="center" android:id="@id/img_sport_share_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_14" android:layout_marginBottom="@dimen/sw_dp_16" android:src="@mipmap/report_share_bg" android:layout_marginStart="@dimen/sw_dp_28" android:layout_marginEnd="@dimen/sw_dp_8" />
+</LinearLayout>

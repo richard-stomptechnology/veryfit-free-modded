@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/com_color_white" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size17sp" android:textColor="@color/com_color_black" android:id="@id/tv_sport_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15" android:text="@string/key_618" android:layout_marginStart="@dimen/sw_dp_15" style="@style/text_normal_black" />
+    <com.ido.common.widget.textview.RegularTextView android:id="@id/tv_sport_time_start" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="2020/03/18 12:40" android:layout_marginStart="@dimen/sw_dp_15" style="@style/text_small_gray" />
+</LinearLayout>

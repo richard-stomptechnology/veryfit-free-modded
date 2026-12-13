@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:tag="layout/dialog_map_coordinate_point_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="@dimen/size14sp" android:textColor="@color/white" android:gravity="center" android:id="@id/tvText" android:background="@drawable/bg_map_coordinate_point" android:layout_width="wrap_content" android:layout_height="wrap_content" android:paddingHorizontal="@dimen/sw_dp_20" android:paddingVertical="@dimen/sw_dp_16" />
+</LinearLayout>

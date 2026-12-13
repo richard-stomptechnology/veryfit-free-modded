@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="@dimen/sw_dp_9"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <FrameLayout android:id="@id/layout_dial_img" android:layout_width="@dimen/sw_dp_80" android:layout_height="@dimen/sw_dp_80">
+        <androidx.appcompat.widget.AppCompatImageView android:id="@id/iv_style_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitXY" />
+        <com.ido.life.customview.CircleImageView android:id="@id/iv_style_circle" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </FrameLayout>
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size12sp" android:gravity="center" android:id="@id/tv_style_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+</LinearLayout>

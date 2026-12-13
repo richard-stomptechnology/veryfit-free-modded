@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_blood_sugar_item_detail_0" android:background="@color/color_F2F3F6" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_5034" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/item_detail_ll" android:background="@drawable/bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:layout_constraintTop_toTopOf="parent">
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:id="@id/tv_type_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/all_data_item_detail_title_style" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_value" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/all_data_item_detail_subtitle_style" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:id="@id/tv_value_type" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+                <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size12sp" android:id="@id/tv_value_result" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_4" />
+            </LinearLayout>
+            <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_F2F4F7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_10144" style="@style/all_data_item_detail_title_style" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_measure_state" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/all_data_item_detail_subtitle_style" />
+            <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_F2F4F7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5049" style="@style/all_data_item_detail_title_style" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_measure_time" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/all_data_item_detail_subtitle_style" />
+            <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_F2F4F7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_10160" style="@style/all_data_item_detail_title_style" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_device_name" android:layout_width="wrap_content" android:layout_height="wrap_content" style="@style/all_data_item_detail_subtitle_style" />
+            <com.ido.common.view.textview.ThemeColorLineView android:background="@color/color_F2F4F7" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_1" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_5032" style="@style/all_data_item_detail_title_style" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_device_mac" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_10161" style="@style/all_data_item_detail_subtitle_style" />
+        </LinearLayout>
+        <ImageView android:id="@id/derived_data_iv" android:background="@mipmap/derived_data_iv" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="@dimen/sw_dp_46" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

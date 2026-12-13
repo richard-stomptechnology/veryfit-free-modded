@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:tag="layout/item_phone_brand_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.OptionView android:id="@id/ov_title" android:background="@color/translate" android:layout_marginStart="@dimen/sw_dp_0" android:layout_marginEnd="@dimen/sw_dp_0" app:optionDeviderLineVisible="true" app:optionStartImageVisible="false" style="@style/user_center_item_middle_style" />
+</LinearLayout>

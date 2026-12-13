@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout android:gravity="center_horizontal" android:orientation="horizontal" android:id="@id/item_brand_mall" android:tag="layout/item_brand_mall_0" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_120" android:layout_marginTop="@dimen/sw_dp_22"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/item_brand_mall_url" android:layout_width="match_parent" android:layout_height="match_parent" android:src="@mipmap/mall_banner_new" android:scaleType="fitXY" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</androidx.constraintlayout.widget.ConstraintLayout>

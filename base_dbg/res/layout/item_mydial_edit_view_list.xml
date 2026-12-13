@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.customview.recyclerview.SwipeItemLayout android:orientation="horizontal" android:id="@id/layout" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <ImageView android:id="@id/ivDialDelete" android:visibility="visible" android:layout_width="@dimen/sw_dp_16" android:layout_height="@dimen/sw_dp_16" android:layout_centerVertical="true" android:layout_marginStart="@dimen/sw_dp_16" android:layout_alignParentStart="true" />
+        <RelativeLayout android:id="@id/rldial" android:padding="@dimen/sw_dp_7" android:layout_width="@dimen/sw_dp_87" android:layout_height="@dimen/sw_dp_94" android:layout_marginRight="@dimen/sw_dp_10" android:layout_toRightOf="@id/ivDialDelete" android:layout_marginStart="@dimen/sw_dp_16">
+            <ImageView android:id="@id/ivDialIcon" android:visibility="visible" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_centerVertical="true" />
+        </RelativeLayout>
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_10" android:layout_centerVertical="true" android:layout_toStartOf="@id/ivOptIcon" android:layout_toEndOf="@id/rldial">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/color_131825" android:ellipsize="end" android:id="@id/tvDialName" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="2" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_82868F" android:layout_gravity="left" android:id="@id/tvDialSize" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" />
+            <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size13sp" android:textColor="@color/color_545657" android:layout_gravity="center_vertical" android:id="@id/tvCurrentDial" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_3398" />
+        </LinearLayout>
+        <ImageView android:id="@id/ivOptIcon" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:layout_marginRight="@dimen/sw_dp_16" android:src="@mipmap/icon_drag" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <FrameLayout android:id="@id/flDelete" android:background="@drawable/selector_red_disable" android:visibility="visible" android:layout_width="@dimen/sw_dp_80" android:layout_height="match_parent">
+        <TextView android:textSize="@dimen/size15sp" android:textColor="#ffffffff" android:gravity="center" android:layout_gravity="center" android:layout_width="@dimen/sw_dp_80" android:layout_height="wrap_content" android:text="@string/key_542" />
+    </FrameLayout>
+</com.ido.life.customview.recyclerview.SwipeItemLayout>

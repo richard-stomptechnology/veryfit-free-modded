@@ -1,0 +1,78 @@
+.class public final Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment$playbackStateListener$1;
+.super Ljava/lang/Object;
+.source "FavoriteMixedPlaylistDialogFragment.kt"
+
+# interfaces
+.implements Lcom/ido/life/module/home/sleepmusic/player/SleepAudioPlaybackCoordinator$StateListener;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;-><init>()V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\u0017\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0000*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J\u0010\u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u0005H\u0016\u00a8\u0006\u0006"
+    }
+    d2 = {
+        "com/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment$playbackStateListener$1",
+        "Lcom/ido/life/module/home/sleepmusic/player/SleepAudioPlaybackCoordinator$StateListener;",
+        "onSleepAudioPlaybackStateChanged",
+        "",
+        "state",
+        "Lcom/ido/life/module/home/sleepmusic/player/SleepAudioPlaybackCoordinatorState;",
+        "app_foreignLive"
+    }
+    k = 0x1
+    mv = {
+        0x2,
+        0x3,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;
+
+
+# direct methods
+.method constructor <init>(Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment$playbackStateListener$1;->this$0:Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;
+
+    .line 49
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onSleepAudioPlaybackStateChanged(Lcom/ido/life/module/home/sleepmusic/player/SleepAudioPlaybackCoordinatorState;)V
+    .locals 1
+
+    const-string v0, "state"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    .line 51
+    iget-object v0, p0, Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment$playbackStateListener$1;->this$0:Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;
+
+    invoke-static {v0, p1}, Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;->access$setPlaybackState$p(Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;Lcom/ido/life/module/home/sleepmusic/player/SleepAudioPlaybackCoordinatorState;)V
+
+    .line 52
+    iget-object p1, p0, Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment$playbackStateListener$1;->this$0:Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;
+
+    invoke-static {p1}, Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;->access$render(Lcom/ido/life/module/home/sleepmusic/dialog/FavoriteMixedPlaylistDialogFragment;)V
+
+    return-void
+.end method

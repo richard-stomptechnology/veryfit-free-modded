@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animation-list
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_00" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_01" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_02" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_03" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_04" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_05" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_06" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_07" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_08" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_09" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_10" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_11" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_12" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_13" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_14" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_15" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_16" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_17" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_18" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_19" />
+    <item android:duration="47" android:drawable="@drawable/ido_sport_outdoor_run_20" />
+</animation-list>

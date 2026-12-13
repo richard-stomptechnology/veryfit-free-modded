@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_label_view" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:title="@string/key_211" app:title_size="@dimen/size16sp" />
+    <com.ido.life.customview.viewgroup.LoadingTextView android:id="@id/view_loading" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerVertical="true" android:layout_marginEnd="@dimen/sw_dp_15" android:layout_alignEnd="@id/item_label_view" app:text_color="@color/color_545657" app:text_size="@dimen/size12sp" />
+</RelativeLayout>

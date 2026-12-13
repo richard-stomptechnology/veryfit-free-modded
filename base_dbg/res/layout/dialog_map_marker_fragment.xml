@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeDialogSixteenBgCornerConstraintLayout android:tag="layout/dialog_map_marker_fragment_0" android:paddingTop="@dimen/sw_dp_8" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_8" android:paddingEnd="@dimen/sw_dp_8"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:id="@id/image_marker" android:visibility="gone" android:layout_width="match_parent" android:layout_height="0.0dp" android:scaleType="centerCrop" app:layout_constraintDimensionRatio="1:1" app:layout_constraintEnd_toEndOf="parent" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size13sp" android:gravity="center" android:id="@id/tv_marker" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_12" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" app:layout_constraintTop_toBottomOf="@id/image_marker" app:layout_goneMarginTop="0.0dp" />
+</com.ido.common.view.layout.ThemeDialogSixteenBgCornerConstraintLayout>

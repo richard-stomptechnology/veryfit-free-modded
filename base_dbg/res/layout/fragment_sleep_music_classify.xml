@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgConstraintLayout android:gravity="center_horizontal" android:layout_gravity="center_horizontal" android:orientation="vertical" android:tag="layout/fragment_sleep_music_classify_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <net.lucode.hackware.magicindicator.MagicIndicator android:id="@id/magic_indicator" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_35" android:layout_marginTop="@dimen/sw_dp_13" android:layout_marginBottom="@dimen/sw_dp_12" app:layout_constraintBottom_toTopOf="@id/view_pager" app:layout_constraintStart_toStartOf="parent" app:layout_constraintTop_toTopOf="parent" />
+    <androidx.viewpager.widget.ViewPager android:id="@id/view_pager" android:layout_width="match_parent" android:layout_height="0.0dp" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toBottomOf="@id/magic_indicator" />
+    <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view_mall" android:layout_width="match_parent" android:layout_height="match_parent" app:layout_constraintBottom_toBottomOf="parent" app:layout_constraintTop_toTopOf="parent" />
+</com.ido.life.module.home.sleepmusic.theme.view.MusicServiceThemeBgConstraintLayout>

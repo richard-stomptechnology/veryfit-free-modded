@@ -1,0 +1,177 @@
+.class public final Lcom/peng/ppscale/business/lorre/LorreDelegate$targetF1$1;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements Lcom/lefu/bluetooth/library/connect/response/BleNotifyResponse;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingMethod;
+    value = Lcom/peng/ppscale/business/lorre/LorreDelegate;->targetF1(Ljava/util/UUID;Ljava/util/UUID;I)V
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = null
+.end annotation
+
+.annotation runtime Lkotlin/Metadata;
+    d1 = {
+        "\u0000\'\n\u0000\n\u0002\u0018\u0002\n\u0000\n\u0002\u0010\u0002\n\u0000\n\u0002\u0018\u0002\n\u0002\u0008\u0002\n\u0002\u0010\u0012\n\u0002\u0008\u0002\n\u0002\u0010\u0008\n\u0000*\u0001\u0000\u0008\n\u0018\u00002\u00020\u0001J \u0010\u0002\u001a\u00020\u00032\u0006\u0010\u0004\u001a\u00020\u00052\u0006\u0010\u0006\u001a\u00020\u00052\u0006\u0010\u0007\u001a\u00020\u0008H\u0016J\u0010\u0010\t\u001a\u00020\u00032\u0006\u0010\n\u001a\u00020\u000bH\u0016\u00a8\u0006\u000c"
+    }
+    d2 = {
+        "com/peng/ppscale/business/lorre/LorreDelegate$targetF1$1",
+        "Lcom/lefu/bluetooth/library/connect/response/BleNotifyResponse;",
+        "onNotify",
+        "",
+        "uuid",
+        "Ljava/util/UUID;",
+        "uuid1",
+        "bytes",
+        "",
+        "onResponse",
+        "code",
+        "",
+        "ppbluetoothkit-4.6.0.6_release"
+    }
+    k = 0x1
+    mv = {
+        0x1,
+        0x8,
+        0x0
+    }
+    xi = 0x30
+.end annotation
+
+
+# instance fields
+.field final synthetic this$0:Lcom/peng/ppscale/business/lorre/LorreDelegate;
+
+
+# direct methods
+.method public constructor <init>(Lcom/peng/ppscale/business/lorre/LorreDelegate;)V
+    .locals 0
+
+    iput-object p1, p0, Lcom/peng/ppscale/business/lorre/LorreDelegate$targetF1$1;->this$0:Lcom/peng/ppscale/business/lorre/LorreDelegate;
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public onNotify(Ljava/util/UUID;Ljava/util/UUID;[B)V
+    .locals 1
+
+    const-string/jumbo v0, "uuid"
+
+    invoke-static {p1, v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string/jumbo p1, "uuid1"
+
+    invoke-static {p2, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    const-string p1, "bytes"
+
+    invoke-static {p3, p1}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullParameter(Ljava/lang/Object;Ljava/lang/String;)V
+
+    invoke-static {p3}, Lcom/peng/ppscale/util/ByteUtil;->byteToString([B)Ljava/lang/String;
+
+    move-result-object p1
+
+    iget-object p2, p0, Lcom/peng/ppscale/business/lorre/LorreDelegate$targetF1$1;->this$0:Lcom/peng/ppscale/business/lorre/LorreDelegate;
+
+    invoke-static {p2}, Lcom/peng/ppscale/business/lorre/LorreDelegate;->access$getCurrentDevice(Lcom/peng/ppscale/business/lorre/LorreDelegate;)Lcom/lefu/ppbase/PPDeviceModel;
+
+    move-result-object p2
+
+    if-eqz p2, :cond_0
+
+    invoke-virtual {p2}, Lcom/lefu/ppbase/PPDeviceModel;->getDeviceMac()Ljava/lang/String;
+
+    move-result-object p2
+
+    goto :goto_0
+
+    :cond_0
+    const/4 p2, 0x0
+
+    :goto_0
+    new-instance p3, Ljava/lang/StringBuilder;
+
+    const-string v0, "Lorre targetF1 onNotify1  mac = "
+
+    invoke-direct {p3, v0}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {p3, p2}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    const-string p3, " value = "
+
+    invoke-virtual {p2, p3}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    invoke-virtual {p2, p1}, Ljava/lang/StringBuilder;->append(Ljava/lang/String;)Ljava/lang/StringBuilder;
+
+    move-result-object p2
+
+    invoke-virtual {p2}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p2
+
+    invoke-static {p2}, Lcom/lefu/ppbase/util/Logger;->d(Ljava/lang/String;)V
+
+    sget-object p2, Lcom/peng/ppscale/business/lorre/ProtocalLorreDeviceHelper;->Companion:Lcom/peng/ppscale/business/lorre/ProtocalLorreDeviceHelper$Companion;
+
+    invoke-virtual {p2}, Lcom/peng/ppscale/business/lorre/ProtocalLorreDeviceHelper$Companion;->getInstance()Lcom/peng/ppscale/business/lorre/ProtocalLorreDeviceHelper;
+
+    move-result-object p2
+
+    const-string p3, "data"
+
+    invoke-static {p1, p3}, Lkotlin/jvm/internal/Intrinsics;->checkNotNullExpressionValue(Ljava/lang/Object;Ljava/lang/String;)V
+
+    iget-object p3, p0, Lcom/peng/ppscale/business/lorre/LorreDelegate$targetF1$1;->this$0:Lcom/peng/ppscale/business/lorre/LorreDelegate;
+
+    invoke-static {p3}, Lcom/peng/ppscale/business/lorre/LorreDelegate;->access$getCurrentDevice(Lcom/peng/ppscale/business/lorre/LorreDelegate;)Lcom/lefu/ppbase/PPDeviceModel;
+
+    move-result-object p3
+
+    iget-object v0, p0, Lcom/peng/ppscale/business/lorre/LorreDelegate$targetF1$1;->this$0:Lcom/peng/ppscale/business/lorre/LorreDelegate;
+
+    invoke-static {v0}, Lcom/peng/ppscale/business/lorre/LorreDelegate;->access$getCharacterUUID1(Lcom/peng/ppscale/business/lorre/LorreDelegate;)Ljava/util/UUID;
+
+    move-result-object v0
+
+    invoke-static {v0}, Lkotlin/jvm/internal/Intrinsics;->checkNotNull(Ljava/lang/Object;)V
+
+    invoke-virtual {p2, p1, p3, v0}, Lcom/peng/ppscale/business/torre/f;->analyticalData(Ljava/lang/String;Lcom/lefu/ppbase/PPDeviceModel;Ljava/util/UUID;)V
+
+    return-void
+.end method
+
+.method public onResponse(I)V
+    .locals 2
+
+    new-instance v0, Ljava/lang/StringBuilder;
+
+    const-string v1, "Lorre targetF1 onResponse  code = "
+
+    invoke-direct {v0, v1}, Ljava/lang/StringBuilder;-><init>(Ljava/lang/String;)V
+
+    invoke-virtual {v0, p1}, Ljava/lang/StringBuilder;->append(I)Ljava/lang/StringBuilder;
+
+    move-result-object p1
+
+    invoke-virtual {p1}, Ljava/lang/StringBuilder;->toString()Ljava/lang/String;
+
+    move-result-object p1
+
+    invoke-static {p1}, Lcom/lefu/ppbase/util/Logger;->d(Ljava/lang/String;)V
+
+    return-void
+.end method

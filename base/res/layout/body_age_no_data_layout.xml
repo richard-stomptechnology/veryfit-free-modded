@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/health_no_data_ll" android:tag="layout/body_age_no_data_layout_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size24sp" android:textColor="@color/color_131825" android:layout_gravity="center" android:id="@id/tv_no_data_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:text="@string/key_883" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size11sp" android:gravity="center" android:layout_gravity="center" android:id="@id/tv_no_data_desc" android:paddingLeft="@dimen/sw_dp_12" android:paddingRight="@dimen/sw_dp_12" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_115086" />
+</LinearLayout>

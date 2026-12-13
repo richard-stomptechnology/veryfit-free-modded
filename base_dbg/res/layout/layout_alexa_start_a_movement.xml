@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge android:orientation="vertical"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_three" android:tag="layout/layout_alexa_start_a_movement_0" android:layout_marginTop="@dimen/sw_dp_32" android:text="@string/key_2764" style="@style/alexa_title" />
+    <ImageView android:tag="layout/layout_alexa_start_a_movement_1" android:src="@mipmap/alexa_help_guide_three" style="@style/alexa_image" />
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:tag="layout/layout_alexa_start_a_movement_2" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4603" style="@style/alexa_subtitle" />
+    <com.ido.common.view.textview.ThemeColorSecondTextView android:tag="layout/layout_alexa_start_a_movement_3" android:layout_marginTop="@dimen/sw_dp_12" android:text="@string/key_4592" style="@style/alexa_content" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_start_a_movement_4" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4891" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_start_a_movement_5" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/key_4892" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_start_a_movement_6" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/alexa_content_three3" />
+    <com.ido.life.customview.CustomAlexaItemView android:tag="layout/layout_alexa_start_a_movement_7" android:layout_width="match_parent" android:layout_height="wrap_content" app:cill_content="@string/alexa_content_three4" />
+    <com.ido.common.widget.textview.RegularTextView android:textSize="@dimen/size15sp" android:textColor="@color/color_4F6EB9" android:layout_gravity="center_horizontal" android:id="@id/rtv_three" android:tag="layout/layout_alexa_start_a_movement_8" android:background="@drawable/bg_f1f2f6_corners_8dp" android:paddingTop="@dimen/dp_4" android:paddingBottom="@dimen/dp_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24" android:text="@string/key_4598" android:paddingStart="@dimen/sw_dp_14" android:paddingEnd="@dimen/sw_dp_14" />
+    <com.ido.common.view.textview.ThemeColorLineView android:tag="layout/layout_alexa_start_a_movement_9" style="@style/alexa_device_line" />
+</merge>

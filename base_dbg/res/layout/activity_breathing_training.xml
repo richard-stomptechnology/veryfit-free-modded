@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_breathing_training_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <RelativeLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.core.widget.NestedScrollView android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_content" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size12sp" android:ellipsize="end" android:id="@id/tv_training_desc" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_9848" android:maxLines="3" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" />
+                <TextView android:textColor="@color/color_4F6EB9" android:gravity="center_vertical" android:id="@id/tv_detail_desc" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:text="@string/key_3470" android:drawablePadding="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_24" android:layout_marginEnd="@dimen/sw_dp_24" app:drawableEndCompat="@mipmap/icon_pull_down" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_training" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_4" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+                <androidx.fragment.app.FragmentContainerView android:name="com.ido.life.module.home.article.ArticleFragment" android:id="@id/article_fragment" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_20" android:layout_marginBottom="@dimen/sw_dp_30" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <androidx.constraintlayout.widget.ConstraintLayout android:id="@id/root_view_cl" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </RelativeLayout>
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

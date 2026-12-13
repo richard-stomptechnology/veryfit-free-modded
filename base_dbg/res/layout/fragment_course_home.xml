@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/fragment_course_home_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.smartrefresh.layout.SmartRefreshLayout android:id="@id/refreshLayout" android:layout_width="match_parent" android:layout_height="match_parent" app:srlAccentColor="@android:color/white" app:srlEnableHeaderTranslationContent="true" app:srlEnableLoadMore="false">
+        <com.ido.life.customview.recyclerview.CommRefreshHeader android:id="@id/refresh_header" android:layout_width="match_parent" android:layout_height="wrap_content" app:srlAccentColor="@color/color_545657" app:srlDrawableProgressSize="@dimen/sw_dp_35" app:srlDrawableSize="@dimen/sw_dp_35" app:srlTextPulling="" app:srlTextRefreshing="" app:srlTextRelease="" />
+        <androidx.core.widget.NestedScrollView android:id="@id/ns_scroll" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:orientation="vertical" android:tag="binding_1" android:layout_width="match_parent" android:layout_height="match_parent">
+                <View android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_127" />
+                <com.youth.banner.Banner android:id="@id/banner" android:visibility="gone" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_114" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" app:banner_indicator_height="@dimen/sw_dp_6" app:banner_indicator_marginBottom="@dimen/sw_dp_6" app:banner_indicator_normal_width="@dimen/sw_dp_6" app:banner_indicator_selected_width="@dimen/sw_dp_12" />
+                <include android:id="@id/layout_course_home_entrance" layout="@layout/layout_course_home_entrance" />
+                <include android:id="@id/layout_course_home_my_schedule" layout="@layout/layout_course_home_my_schedule" />
+                <LinearLayout android:orientation="vertical" android:id="@id/layTopAdBanner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_course" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/rv_action" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" />
+                <TextView android:textSize="@dimen/size12sp" android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/tv_tips_one" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_28" android:layout_marginBottom="@dimen/sw_dp_16" android:text="@string/key_9631" />
+            </LinearLayout>
+        </androidx.core.widget.NestedScrollView>
+        <com.ido.smartrefresh.footerclassics.footer.ClassicsFooter android:layout_width="match_parent" android:layout_height="wrap_content" />
+    </com.ido.smartrefresh.layout.SmartRefreshLayout>
+</LinearLayout>

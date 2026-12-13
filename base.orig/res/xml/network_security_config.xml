@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">ali-iot.idoocloud.com</domain>
+        <domain includeSubdomains="true">cn-iot.idoocloud.com</domain>
+        <domain includeSubdomains="true">eu-iot.idoocloud.com</domain>
+        <domain includeSubdomains="true">us-iot.idoocloud.com</domain>
+        <domain includeSubdomains="true">in-iot.idoocloud.com</domain>
+        <domain includeSubdomains="true">offline-live1.services.u-blox.com</domain>
+        <domain includeSubdomains="true">online-live1.services.u-blox.com</domain>
+        <domain includeSubdomains="true">starcourse.location.io</domain>
+        <domain includeSubdomains="true">starcourse.rx-networks.cn</domain>
+        <domain includeSubdomains="true">life-content.veryfitplus.com</domain>
+        <domain includeSubdomains="true">life-content.idoocloud.com/</domain>
+    </domain-config>
+</network-security-config>

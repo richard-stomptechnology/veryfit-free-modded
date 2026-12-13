@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="vertical" android:tag="layout/_loading_layout_error_0" android:paddingTop="@dimen/sw_dp_50" android:paddingBottom="@dimen/sw_dp_50" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <ImageView android:layout_gravity="center" android:id="@id/error_image" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/ic_device_load_failed" android:adjustViewBounds="true" />
+    <com.ido.common.view.IdoCompatTextView android:layout_gravity="center" android:id="@id/error_text" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="@dimen/sw_dp_20" />
+    <com.ido.common.view.IdoCompatTextView android:gravity="center" android:layout_gravity="center" android:id="@id/retry_button" android:background="@drawable/_loading_layout_button" android:paddingLeft="@dimen/sw_dp_12" android:paddingTop="@dimen/sw_dp_6" android:paddingRight="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_6" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+</LinearLayout>

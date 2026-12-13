@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@drawable/shape_rectangle_bg_white_12_corner" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_10"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_msg_notification" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:item_background="@drawable/selector_item_top_corner_bg" app:title="@string/key_777" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_intelligent_motion" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:item_background="@drawable/selector_item_bg" app:title="@string/key_911" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_more" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_left_icon="false" app:item_background="@drawable/selector_item_bg" app:title="@string/key_212" />
+    <com.ido.life.customview.viewgroup.CustomItemLabelView android:id="@id/item_device_setting" android:layout_width="match_parent" android:layout_height="wrap_content" app:has_bottom_divider="false" app:has_left_icon="false" app:item_background="@drawable/selector_item_bottom_corner_bg" app:title="@string/key_563" />
+</LinearLayout>

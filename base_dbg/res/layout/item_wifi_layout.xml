@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/lay_item_wifi" android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <ImageView android:id="@id/img_wifi_state" android:layout_width="@dimen/sw_dp_30" android:layout_height="@dimen/sw_dp_30" android:src="@drawable/wifi_level" />
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:id="@id/tv_wifi_name" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_marginStart="@dimen/sw_dp_10" android:layout_marginEnd="@dimen/sw_dp_10" />
+        <ImageView android:id="@id/img_check" android:visibility="gone" android:layout_width="@dimen/sw_dp_15" android:layout_height="@dimen/sw_dp_15" android:src="@mipmap/icon_dial_function_check" />
+        <ImageView android:id="@id/img_arrow" android:layout_width="@dimen/sw_dp_10" android:layout_height="@dimen/sw_dp_10" android:src="@mipmap/device_arrow_right_grey" />
+    </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+    <View android:id="@id/lay_space" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_8" />
+</LinearLayout>

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:tag="layout/activity_strava_web_0" android:background="@color/color_F8F8F8" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_common_title" layout="@layout/layout_common_title" />
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <WebView android:id="@id/wv_strava" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ProgressBar android:id="@id/progressbar" android:background="@mipmap/bound_device_bg" android:padding="@dimen/size20dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:indeterminateOnly="true" android:indeterminateDrawable="@drawable/bound_device_progressbar" android:layout_centerInParent="true" android:animationResolution="30" style="?android:progressBarStyleInverse" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_reload" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@mipmap/no_network" />
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/size10dp" android:text="@string/key_927" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

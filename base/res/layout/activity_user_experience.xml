@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_user_experience_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include android:visibility="visible" layout="@layout/layout_common_title" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <LinearLayout android:paddingTop="@dimen/sw_dp_12" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size15sp" android:textColor="#454d5a" android:id="@id/userExperienceTv" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/user_experience_content" />
+        </LinearLayout>
+    </ScrollView>
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:id="@id/btn" android:visibility="visible" android:layout_marginBottom="@dimen/sw_dp_40" android:text="@string/key_2880" style="@style/comm_btn_style" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

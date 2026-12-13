@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:paddingLeft="@dimen/sw_dp_15" android:paddingBottom="@dimen/sw_dp_12" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.ido.life.customview.MultiplTextView android:textSize="@dimen/size24sp" android:textStyle="normal" android:textColor="#fff0f0f2" android:id="@id/tvMin" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="60" app:removeDefaultPadding="true" />
+        <com.ido.life.customview.MultiplTextView android:textSize="@dimen/size15sp" android:textColor="#ff78787a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:text="Min" android:layout_toRightOf="@id/tvMin" android:layout_alignBottom="@id/tvMin" app:removeDefaultPadding="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6">
+        <com.ido.life.customview.MultiplTextView android:textSize="@dimen/size24sp" android:textStyle="normal" android:textColor="#fff0f0f2" android:id="@id/tvKcal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="350" app:removeDefaultPadding="true" />
+        <com.ido.life.customview.MultiplTextView android:textSize="@dimen/size15sp" android:textColor="#ff78787a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:text="Kcal" android:layout_toRightOf="@id/tvKcal" android:layout_alignBottom="@id/tvKcal" app:removeDefaultPadding="true" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_6">
+        <com.ido.life.customview.MultiplTextView android:textSize="@dimen/size24sp" android:textStyle="normal" android:textColor="#fff0f0f2" android:id="@id/tvHrs" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="12" app:removeDefaultPadding="true" />
+        <com.ido.life.customview.MultiplTextView android:textSize="@dimen/size15sp" android:textColor="#ff78787a" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_5" android:text="Hrs" android:layout_toRightOf="@id/tvHrs" android:layout_alignBottom="@id/tvHrs" app:removeDefaultPadding="true" />
+    </RelativeLayout>
+</LinearLayout>

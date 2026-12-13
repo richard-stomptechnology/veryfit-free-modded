@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:textColor="#82868f" android:id="@id/function_title_tv" android:paddingTop="@dimen/sw_dp_24" android:paddingBottom="@dimen/sw_dp_8" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="标题" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16" />
+    <RelativeLayout android:gravity="center_vertical" android:id="@id/layout_card" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_55" android:layout_below="@id/function_title_tv" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+        <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size16sp" android:textColor="@color/black" android:id="@id/mtv_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minHeight="@dimen/sw_dp_24" android:text="心率" android:layout_marginStart="@dimen/sw_dp_11" android:layout_marginEnd="@dimen/sw_dp_11" />
+        <ImageView android:id="@id/function_select_tv" android:background="@mipmap/function_select_icon" android:layout_width="@dimen/sw_dp_24" android:layout_height="@dimen/sw_dp_24" android:layout_alignParentRight="true" />
+    </RelativeLayout>
+    <View android:id="@id/view_divider" android:background="#80ced2d9" android:layout_width="match_parent" android:layout_height="0.5dp" android:layout_alignParentBottom="true" android:layout_marginStart="@dimen/sw_dp_16" android:layout_marginEnd="@dimen/sw_dp_16" />
+</RelativeLayout>

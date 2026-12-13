@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:orientation="vertical" android:tag="layout/activity_blood_pressure_set_user_info_0" android:background="@color/color_bg" android:fitsSystemWindows="true" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <include layout="@layout/layout_common_title" />
+    <ScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="@dimen/sw_dp_58">
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_15">
+            <com.ido.life.module.user.view.ViewMeInfo android:id="@id/view_info_sex" android:background="@drawable/selector_item_top_corner_bg" android:onClick="onClick" app:optionStartText="@string/key_790" style="@style/style_family_user_info_item" />
+            <View android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_marginLeft="@dimen/sw_dp_32" android:layout_marginRight="@dimen/sw_dp_16" />
+            <com.ido.life.module.user.view.ViewMeInfo android:id="@id/view_info_age" android:background="@drawable/user_item_selector" android:onClick="onClick" app:optionStartText="@string/key_599" style="@style/style_family_user_info_item" />
+            <View android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_marginLeft="@dimen/sw_dp_32" android:layout_marginRight="@dimen/sw_dp_16" />
+            <com.ido.life.module.user.view.ViewMeInfo android:id="@id/view_info_height" android:background="@drawable/user_item_selector" android:onClick="onClick" app:optionStartText="@string/key_590" style="@style/style_family_user_info_item" />
+            <View android:background="@color/color_EBEEF4" android:layout_width="match_parent" android:layout_height="@dimen/divider_height" android:layout_marginLeft="@dimen/sw_dp_32" android:layout_marginRight="@dimen/sw_dp_16" />
+            <com.ido.life.module.user.view.ViewMeInfo android:id="@id/view_info_weight" android:background="@drawable/selector_item_bottom_corner_bg" android:onClick="onClick" app:optionStartText="@string/key_680" style="@style/style_family_user_info_item" />
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

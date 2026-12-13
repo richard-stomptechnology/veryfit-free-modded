@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_start_use_or_login_0" android:fitsSystemWindows="true" android:clipChildren="false" android:clipToPadding="false" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0" android:overScrollMode="never">
+        <LinearLayout android:orientation="vertical" android:paddingBottom="@dimen/sw_dp_24" android:layout_width="match_parent" android:layout_height="match_parent">
+            <LinearLayout android:orientation="vertical" android:id="@id/ll_top_bg" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+                <View android:id="@id/v_status_bar_holder" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_0" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:textColor="@color/color_10192D" android:id="@id/tv_welcome_use" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_42" android:text="@string/key_1924" />
+                <ImageView android:id="@id/iv_veryfit" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/sw_dp_42" android:src="@mipmap/start_use_veryfit" android:contentDescription="@null" />
+                <com.ido.life.module.user.login.StartUseViewPager android:id="@id/welcome_use_viewpager" android:background="@color/translate" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_marginLeft="@dimen/sw_dp_16" android:layout_marginTop="@dimen/sw_dp_8" android:layout_marginRight="@dimen/sw_dp_16" android:layout_weight="1.0" />
+            </LinearLayout>
+            <RadioGroup android:layout_gravity="center" android:id="@id/rg_welcome_use" android:layout_marginTop="@dimen/sw_dp_15" style="@style/welcome_use_RadioGroup_style">
+                <com.ido.life.customview.MediumRadioButton android:id="@id/rb_welcome_use_first" android:textAllCaps="false" style="@style/welcome_use_RadioButton_style" />
+                <com.ido.life.customview.MediumRadioButton android:id="@id/rb_welcome_use_second" android:textAllCaps="false" style="@style/welcome_use_RadioButton_style" />
+                <com.ido.life.customview.MediumRadioButton android:id="@id/rb_welcome_use_third" android:textAllCaps="false" style="@style/welcome_use_RadioButton_style" />
+                <com.ido.life.customview.MediumRadioButton android:id="@id/rb_welcome_use_forth" android:textAllCaps="false" style="@style/welcome_use_RadioButton_style" />
+            </RadioGroup>
+            <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:textSize="@dimen/size16sp" android:textStyle="bold" android:textColor="@color/com_color_white" android:gravity="center" android:id="@id/btn_login" android:background="@drawable/shape_rectangle_bg_orange_11_corner" android:layout_width="match_parent" android:layout_height="@dimen/sw_dp_46" android:layout_marginLeft="@dimen/sw_dp_83" android:layout_marginTop="@dimen/sw_dp_24" android:layout_marginRight="@dimen/sw_dp_83" android:text="@string/key_166" android:textAllCaps="false" />
+            <LinearLayout android:layout_gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16">
+                <com.ido.common.view.textview.ThemeColorClickTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_4F6EB9" android:id="@id/tv_guest_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_113558" />
+                <com.ido.common.view.textview.ThemeColorLineView2 android:layout_width="@dimen/sw_dp_1" android:layout_height="@dimen/sw_dp_20" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_12" />
+                <com.ido.common.view.textview.ThemeColorClickTextView android:textSize="@dimen/size14sp" android:textColor="@color/color_4F6EB9" android:id="@id/tv_register" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_1748" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/ll_other_login_way" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_24">
+                <com.ido.common.view.textview.ThemeColorLineView2 android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_1" android:layout_marginStart="@dimen/sw_dp_15" />
+                <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size14sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/key_9278" android:layout_marginStart="@dimen/sw_dp_20" android:layout_marginEnd="@dimen/sw_dp_20" />
+                <com.ido.common.view.textview.ThemeColorLineView2 android:layout_width="@dimen/sw_dp_36" android:layout_height="@dimen/sw_dp_1" android:layout_marginEnd="@dimen/sw_dp_15" />
+            </LinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <include android:layout_gravity="center_horizontal" android:id="@id/third_login_entry" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_16" android:layout_marginBottom="@dimen/sw_dp_48" layout="@layout/layout_third_login_entry" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

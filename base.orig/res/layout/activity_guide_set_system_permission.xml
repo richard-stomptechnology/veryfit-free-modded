@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_guide_set_system_permission_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <androidx.core.widget.NestedScrollView android:scrollbars="none" android:layout_width="match_parent" android:layout_height="0.0dp" android:fillViewport="true" android:layout_weight="1.0">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:paddingStart="@dimen/sw_dp_24" android:paddingEnd="@dimen/sw_dp_24">
+            <ImageView android:id="@id/image_top_icon" android:layout_width="@dimen/sw_dp_250" android:layout_height="@dimen/sw_dp_158" android:layout_marginTop="@dimen/sw_dp_50" android:src="@mipmap/device_connect_icon" />
+            <com.ido.common.view.textview.ThemeColorMainTextView android:textSize="@dimen/size18sp" android:textStyle="bold" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_6720" />
+            <com.ido.common.view.textview.ThemeColorThreeTextView android:textSize="@dimen/size13sp" android:gravity="center" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" android:text="@string/key_10325" />
+            <com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout android:orientation="vertical" android:paddingTop="@dimen/sw_dp_24" android:paddingBottom="@dimen/sw_dp_19" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_29" android:paddingStart="@dimen/sw_dp_16" android:paddingEnd="@dimen/sw_dp_16">
+                <com.ido.common.view.textview.ThemeColorSecondTextView android:textSize="@dimen/size14sp" android:textStyle="bold" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/key_10326" />
+                <androidx.recyclerview.widget.RecyclerView android:id="@id/recycle_view" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="@dimen/sw_dp_8" />
+            </com.ido.common.view.layout.ThemeBgCardColorCornersLinearLayout>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+    <com.ido.life.module.user.thematicpeel.view.button.ThemeColorBtnMainTextView android:id="@id/tv_go_to_set" android:text="@string/key_1178" style="@style/mainButtonColorByTextView" />
+    <com.ido.common.view.textview.ThemeColorMainTextView android:id="@id/tv_have_set" android:text="@string/key_10332" style="@style/subButtonColorByTextView" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>

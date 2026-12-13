@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/lay_date_selector" android:tag="layout/chart_detail_date_type_selector_0" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginStart="@dimen/sw_dp_12" android:layout_marginEnd="@dimen/sw_dp_12">
+        <TextView android:id="@id/tv_type_day" android:text="@string/key_6630" style="@style/style_chart_detail_date_type" />
+        <TextView android:id="@id/tv_type_week" android:text="@string/key_931" style="@style/style_chart_detail_date_type" />
+        <TextView android:id="@id/tv_type_month" android:text="@string/key_858" style="@style/style_chart_detail_date_type" />
+        <TextView android:id="@id/tv_type_year" android:text="@string/key_396" style="@style/style_chart_detail_date_type" />
+    </LinearLayout>
+</LinearLayout>

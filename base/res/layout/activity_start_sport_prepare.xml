@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.ido.common.view.layout.ThemeBgColorLinearLayout android:orientation="vertical" android:tag="layout/activity_start_sport_prepare_0" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <include android:id="@id/layout_common_title" android:layout_width="match_parent" android:layout_height="@dimen/common_tittle_height" layout="@layout/layout_common_title" />
+    <androidx.fragment.app.FragmentContainerView android:id="@id/fragment_prepare_container" android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0" />
+</com.ido.common.view.layout.ThemeBgColorLinearLayout>
