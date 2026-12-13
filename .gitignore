@@ -1,0 +1,12 @@
+# Build artifacts
+build/
+base_dbg/build/
+*.apk
+*.idsig
+*.jks
+!keys/*.jks
+
+# APK output
+*.unsigned.apk
+*.aligned.apk
+*.signed.apk
